@@ -73,7 +73,7 @@ ca-ES:
   Application URL: URL de l'aplicació
   Approve: Aprova
   Approved?: Aprovat?
-  Apps: Apps
+  Apps: Aplicacions
   Archived Databases: Bases de dades arxivades
   Are you sure?: N'esteu segur?
   Attributes: Atributs
@@ -109,13 +109,13 @@ ca-ES:
   Confirm: Confirmació
   Confirm Your Application: Confirmeu la vostra sol·licitud
   Contact Email: Correu electrònic de contacte
-  Contact Us: Contacteu amb TMDB
+  Contact Us: Contacteu-nos
   Content Ratings: Classificacions de contingut
   Content Score: Puntuació del contingut
   Continue: Continua
   Contribution leaders for the week of: Líders de col·laboracions per a la setmana de
-  Convert to Collection?: La voleu transformar en una col·lecció?
-  Convert to Movie?: La voleu transformar en una pel·lícula?
+  Convert to Collection?: Desitgeu transformar-la en una col·lecció?
+  Convert to Movie?: Desitgeu transformar-la en una pel·lícula?
   Country: País
   Create: Creació
   Create App: Creeu una app
@@ -603,7 +603,7 @@ ca-ES:
         recent_events: Esdeveniments recents
       recent: Recent
     export:
-      csv_explanation: Si voleu exportar una còpia d'aquesta llista a un fitxer CSV, feu clic al botó «Exporta» de sota. Es crearà l'exportació i se us enviarà per correu electrònic. Depenent de la mida de la llista, trigarà uns minuts a completar-se.
+      csv_explanation: Si desitgeu exportar una còpia d'aquesta llista a un fitxer CSV, feu clic al botó «Exporta» de sota. Es crearà l'exportació i se us enviarà per correu electrònic. Depenent de la mida de la llista, trigarà uns minuts a completar-se.
       export: Exporta
       export_csv: Exporta CSV
     favorites:
@@ -759,7 +759,7 @@ ca-ES:
       need_account: Cal que inicieu una sessió per a continuar!
       title: Cal un compte
     approved_session: Heu aprovat %{application_name}. Podeu tancar la finestra.
-    continue: Si voleu continuar, feu clic al botó d'aprovació de sota. Si no, simplement tanqueu la finestra.
+    continue: Si desitgeu continuar, feu clic al botó d'aprovació de sota. Si no, simplement tanqueu la finestra.
     invalid_api_app:
       message: L'usuari de l'API que s'està autenticant actualment no és vàlid.
       title: L'usuari de l'API no és vàlid
@@ -767,13 +767,13 @@ ca-ES:
       message: Es requereix un testimoni de sol·licitud per a autenticar els comptes d'usuari.
       title: Falta el testimoni de sol·licitud
     request_token_approval:
-      message: "{{APP}} demana permís per a llegir i escriure dades en nom vostre. Això és necessari si voleu fer coses com mantenir les vostres llistes o puntuar les pel·lícules fora de TMDB."
+      message: "{{APP}} demana permís per a llegir i escriure dades en nom vostre. Això és necessari si desitgeu fer coses com mantenir les vostres llistes o puntuar les pel·lícules fora de TMDB."
     statuses:
       completed:
         message: Heu concedit permís de lectura i escriptura a <strong>%{application_name}</strong>. Podeu tornar a l'aplicació i tancar aquesta finestra. Sempre podeu revocar aquest accés des de la pàgina de configuració del vostre compte a la pàgina «Aplicacions connectades».
         name: Autenticació concedida
       denied:
-        message: "<p>Heu denegat l'accés a <strong>%{application_name}</strong>. Si és un error, o voleu reiniciar el procés d'autenticació, aneu a l'aplicació i torneu a demanar permís.</p>"
+        message: "<p>Heu denegat l'accés a <strong>%{application_name}</strong>. Si és un error, o desitgeu reiniciar el procés d'autenticació, aneu a l'aplicació i torneu a demanar permís.</p>"
         name: Autenticació denegada
       invalid_request_token:
         message: El testimoni d'accés que heu enviat no és vàlid. La majoria de les vegades, es deu al fet que el testimoni ha caducat. Proveu de crear-ne un de nou i assegureu-vos que l'heu copiat correctament. Si continueu tenint problemes, contacteu amb el desenvolupador de l'aplicació que esteu utilitzant.
@@ -1218,9 +1218,7 @@ ca-ES:
           meaning: Recomanat per a adults. El contingut qualificat com a M només pot ser emès entre les 20.30 i les 5.00 qualsevol dia i a més entre les 0.00 i les 15.00 els dies lectius.
         '6':
           meaning: |-
-            No recomanat per a infants i adolescents menors de 15 anys. Els continguts qualificats com a MA15+- només es poden emetre entre les 21:00 i les 5:00. L'avís a l'espectador és obligatori.
-            Algunes pel·lícules qualificades com a R18+ en DVD/Blu-ray sovint són reeditades per a obtenir la qualificació MA15+ i poder emetre-les als canals de TV.
-            Algunes pel·lícules qualificades com a R18 en DVD s'han emès a televisions d'Austràlia amb la qualificació MA15+.
+            No recomanat per a infants i adolescents menors de 15 anys. Els continguts qualificats com a MA15+- només es poden emetre entre les 21:00 i les 5:00. L'avís a l'espectador és obligatori. Algunes pel·lícules qualificades com a R18+ en DVD/Blu-ray sovint són reeditades per a obtenir la qualificació MA15+ i poder emetre-les als canals de TV. Algunes pel·lícules qualificades com a R18 en DVD s'han emès a televisions d'Austràlia amb la qualificació MA15+.
         '7':
           meaning: No apte per a infants i adolescents menors de 15 anys. És igual que la qualificació MA15+, amb la diferència de l'AV (Violència adulta), la qual cosa significa que tot allò que es classifiqui "MA15+" amb l'advertència de "Violència freqüent" o "Violència forta" es convertirà automàticament en AV15+ ( amb aquest mateix advertiment al consumidor). La classificació AV encara pot excedir qualsevol contingut MA15+, en particular, 'Violència'. El contingut d'AV15+ només es pot transmetre entre les 21.30 i les 5.00. L'advertiment al consumidor és obligatori.
         '8':
@@ -1461,19 +1459,19 @@ ca-ES:
     add_completely_free: Gaudiu-ne sense publicitat
     add_missing_character: Afegiu-hi un personatge faltant
     add_new_appearance: Afegiu-hi una aparició nova
-    add_new_appearance_links_selection: Afegir una nova aparició enllaçarà les vostres eleccions a les aparicions ja actualment llistades.
+    add_new_appearance_links_selection: Afegir una aparença nova vincularà les vostres seleccions a les aparences existents.
     add_new_group: Afegiu-hi un grup nou
     add_the_name_of_the_character: Afegiu el nom del personatge.
     add_to_tmdb: Afegiu a TMDB
     add_translation: Afegiu-hi una traducció
-    add_valid_translation: Cal afegir una traducció vàlida.
+    add_valid_translation: Cal afegir-hi una traducció vàlida.
     adding_easy: Afegir a TMDB és fàcil i simple.
     all_done: Ja està?
     all_languages: Totes les llengües
     all_record_exists_in_group: Tots els registres ja existeixen en el grup actual.
     already_added: Ja estava afegit
     alter_popularity: Altera la popularitat
-    are_you_sure: Esteu segur que voleu procedir?
+    are_you_sure: N'esteu segur, que desitgeu procedir?
     are_you_sure_updates_will_be_lost: N'estàs segur de voler sortir? Els teus canvis es perdran.
     association_already_exists: L'associació ja existeix
     association_updated: Associació actualitzada!
@@ -1481,10 +1479,10 @@ ca-ES:
     available_backdrop_images: Imatges de fons disponibles
     back: Enrere
     backdrop: Imatge de fons
-    backdrop_image_message: Aquí hi ha algunes imatges de fons que hem extret per a la capçalera. Si us plau, seleccioneu-ne d'1 a 3 per a actualitzar-la.
+    backdrop_image_message: Aquí teniu algunes imatges de fons que hem seleccionat per a la capçalera. Seleccioneu-ne entre una i tres per a actualitzar-la.
     backdrop_oops_message: Ups! No podeu seleccionar més de 3 imatges de capçalera.
     backdrop_window_title: Trieu una foto de fons de personatge
-    below_is_example_text: A sota hi ha un exemple de com seria la pàgina de Batman. Reviseu, si us plau, la següent informació<br>i verifiqueu-la abans de desar la pàgina i fer-la pública a TMDb.
+    below_is_example_text: A sota hi ha un exemple de com seria la pàgina de Batman. Reviseu la següent informació<br>i verifiqueu-la abans de desar la pàgina i fer-la pública a TMDB.
     cancel_edits: Cancel·leu edicions
     character_backdrop_photo: Foto de fons de personatge
     character_bio: Biografia del personatge
@@ -1518,8 +1516,8 @@ ca-ES:
     delete_backdrop: Elimina la imatge de fons
     delete_character: Elimina personatge
     delete_group: Elimina grup
-    delete_group_check: N'esteu segur d'eliminar aquest grup?
-    do_you_want_continue: Voleu continuar?
+    delete_group_check: N'esteu segur, d'eliminar aquest grup?
+    do_you_want_continue: Desitgeu continuar?
     done_editing: Heu acabat d'editar?
     drag_title: Arrossegueu el títol per a un grup nou
     edit_groups: Editeu grups
@@ -1529,34 +1527,34 @@ ca-ES:
     edit_mode: Sou en el mode d'edició
     edit_translate: Edició i traducció
     edit_translating: Edició i traducció
-    editing_character_name_uv: "<h3>Hola <strong>%{user}</strong>! </h3>Veiem que esteu creant un personatge amb un nom suggerit. Voleu continuar?"
+    editing_character_name_uv: "<h3>Hola <strong>%{user}</strong>!</h3> Sembla que esteu creant un personatge amb un nom suggerit. Desitgeu continuar?"
     enter: Entreu
     enter_character_name: Entreu el nom del personatge
     enter_character_synopsis: Entreu la sinopsi del personatge
     enter_group_synopsis: Entreu la sinopsi del grup
     enter_text_search: Introduïu un text per a fer la cerca.
     enter_valid_translation: Entreu una traducció vàlida.
-    era: Era
+    era: Època
     error_while_submitting: Error en enviar
     failed_draft: No s'ha pogut obtenir una resposta preliminar.
     filter_subscribed_services: Filtra pels serveis subscrits.
-    find_character: Quins personatges o títol li agradaria trobar?
+    find_character: Quins personatges o títols us agradaria trobar?
     find_character_note: Trobeu el vostre personatge preferit, títols i més
     finished_selections: Heu acabat les vostres seleccions?
     found_everything: Ho heu trobat tot?
     frequent_translations: Traduccions freqüents
     group_name: Nom del grup
-    group_name_already_exists: El grup amb el conjunt d'elements ja existeix. Voleu crear un grup?
+    group_name_already_exists: El grup amb el conjunt d'elements ja existeix. Desitgeu crear un grup?
     group_name_required: Cal un nom de grup.
     groups_minimum_appearance_msg: El grup ha de tenir com a mínim una aparició. Afegiu-n'hi una.
-    groups_not_present: Els grups no estan presents en el personatge.
+    groups_not_present: No s'ha afegit cap grup per a aquest personatge.
     headshot: Imatge de perfil
     headshot_window_title: Canvieu la foto de perfil del personatge
     help_our_mods: Ajudeu els nostres moderadors
     help_our_mods_info: Explica'ns alguna cosa del personatge! Aquest és un camp privat amb l'equip de moderació. Qualsevol informació que afegiu sobre el personatge i per què l'esteu creant, els ajudarà a revisar la vostra pàgina.
     icon: Icona
-    image_change_1: Aquesta imatge està associada a un material multimèdia del grup seleccionat, si continueu, les associacions del material enllaçat també canviaran!
-    image_media_association: Aquesta imatge està associada a algun material multimèdia. Si continueu, les associacions del material enllaçat també canviaran!
+    image_change_1: Aquesta imatge està associada a un material multimèdia del grup seleccionat. Si continueu, les associacions del material enllaçat també canviaran.
+    image_media_association: Aquesta imatge està associada a algun material multimèdia. Si continueu, les associacions del material enllaçat també canviaran.
     in_translate_mode: Sou en el mode de traducció
     inline_edit_original_name: Nom original
     join_community_tmdb: Uniu-vos a la comunitat per a contribuir a The Movie Database.
@@ -1565,7 +1563,7 @@ ca-ES:
     log_tv_movies_watch: Registreu les sèries i pel·lícules que vegeu
     master_group_limit_error: Ho sentim, però heu arribat al límit màxim suportat pel grup.
     media: Materials
-    media_association: Aquest material està associat a una imatge d'un grup seleccionat. Si continueu, les associacions personals de la imatge enllaçada també canviaran!
+    media_association: Aquest material està associat a una imatge d'un grup seleccionat. Si continueu, les associacions personals de la imatge enllaçada també canviaran.
     media_character_id: ID de material de personatge
     media_type: Tipus de material
     media_types:
@@ -1578,7 +1576,7 @@ ca-ES:
     navigate_to_dashboard: Ves al meu tauler de control
     navigate_to_master: Ves a la pàgina principal
     need_help: Us cal ajuda?
-    new_to_tmdb: Nou a TMDb
+    new_to_tmdb: Nou a TMDB
     next: Següent
     next_edit_groups: 'Següent: Edició de grups'
     next_launch_page: 'Següent: Obre pàgina'
@@ -1587,9 +1585,9 @@ ca-ES:
     no_appearance_text: No s'han trobat grups!
     no_appearance_text_1: No s'han trobat aparicions! <a href="/character/%{page_url}/edit/add_appearances?character_name=%{obj_name}">Cliqueu aquí </a>per a afegir noves aparicions!
     no_appearance_text_2: No s'han trobat grups! <a href="/character/%{page_url}/edit/">Cliqueu aquí </a>per a afegir un grup nou!
-    no_backdrop_in_group: Cap dels grups té afegits fons de personatges!
-    no_cast_credits: No s'han trobat crèdits de repartiment, si us plau, proveu amb un altre material!
-    no_records_found: No s'han trobat registres, proveu-ho amb un altre material!
+    no_backdrop_in_group: No s'han afegit nous fons de personatge a cap grup.
+    no_cast_credits: No s'han trobat crèdits de repartiment. Proveu un altre títol.
+    no_records_found: No s'han trobat registres. Proveu-ho amb un altre títol.
     note: Nota
     note_info: Per a continuar, seleccioneu una persona del menú desplegable inferior.
     note_mods: Una nota pels moderadors
@@ -1624,8 +1622,8 @@ ca-ES:
     save_edits: Desa les edicions
     search: Cerca
     search_all: 'Cerca: Tot'
-    search_character_note: Cerqueu el personatge o el títol que voleu afegir. Podeu fer cerques múltiples per a trobar tot el que us agradaria afegir.
-    search_characters_you_want_to_see: Cerqueu els personatges o els títols que voleu afegir. Podeu fer cerques múltiples per a trobar tot el que voldríeu afegir.
+    search_character_note: Cerqueu el personatge o el títol que voleu afegir. Desitgeu fer cerques múltiples per a trobar tot el que us agradaria afegir.
+    search_characters_you_want_to_see: Cerqueu els personatges o els títols que desitgeu afegir. Podeu fer cerques múltiples per a trobar tot el que voldríeu afegir.
     search_error_info: Editeu la cerca o comproveu que el títol en què apareix el personatge existeix a la base de dades i que té els detalls del repartiment i l'equip tècnic precisos.
     see_batman_appearance: Alguna vegada heu desitjat veure totes les aparicions de Batman?
     select_backdrop: Seleccioneu una imatge de fons
@@ -1634,17 +1632,17 @@ ca-ES:
     select_message: Seleccioneu totes les estrelles que han interpretat aquesta versió del personatge. Per exemple, si l'artista que interpreta el personatge ha canviat, seleccioneu totes dues estrelles (p. ex. Edward Norton i Mark Ruffalo se seleccionarien per al Hulk de l'UCM)
     select_person: Seleccioneu un artista
     select_person_association: Seleccioneu una associació d'artistes
-    select_person_for_media: Seleccioneu un artista nou per al material seleccionat
+    select_person_for_media: Seleccioneu un artista nou per al material seleccionat.
     selected_appearance_linked_to_character: Les aparicions seleccionades estaran enllaçades al personatge.
     session_expired: La sessió ha expirat!
-    session_inactive: La sessió ha estat inactiva durant massa estona
+    session_inactive: La sessió ha estat inactiva durant massa estona.
     session_over_so_redirect: La sessió ha expirat. En clicar a "D'acord" se us redirigirà a la pàgina del personatge.
     session_timeout: S'ha esgotat el temps de la sessió
     session_timeout_continue: La vostra sessió està a punt de caducar. Us agradaria continuar-la?
     star: Estrella
     submit: Envia
     submit_and_preview: Envia i previsualitza
-    submit_confirmation: "<h3>Hola, <strong>%{user}</strong>! Ben fet!</h3> Segur que ho voleu enviar?"
+    submit_confirmation: "<h3>Hola, <strong>%{user}</strong>! Ben fet!</h3> Segur que desitgeu enviar-ho?"
     submitted: Enviat
     suggested_backdrops: Seleccioneu imatges de fons suggerides
     suggested_backdrops_not_available: No hi ha imatges de fons suggerides disponibles!
@@ -1654,31 +1652,31 @@ ca-ES:
     switch_to_edit_mode: Canvia a mode d'edició
     switch_translate_mode: Canvia a mode de traducció
     text_for_character_card: Ara admetem personatges, cosa que permet a la comunitat de fer un seguiment de les aparicions a través de franquícies així com de sèries i pel·lícules.
-    title_drag_info: Qualsevol títol que voleu afegir pot ser arrossegat a la barra lateral de l'esquerra.
+    title_drag_info: Qualsevol títol que desitgeu afegir pot ser arrossegat a la barra lateral de l'esquerra.
     total_Results: Resultats totals
     total_appearance: Aparició total
     total_budget: Pressupost total
     translations_language: Llengua de traduccions
     try_again: Torneu-ho a intentar, si us plau!
-    tv: Sèrie
+    tv: Televisió
     tv_titles: Títols televisius
-    unloading_message: En descarregar aquesta pàgina pot perdre informació. Què voleu fer?
+    unloading_message: En descarregar aquesta pàgina pot perdre informació. Què desitgeu fer?
     unlock_existing_appearances: Desbloquegeu aparicions existents
     unsaved_change_lost: Es perdrà qualsevol canvi no desat.
-    unsaved_will_lost_want_to_continue: Es perdrà qualsevol canvi no desat. Voleu continuar?
+    unsaved_will_lost_want_to_continue: Es perdrà qualsevol canvi no desat. Desitgeu continuar?
     update_backdrop: Actualitza la imatge de fons
     upload_backdrop_title: Seleccioneu l'artista a qui associar aquesta imatge.
     user_added_backdrop_info: Aquestes són les fotos de fons que vau afegir al personatge. Seleccioneu les fotos amb les quals continuar.
     user_added_backdrop_label: Fotos de fons afegides per l'usuari
     user_variant_description: Aquí hi ha algunes fotos que hem extret del personatge. Seleccioneu o afegiu una alternativa que s'hi adapti millor.
     user_variant_intro: Trobeu el vostre personatge preferit de pel·lícules, sèries i més...
-    validation_charactername: Cal el nom principal del personatge
+    validation_charactername: Cal el nom principal del personatge.
     validation_group_synopsis: Entreu una sinopsi vàlida del grup.
-    validation_grpname: Entreu, si us plau, un nom vàlid de grup
+    validation_grpname: Entreu, si us plau, un nom vàlid de grup.
     validation_synopsis: Entreu una sinopsi vàlida.
     view_by: Vist per
-    want_to_delete_group: Esteu segur que voleu eliminar aquest grup?
-    want_to_go_back: N'esteu segur de voler tornar enrere?
+    want_to_delete_group: N'esteu segur, que desitgeu eliminar aquest grup?
+    want_to_go_back: N'esteu segur, de voler tornar enrere?
     welcome_message: 'Us donem la benvinguda a la comunitat de The Movie Database on podeu:'
     what_next: Què és el següent que us agradaria fer?
   character name: Nom del personatge
@@ -1732,7 +1730,7 @@ ca-ES:
       movie_bible: Guia de pel·lícules
       tall_bible:
         bottom: Guia
-        top: Pel·lícules
+        top: Pel·lícula
     new_content:
       new_content: Contingut nou
       new_content_bible: Guia del contingut nou
@@ -1791,7 +1789,7 @@ ca-ES:
     primary_character: Personatge principal
     tv_show: Sèrie
   cookie_popup:
-    message: Per a oferir-vos una millor experiència al TMDB fem servir galetes. Si en voleu saber més, podeu revisar la nostra <a href="%{policy_url}" target="_blank" rel="noopener">política de galetes</a>. Si continueu fent servir TMDB entenem que accepteu aquesta política.
+    message: Per a oferir-vos una millor experiència al TMDB fem servir galetes. Si en desitgeu saber més, podeu revisar la nostra <a href="%{policy_url}" target="_blank" rel="noopener">política de galetes</a>. Si continueu fent servir TMDB entenem que accepteu aquesta política.
     ok_button: D'acord
   create_api: Crea API
   date:
@@ -1913,9 +1911,9 @@ ca-ES:
         subject: S'ha creat per error o el creador n'ha demanat l'eliminació
     why_deleting: Per què esteu eliminant aquesta entrada?
   department_credits_count:
-    one: '%{department} (%{count} credit)'
-    many: '%{department} (%{count} credits)'
-    other: '%{department} (%{count} credits)'
+    one: '%{department} (%{count} crèdit)'
+    many: '%{department} (%{count} crèdits)'
+    other: '%{department} (%{count} crèdits)'
   departments:
     Acting: Interpretació
     Actors: Actors
@@ -1936,8 +1934,8 @@ ca-ES:
     filters:
       air_dates:
         air_dates: Dates d'emissió
-        search_all_episodes: Voleu cercar en tots els episodis?
-        search_first_air_date: Voleu cercar per la primera data d'emissió?
+        search_all_episodes: Desitgeu cercar en tots els episodis?
+        search_first_air_date: Desitgeu cercar per la primera data d'emissió?
       availability:
         availabilities: Disponibilitat
         search_all_availabilities: Desitgeu cercar entre totes les opcions?
@@ -2210,10 +2208,10 @@ ca-ES:
         label: El vostre nom d'usuari
         note: Tingueu en compte que els noms d'usuari distingeixen entre majúscules i minúscules.
     report:
-      error: Hi ha hagut un problema en intentar crear l'informe. Hi voleu tornar?
+      error: Hi ha hagut un problema en intentar crear l'informe. Desitgeu tornar-hi?
       submit: Envieu una sol·licitud DMCA de retirada de contingut.
   dont_fallback: Cap (no en facis servir cap altra)
-  duplicate_character_name: Aquest nom de personatge ja existeix, intenteu-ho amb un altre nom
+  duplicate_character_name: Aquest nom de personatge ja existeix, intenteu-ho amb un altre nom.
   edit_list:
     add_edit_items: Edició de títols
     choose_image: Tria d'imatge
@@ -2247,7 +2245,7 @@ ca-ES:
     sent_verification_email: Hem enviat un correu electrònic de verificació a %{email_address}. Reviseu la vostra safata d'entrada (i carpeta de correu brossa) per instruccions de com procedir.
     unsubscribe:
       sad_to_go: "%{username}, ens entristeix veure que te'n vas!"
-      subscription_changed: Els paràmetres de subscripció han estat actualitzats. Podeu editar la configuració visitant els vostres <a href="%{account_link}"=>paràmetres de subscripció</a>.
+      subscription_changed: Els paràmetres de subscripció han estat actualitzats. Podeu editar la configuració visitant els <a href="%{account_link}">paràmetres de subscripció</a>.
       unsubscribe: Dona'm de baixa
       unsubscribed: Us heu <strong>donat de baixa</strong>. Si ho heu fet per error, us podeu tornar a donar d'alta visitant els <a href="%{account_link}">paràmetres de notificació</a>.
   emoji:
@@ -2319,7 +2317,7 @@ ca-ES:
         explanation_1: Si desitgeu debatre les raons de la vostra suspensió o sobre com podeu recuperar l'accés al vostre compte, visiteu l'àrea de missatges clicant l'enllaç de sota.
         title: El vostre compte ha estat suspès
     suspended_user_post:
-      description: Aquesta publicació viola les nostres <a href="%{link}">directrius de la comunitat</a>. A l'usuari que l'ha publicada també se'l pot suspendre.
+      description: Aquesta publicació viola les nostres <a href="%{link}">directrius de la comunitat</a>. L'usuari que l'ha publicada podria haver estat també suspès.
       title: Aquesta publicació s'ha eliminat
     too_many_login_attempts:
       description: 'Hem rebut massa sol·licituds d''inici de sessió des de la vostra direcció IP. Espereu uns segons i torneu a intentar-ho.'
@@ -2336,10 +2334,10 @@ ca-ES:
         anachronism: és anterior al tipus d'estrena %{min_date}
         invalid: no és una data vàlida
     images:
-      couldnt_process: No s'ha pogut processar aquesta imatge
-      not_jpeg: La imatge no és un fitxer JPEG
-      not_png: La imatge no és un fitxer PNG
-      not_svg: La imatge no és un fitxer SVG
+      couldnt_process: No s'ha pogut processar aquesta imatge.
+      not_jpeg: La imatge no és un fitxer JPEG.
+      not_png: La imatge no és un fitxer PNG.
+      not_svg: La imatge no és un fitxer SVG.
     locked:
       genres: El camp dels gèneres està blocat
       keywords: El camp de paraules clau està blocat
@@ -2369,7 +2367,7 @@ ca-ES:
         other: ha de ser en %{count}
       inclusion: ha de ser seleccionat
       invalid: és invàlid
-      invalid_character_name: El nom de personatge no hauria de contenir caràcters especials
+      invalid_character_name: El nom de personatge no hauria de contenir caràcters especials.
       invalid_email_address: no sembla ser una adreça vàlida de correu electrònic
       invalid_password: La contrasenya que heu introduït és invàlida.
       invalid_request: No és possible de completar la sol·licitud.
@@ -2393,7 +2391,7 @@ ca-ES:
       present: ha d'estar en blanc
       required: ha d'existir
       series_status_invalid_to_create_season: està configurat com a "Cancel·lat" o "Finalitzat", per tant, no es poden crear noves temporades.
-      suspected_tv_series: se sospita que és una sèrie o minisèrie ja existent, si n'esteu segur podeu continuar afegint aquest element, però si existeix a la nostra secció de sèries s'eliminarà
+      suspected_tv_series: Sembla que és una sèrie de televisió o minisèrie existent. Encara podeu afegir aquest element si n'esteu segur, però s'eliminarà si ja existeix a la nostra secció de televisió.
       taken: ja s'ha pres
       too_long:
         one: és massa llarg (el màxim és %{count} caràcter)
@@ -3404,7 +3402,7 @@ ca-ES:
     Technical Supervisor: Supervisor tècnic
     Techno Crane Operator: Operador de grua mecanitzada
     Telecine Colorist: Colorista de telecine
-    Teleplay: Teleplay
+    Teleplay: Guionista televisiu
     Temp Music Editor: Editor de música temporal
     Temp Sound Editor: Editor de so temporal
     Textile Artist: Artista tèxtil
@@ -3532,7 +3530,7 @@ ca-ES:
     view_shortcuts: Mostra les dreceres de teclat
   keywords:
     tone:
-      absurd: absurd
+      absurd: absurda
       admiring: admiratiu
       adoring: afectuós
       affectation: afectació
@@ -3572,7 +3570,7 @@ ca-ES:
       comforting: confortant
       commanding: dominant
       compassionate: compassiu
-      complex: complex
+      complex: complexa
       complicated: complicat
       conceited: presumit
       condescending: condescendent
@@ -3655,7 +3653,7 @@ ca-ES:
       lighthearted: alegre
       loving: amorós
       lyrical: líric
-      macabre: macabre
+      macabre: macabra
       malicious: maliciós
       matter of fact: qüestió de fet
       mean spirited: mesquí
@@ -3664,7 +3662,7 @@ ca-ES:
       melodramatic: melodramàtic
       mischievous: trapella
       mocking: falsari
-      modest: modest
+      modest: modesta
       mourning: de dol
       mysterious: misteriós
       negative: negatiu
@@ -3738,7 +3736,7 @@ ca-ES:
     items_seen: Títols que he vist
     list_by: Una llista de
     list_options: Llista opcions
-    login_to_create_list: Registreu-vos per a crear la vostra pròpia llista!
+    login_to_create_list: Registreu-vos per a crear la vostra pròpia llista.
     no_items: No hi ha elements afegits a aquesta llista.
     private: Privada
     public: Pública
@@ -3774,7 +3772,7 @@ ca-ES:
   login_to_create: No trobeu una pel·lícula o una sèrie? Inicieu la sessió per a crear-la.
   login_to_edit: Inicieu la sessió per a editar
   media:
-    adult: Adult
+    adult: Per a adults
     alternative_names:
       add_name: 'Afegiu-hi un nom'
       alternative_names: 'Noms alternatius'
@@ -3805,7 +3803,7 @@ ca-ES:
     character:
       edit:
         appearance:
-          no_records: No s'hi han afegit aparicions
+          no_records: No s'hi han afegit aparicions.
     collection:
       edit:
         parts:
@@ -3923,7 +3921,7 @@ ca-ES:
       visit_instagram: Visiteu-ne l'Instagram
       visit_justwatch: Fitxa a JustWatch
       visit_tiktok: Visiteu-ne el TikTok
-      visit_twitter: Visiteu-ne el compte de Twitter
+      visit_twitter: Visiteu-ne el compte d'X
       visit_youtube: Visiteu-ne el canal de YouTube
     genre:
       movie_page_title: Pel·lícules %{name}
@@ -3980,7 +3978,7 @@ ca-ES:
         production_information:
           add_production_company: Afegiu-hi una productora
           no_records: No s'hi han afegit productores.
-          none_found: No s'han trobat productores coincidents. La voleu crear?
+          none_found: No s'han trobat productores coincidents. Desitgeu crear-la?
           production_company: Productora
         release_information:
           no_records: No s'hi ha afegit cap data d'estrena.
@@ -4064,12 +4062,12 @@ ca-ES:
         one: '%{count} valoració'
         many: '%{count} valoracions'
         other: '%{count} valoracions'
-      removed: La valoració ha estat eliminada
+      removed: La valoració ha estat eliminada.
       score_breakdown: Desglossament de la valoració
       score_distribution: Distribució de les valoracions
       score_history: Historial de valoracions
       score_trend: Tendència de valoracions
-      success: La valoració s'ha desat amb èxit
+      success: La valoració s'ha desat amb èxit.
     shortcut_bar:
       alternative_titles: Títols alternatius
       back_to_series: Torna a la sèrie
@@ -4096,29 +4094,29 @@ ca-ES:
     social_panel:
       discussions:
         currently_subscribed: Us heu subscrit per a rebre una notificació quan algú faci la primera publicació.
-        no_discussions: No hi ha debats de %{item_title}. Enregistreu-vos per a ser el primer!
+        no_discussions: No hi ha debats de %{item_title}. Inicieu la sessió per començar-ne un!
         unsubscribe_me: Anul·la'm la subscripció
-        want_to_be_notified: Voleu que us avisem quan algú faci la primera publicació?
+        want_to_be_notified: Desitgeu que us avisem quan algú faci la primera publicació?
         yes_notify_me: Sí, vull que m'envieu una notificació!
       reviews:
         a_review_by: Una ressenya de %{username}
         by: Escrit per %{username} el %{date}
         featured_review: Ressenya destacada
         no_review:
-          logged_in: No tenim cap ressenya de %{title}. En voleu <a href="%{url}">escriure una</a>?
+          logged_in: No tenim cap ressenya de %{title}. Desitgeu <a href="%{url}">escriure'n una</a>?
           public: No hi ha cap ressenya per a %{title}.
         read_all: Llegiu totes les ressenyes
         read_the_rest: llegiu la resta
         write_review:
           logged_in: Escriviu una ressenya
-          public: Registreu-vos per a escriure una ressenya
+          public: Inicieu sessió per a escriure una ressenya
         written_on: 'Escrit el %{date}'
         like_button_logged_out: 'Inicieu sessió o registreu-vos per a indicar que us agrada aquesta ressenya'
         their_rating: '(la seva valoració)'
         your_rating: '(la vostra valoració)'
         edit_review: 'Edita la ressenya'
         no_featured_review:
-          logged_in: No tenim cap ressenya destacada de %{title}. En voleu <a href="%{url}">escriure una</a>?
+          logged_in: No tenim cap ressenya destacada de %{title}. Desitgeu <a href="%{url}">escriure'n una</a>?
           public: No hi ha cap ressenya destacada per a %{title}.
     translations:
       add_biography: Afegiu la biografia
@@ -4232,7 +4230,7 @@ ca-ES:
         adult:
           adult_show: Sèrie per a adults?
         alternative_names:
-          no_records: No s'han afegit noms alternatius.
+          no_records: No s'hi han afegit títols alternatius.
         content_ratings:
           no_records: No s'han afegit classificacions de contingut.
         creator:
@@ -4283,7 +4281,7 @@ ca-ES:
           season_details_help: Quan tots els episodis d'un grup provenen d'una mateixa temporada, la seva fitxa mostra el pòster i la sinopsi d'aquesta temporada.
           default_order_add_only: Aquest és l'ordre predeterminat de la sèrie; per tant, hi podeu afegir grups i episodis, però no podeu modificar ni eliminar el que ja hi ha.
           translations:
-            discard: Voleu descartar els canvis no desats en aquesta traducció?
+            discard: Desitgeu descartar els canvis no desats en aquesta traducció?
             groups: Grups
             language: Llengua
             original: Original
@@ -4298,12 +4296,12 @@ ca-ES:
           default_order_help: Es mostra per defecte a la pàgina de la sèrie i a la de les temporades, amb les temporades originals accessibles a un sol clic. Només els moderadors poden modificar o eliminar-ne els grups i els episodis.
         networks:
           no_records: No s'hi ha afegit cap cadena.
-          none_found: No s'ha trobat cap cadena coincident. En voleu crear una?
+          none_found: No s'ha trobat cap cadena coincident. Desitgeu crear-ne una?
         regular_cast:
           no_records: No s'hi ha afegit el repartiment habitual.
           no_season: No hi ha creada cap temporada! Cal que hi hagi una temporada per a poder afegir membres habituals del repartiment.
         runtime:
-          add_it: Voleu afegir una durada nova?
+          add_it: Desitgeu afegir una durada nova?
           enter_value: Introduïu el valor en minuts
         seasons:
           no_records: No s'hi han afegit temporades.
@@ -4313,8 +4311,8 @@ ca-ES:
         groups:
           count:
             one: '%{count} grup'
-            many:
-            other:
+            many: '%{count} grups'
+            other: '%{count} grups'
         original_air_date: Data original d'emissió
         combined_episode:
           one: Episodi fusionat, %{count} part
@@ -4522,7 +4520,7 @@ ca-ES:
   no_person_search_results: No hi ha artistes coincidents amb la vostra cerca.
   no_personal_recommendations:
     movie: Per a obtenir recomanacions personals de pel·lícules comenceu per a afegir totes les vostres pel·lícules preferides. En aquest moment probablement us adoneu que a un munt de pel·lícules que recomanem són les que ja heu vist. Per a filtrar-les, valoreu-les! Un cop valorades les filtrarem automàticament.
-    tv: Per a obtenir recomanacions personals de sèries comenceu per a afegir totes les vostres pel·lícules preferides. En aquest moment probablement us adoneu que a un munt de sèries que recomanem són les que ja heu vist. Per a filtrar-les, valoreu-les! Un cop valorades les filtrarem automàticament.
+    tv: Per a obtenir recomanacions personals de sèries comenceu per a afegir totes les vostres sèries preferides. En aquest moment probablement us adoneu que a un munt de sèries que recomanem són les que ja heu vist. Per a filtrar-les, valoreu-les! Un cop valorades les filtrarem automàticament.
   no_rated_movies:
     current_user: No heu valorat cap pel·lícula.
     public: "%{username} no ha valorat cap pel·lícula."
@@ -4542,7 +4540,7 @@ ca-ES:
     public: La llista de seguiment està buida.
   no_writer: No s'hi ha afegit cap guionista.
   not_translated:
-    logged_in: "%{page_title} encara no ha estat traduïda a <strong>%{requested_i18n} (%{requested_language_text})</strong>. Si voleu continuar i crear aquesta traducció, cliqueu el botó de sota."
+    logged_in: "%{page_title} encara no ha estat traduïda a <strong>%{requested_i18n} (%{requested_language_text})</strong>. Si desitgeu continuar i crear aquesta traducció, cliqueu el botó de sota."
     public: '%{page_title} encara no ha estat traduïda <strong>%{requested_i18n} (%{requested_language_text})</strong>. Podeu afegir aquesta traducció <a href="%{signup_link}">registrant-vos</a> per a un compte i <a href="%{login_link}">iniciant sessió</a>.'
   notifications:
     caught_up: Sembla que esteu al dia.
@@ -4717,7 +4715,7 @@ ca-ES:
     watchlist_tv: Cerqueu llistes de seguiment de sèries...
     for_media: 'Cerca una %{media_type}...'
     softcore: 'Pornografia tova'
-  search_text_validation_error: Cal introduir un text vàlid.
+  search_text_validation_error: Cal introduir un terme de cerca vàlid.
   search_tip_1: 'Consell: Podeu fer servir el filtre "y:" per a estrènyer els vostres resultats per any. Exemple: "Star Wars y:1977".'
   season_number_name: Temporada %{season_number}
   season_overview:
@@ -4826,7 +4824,7 @@ ca-ES:
       confirm_delete: Confirmo l'eliminació
       delete_account: Eliminació del compte
       page_title: Elimina el meu compte
-      summary_text: Acabeu d'entrar a la <strong>zona de perill</strong>! Si voleu continuar i eliminar el vostre compte, ho podeu fer entrant la vostra contrasenya a sota i confirmant les indicacions.
+      summary_text: Acabeu d'entrar a la <strong>zona de perill</strong>! Si desitgeu continuar i eliminar el vostre compte, ho podeu fer entrant la vostra contrasenya a sota i confirmant les indicacions.
     import_list:
       import_button: Importa
       import_list: Importa llista
@@ -4859,12 +4857,12 @@ ca-ES:
             row_is_invalid: La filera és invàlida.
             updated_date: Data actualitzada.
           reason: Motiu? (Si és aplicable)
-          summary: Hem estat capaços d'importar un total de %{imported_count} elements de %{total_count} (%{imported_percentage}%) elements que hem detectat en la vostra llista exportada.
+          summary: Hem importat %{imported_count} dels %{total_count} elements (%{imported_percentage}%) que es trobaven a la vostra llista exportada.
         currently_running: La importació s'està executant. Podeu refrescar aquesta pàgina pe veure si s'ha completat.
         import_results: Resultats de la importació
         in_progress:
           import_status: Estat de la importació
-          summary: Hem detectat un nombre total de %{total_count} elements a importar. La importació s'està executant i se us notificarà quan s'hagi completat.
+          summary: Hem detectat un total de %{total_count} elements per a importar. La importació s'està duent a terme en segon pla i rebreu una notificació automàtica quan hagi finalitzat.
       select_csv: Seleccioneu un fitxer CSV
       type:
         favorite: Preferit
@@ -4887,9 +4885,9 @@ ca-ES:
       streaming_services: Serveis de streaming
     notifications:
       api_updates: Envia’m un correu sobre els canvis i actualitzacions de l’API
-      email_new_releases_watchlist: Voleu rebre correus sobre actualitzacions a la llista de seguiment?
-      new_replies_to_threads_created: Voleu observar automàticament els fils que heu creat o on heu respost?
-      new_replies_to_threads_watching: Voleu rebre correus amb les respostes a fils que esteu observant?
+      email_new_releases_watchlist: Desitgeu rebre correus sobre actualitzacions a la llista de seguiment?
+      new_replies_to_threads_created: Desitgeu observar automàticament els fils que heu creat o on heu respost?
+      new_replies_to_threads_watching: Desitgeu rebre correus amb les respostes a fils que esteu observant?
       news_updates: Envia'm un correu electrònic sobre notícies i actualització de productes
       notifications: Notificacions
       page_title: Les meves notificacions
@@ -4898,7 +4896,7 @@ ca-ES:
       avatar:
         current_avatar: Avatar actual
         explain: Actualment, l'única opció que tenim de mostrar un avatar personalitzat és fent servir un servei anomenat <a href="https://www.gravatar.com/" target="_blank">Gravatar</a>. Si desitgeu mostrar-ne un a TMDB, haureu de tindre un compte de Gravatar i assegurar-vos d'afegir la mateixa adreça de correu que heu fet servir per aquí (és com podem enllaçar els dos comptes). En acabat, cliqueu el botó d'actualització i recollirem la nova imatge.
-        explain_gravatar: Si voleu fer servir <a href="https://www.gravatar.com/" target="_blank">Gravatar</a> com a proveïdor del vostre avatar, comproveu que aquí estigueu emprant la mateixa adreça de correu electrònic que a Gravatar. Un cop fet això (i òbviament havent pujat una imatge), cliqueu el botó d'actualització i intentarem carregar la nova imatge.
+        explain_gravatar: Si desitgeu fer servir <a href="https://www.gravatar.com/" target="_blank">Gravatar</a> com a proveïdor del vostre avatar, comproveu que aquí estigueu emprant la mateixa adreça de correu electrònic que a Gravatar. Un cop fet això (i òbviament havent pujat una imatge), cliqueu el botó d'actualització i intentarem carregar la nova imatge.
         not_found: No s'ha trobat cap avatar.
         not_found_add: No s'ha trobat cap avatar. Us agradaria <a href="#">afegir-ne un</a>?
         remove_own: Desitgeu esborrar el vostre avatar?
@@ -4911,7 +4909,7 @@ ca-ES:
         use_gravatar: Desitgeu fer servir Gravatar?
       background:
         background_image: Imatge de fons
-        confirm_remove: Confirmeu, si us plau, que voleu eliminar la vostra imatge de fons. N'esteu segur?
+        confirm_remove: Confirmeu, si us plau, que desitgeu eliminar la vostra imatge de fons. N'esteu segur?
         remove_background: Desitgeu eliminar la imatge de fons?
         set_image: Desitgeu configurar una imatge de fons?
       change_password: Canvi de contrasenya
@@ -4931,7 +4929,7 @@ ca-ES:
         what_is_your_email: Quin és el vostre correu electrònic?
       page_title: El meu perfil
       reset_password_dialog_text: Si confirmeu aquesta petició, us enviarem un correu electrònic amb les instruccions per a reiniciar la contrasenya. N'esteu segur?
-      reset_password_dialog_text2: "<strong>Tingues present</strong> que reiniciant aquesta contrasenya es tancaran totes les sessions actuals."
+      reset_password_dialog_text2: "<strong>Tingueu present</strong> que reiniciant aquesta contrasenya es tancaran totes les sessions actuals."
     sessions:
       api:
         connected_apps: Aplicacions connectades
@@ -4964,7 +4962,7 @@ ca-ES:
     sharing:
       favorite_list:
         favorite_settings: Configuració de la llista de preferits
-        share_on_twitter: Desitgeu compartir els nous preferits a Twitter?
+        share_on_twitter: Desitgeu compartir els preferits nous a X?
         share_publicly: Desitgeu compartir públicament la llista?
       page_title: La meva configuració de compartició
       rated_list:
@@ -4984,10 +4982,10 @@ ca-ES:
         info: Info
         reload_text: Recarregueu aquesta pàgina un cop hàgiu autoritzat el vostre compte!
         service: Servei
-      favorite_message_hint: En marcar un element com a preferit i compartir-lo a Twitter o Facebook...
+      favorite_message_hint: En marcar un element com a preferit i compartir-lo a X o Facebook...
       message_settings: Configuració de missatgeria
       page_title: La meva configuració amb les xarxes socials
-      sharing_message_hint: En compartir un element a Twitter o Facebook...
+      sharing_message_hint: En compartir un element a X o Facebook...
       social_settings: Configuració de xarxes socials
       supported_template_values: 'Valors permesos de plantilla:'
     streaming_services:
@@ -5049,7 +5047,7 @@ ca-ES:
   used_by_developers: TMDB és emprada per més de 400.000 desenvolupadors. <br>Feu una ullada a la seva feina.
   vibes:
     done: Ja estic
-    login: Registreu-vos per a veure el nou sistema de valoració de TMDB.
+    login: Inicieu sessió per a veure el nou sistema de valoració de TMDB.
     mood:
       label: Estat d'ànim
       moods:
@@ -5072,7 +5070,7 @@ ca-ES:
         '20': Munt de fems
         '30': Veritablement dolenta
         '40': No és bona
-        '50': Passable
+        '50': Acceptable
         '60': Està bé
         '70': Força decent
         '80': Veritablement bona
@@ -5112,10 +5110,10 @@ ca-ES:
       Behind the Scenes: Rere els escenaris
       Blooper: Presa falsa
       Bloopers: Preses falses
-      Clip: Curt
+      Clip: Escena
       Clips: Curts
-      Featurette: Featurette
-      Featurettes: Featurettes
+      Featurette: Migmetratge
+      Featurettes: Migmetratges
       Opening Credits: Crèdits inicials
       Recap: Recapitulació
       Recaps: Recapitulacions
