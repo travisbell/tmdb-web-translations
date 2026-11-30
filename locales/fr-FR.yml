@@ -2030,9 +2030,9 @@ fr-FR:
       last_reply_with_datetime_v2: 'Dernière rediffusion le %{date} à %{time}'
       last_reply_with_datetime_and_username_v2: 'Dernière rediffusion par %{username} le %{date} à %{time}'
       posted_by_with_datetime: 'Publié <time class="timeago" datetime="%{time}">%{time}</time>'
-      posted_by_with_datetime_and_username: ''
-      replied_by_with_datetime_and_username: ''
-      replied_by: ''
+      posted_by_with_datetime_and_username: '%{username} a publié <time class="timeago" datetime="%{time}">%{time}</time>'
+      replied_by_with_datetime_and_username: '%{username} a répondu <time class="timeago" datetime="%{time}">%{time}</time>'
+      replied_by: '%{username} a répondu'
     discussion_activity: Activité de la conversation
     email_notifications:
       email_notifications: Notifications par courriel
@@ -2163,12 +2163,12 @@ fr-FR:
     choose_image: Choisir une image / photo
     delete_list: Supprimer la liste
     edit_list: Modifier la liste
-    contributor_notes: ''
-    contributors: ''
-    create_invite_link: ''
-    edit_invite_link: ''
-    invite_contributor: ''
-    list_collaboration: ''
+    contributor_notes: "Vous pouvez inviter d'autres comptes à rejoindre des listes publiques ou privées. \nLes contributeurs peuvent uniquement ajouter et supprimer des éléments, et modifier les commentaires.\nPour inviter un nouveau contributeur, envoyez lui le lien d'invitation par courriel ou messagerie instantanée.\nLes contributeurs doivent posséder un compte TMDB pour accepter l'invitation."
+    contributors: 'Contributeurs'
+    create_invite_link: 'Créer un lien d''invitation'
+    edit_invite_link: 'Modifier le lien d''invitation'
+    invite_contributor: 'Inviter un contributeur'
+    list_collaboration: 'Liste de collaboration'
     no_contributors: ''
     created: ''
     confirm_delete: ''
