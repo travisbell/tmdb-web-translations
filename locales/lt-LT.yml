@@ -1633,9 +1633,7 @@ lt-LT:
 
       '
     ready_to_launch: Tai viskas. Pasirengę paleisti ?
-    record_exists_in_group: 'Įrašas jau yra grupėje.
-
-      '
+    record_exists_in_group: 'Įrašas jau yra grupėje.'
     refresh_list: Atnaujinant sąrašą kilo problema.
     register: Registras
     result: Rezultatai
@@ -1660,9 +1658,7 @@ lt-LT:
     select_backdrop: Pasirinkite scenovaizdį
     select_cast_credit: Pasirinkite baigiamuosius titrus
     select_group_title: Pasirinkite ir grupuokite pavadinimus
-    select_message: 'Pažymėkite visas žvaigždes, kurios vaidino šį personažą. Pavyzdžiui, jei seriale pasikeitė vaidinantis asmuo, pasirinkite abi žvaigždes (pvz., MCU Hulk bus pasirinkta ir Edward Norton, ir Mark Ruffalo).
-
-      '
+    select_message: 'Pažymėkite visas žvaigždes, kurios vaidino šį personažą. Pavyzdžiui, jei seriale pasikeitė vaidinantis asmuo, pasirinkite abi žvaigždes (pvz., MCU Hulk bus pasirinkta ir Edward Norton, ir Mark Ruffalo).'
     select_person: 'Pasirinkite asmenį'
     select_person_association: Pasirinkite asmens susiejimą
     select_person_for_media: 'Pasirinkite naują pasirinktos medijos asmenį
@@ -2390,23 +2386,23 @@ lt-LT:
       email_address_not_routable: nėra nukreipiamas
       empty: 'negali būti tuščias'
       equal_to:
-        one: ''
-        few: ''
-        other: ''
+        one: turi būti lygu %{count}
+        few: turi būti lygu %{count}
+        other: turi būti lygu %{count}
       even: 'turi būti lyginis'
       exclusion: 'rezervuota'
       greater_than:
-        one: ''
-        few: ''
-        other: ''
+        one: turi būti didesnis nei %{count}
+        few: turi būti didesnis nei %{count}
+        other: turi būti didesnis nei %{count}
       greater_than_or_equal_to:
-        one: ''
-        few: ''
-        other: ''
+        one: turi būti didesnis arba lygus %{count}
+        few: turi būti didesnis arba lygus %{count}
+        other: turi būti didesnis arba lygus %{count}
       in:
-        one: ''
-        few: ''
-        other: ''
+        one: turi būti %{count}
+        few: turi būti %{count}
+        other: turi būti %{count}
       inclusion: turi būti pasirinkta
       invalid: negalioja
       invalid_character_name: Personažo varde neturi būti specialiųjų simbolių
@@ -2414,22 +2410,22 @@ lt-LT:
       invalid_password: Įvestas slaptažodis neteisingas.
       invalid_request: Nepavyksta įvykdyti užklausos.
       less_than:
-        one: ''
-        few: ''
-        other: ''
+        one: turi būti mažiau nei %{count}
+        few: turi būti mažiau nei %{count}
+        other: turi būti mažiau nei %{count}
       less_than_or_equal_to:
-        one: ''
-        few: ''
-        other: ''
+        one: turi būti mažiau arba lygu %{count}
+        few: turi būti mažiau arba lygu %{count}
+        other: turi būti mažiau arba lygu %{count}
       model_invalid: '„Patvirtinimas nepavyko: %{errors}“'
       no_characters_found: Personažų nerasta
       not_a_number: 'nėra skaičius'
       not_an_integer: 'turi būti sveikasis skaičius'
       odd: 'turi būti nelyginis'
       other_than:
-        one: ''
-        few: ''
-        other: ''
+        one: turi skirtis nuo %{count}
+        few: turi skirtis nuo %{count}
+        other: turi skirtis nuo %{count}
       present: 'turi būti tuščia'
       required: turi egzistuoti
       series_status_invalid_to_create_season: yra „Atšaukta“ arba „Baigta“, todėl naujų sezonų sukurti negalima.
