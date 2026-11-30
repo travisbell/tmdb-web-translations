@@ -2257,11 +2257,11 @@ fr-FR:
         explanation_1: Si vous souhaitez discuter des raisons qui ont mené à la suspension de votre compte ou bien de la manière par laquelle vous pouvez récupérer son accès, veuillez visiter la zone de messagerie en cliquant sur le lien ci-dessous.
         title: Votre compte a été suspendu
     suspended_user_post:
-      description: Ce message a enfreint nos <a href="%{link}">règles communautaires</a>. L'utilisatrice ou l'utilisateur qui en est responsable peut également avoir été suspendu·e.
+      description: Ce message a enfreint notre <a href="%{link}">règlement de la communauté</a>. L'utilisatrice ou l'utilisateur qui en est responsable peut également avoir été suspendu.
       title: Ce message a été supprimé
     too_many_login_attempts:
-      description: ''
-      title: ''
+      description: 'Nous avons reçu trop de demandes de connexion provenant de votre adresse IP. Veuillez patienter quelques secondes et réessayer.'
+      title: 'Trop de tentatives de connexion'
   errors:
     attributes:
       descriptors:
@@ -2345,11 +2345,11 @@ fr-FR:
         one: n'a pas la bonne longueur (qui doit être de %{count} caractères)
         many: n'ont pas les bonnes longueurs (qui doivent être de %{count} caractères)
         other: n'ont pas les bonnes longueurs (qui doivent être de %{count} caractères)
-      blocked_words: ''
-      duplicate_review: ''
+      blocked_words: 'contient des mots bloqués'
+      duplicate_review: 'La critique existe déjà'
     movie:
       duplicate_cast: Cette personne est déjà présente dans la distribution des rôles du film.
-    nesting: ''
+    nesting: 'imbrication invalide'
     tv:
       create_season_locked: La création de nouvelles saisons a été verrouillée pour cette série.
       duplicate_created_by: Cette personne est déjà enregistrée comme créatrice ou créateur.
@@ -2362,7 +2362,7 @@ fr-FR:
       duplicate_season_episode_crew_member: Cette personne a déjà été ajoutée, en qualité de %{job_name}, à un épisode de cette saison. Les crédits de l'équipe technique doivent être ajoutés soit à une saison, soit à un épisode, mais pas aux deux.
       missing_credit: Le crédit que vous tentiez de modifier n'existe pas.
       missing_person: La personne que vous avez renseignée est introuvable.
-    wrong_count: ''
+    wrong_count: 'la longueur est incorrecte (doit contenir %{count} éléments)'
   failed_email: Votre courriel n'a pas pu être envoyé !
   failed_generic: Un problème est survenu.
   failed_report: Un problème est survenu lors de l'envoi de votre rapport.
@@ -2439,7 +2439,7 @@ fr-FR:
         this_week: Cette semaine
         today: Aujourd'hui
         tv: Émissions télévisées
-      free_to_watch: Gratuits
+      free_to_watch: Regarder gratuitement
       latest_trailers: Bandes-annonces
       leaderboard:
         all_time: Modifications totales
@@ -3686,9 +3686,9 @@ fr-FR:
     total_runtime: Durée totale
     use_grid_view: Utiliser la vue en grille
     use_list_view: Utiliser la vue en liste
-    search: ''
-    no_search_results: ''
-    search_within: ''
+    search: 'Recherche'
+    no_search_results: 'Aucun résultat ne correspond à votre requête.'
+    search_within: 'Recherchez des éléments dans votre liste ...'
   list_messages:
     comment_updated: Commentaire mis à jour !
     image_saved: Image / photo sauvegardée !
@@ -3714,14 +3714,14 @@ fr-FR:
   media:
     adult: Adulte
     alternative_names:
-      add_name: ''
-      alternative_names: ''
-      name: ''
-      no_records: ''
+      add_name: 'Ajouter un nom'
+      alternative_names: 'Noms alternatifs'
+      name: 'Nom'
+      no_records: 'Aucun autre nom n''a été ajouté.'
     award:
       edit:
         adult:
-          adult_award: ''
+          adult_award: 'Récompense pour Adultes'
         title_logos: ''
       header:
         latest_ceremony: ''
