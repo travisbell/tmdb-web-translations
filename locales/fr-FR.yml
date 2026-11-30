@@ -848,8 +848,8 @@ fr-FR:
       verify: ''
     nominations:
       add_nomination: 'Ajoutez une nomination'
-      locked: ''
-      movie: ''
+      locked: 'L''ajout de nouvelles nominations a été désactivé et verrouillé par un modérateur.'
+      movie: 'Film'
       nomination: 'Nomination'
       number:
         one: ''
@@ -857,8 +857,8 @@ fr-FR:
         other: ''
       one: 1 nomination
       other: "%{count} nominations"
-      title: ''
-      shared_with: ''
+      title: 'Nominations'
+      shared_with: 'Partagé avec ...'
       many: "%{count} nominations"
     nominee: Nominé·e
     show_info:
@@ -876,15 +876,15 @@ fr-FR:
       one: 1 victoire
       many: '%{count} victoires'
       other: '%{count} victoires'
-    most_awarded_films: 'Les films les plus récompensés'
-    most_awarded_people: ''
+    most_awarded_films: 'Films les plus récompensés'
+    most_awarded_people: 'Personnes les plus récompensées'
     most_nominated_films: 'Films les plus nominés'
     most_nominated_people: 'Les Personnes les plus nominées'
-    media_page_description: ''
+    media_page_description: 'Consultez les nominations et les victoires pour %{name} sur TMDB. %{name} a reçu %{nominations} et %{wins}.'
   back_options:
-    award: ''
+    award: 'Retour à la récompense'
     back: Retour
-    ceremony: ''
+    ceremony: 'Retour à la cérémonie'
     episode: Retour à l'épisode
     episode_groups: Retour aux groupes d'épisodes
     episode_list: Retour à la liste des épisodes
@@ -1340,9 +1340,9 @@ fr-FR:
         '1':
           meaning: Cette classification d'âge concerne les programmes adaptés à tous les âges. Ce programme comprend généralement des programmes conçus pour les enfants ou les familles.
         '2':
-          meaning: Cette classification d'âge concerne les émissions susceptibles de contenir du matériel inapproprié pour les enfants de moins de 7 ans. La discrétion des parents doit être utilisée. Certains programmes de dessins animés qui ne sont pas considérés strictement comme « éducatifs » et les films classés « G » ou « PG » en Amérique du Nord peuvent tomber dans la catégorie 7.
+          meaning: Cette classification concerne des programmes pouvant contenir des éléments inappropriés pour les enfants de moins de 7 ans, et le contrôle parental devrait être utilisé. Certains programmes de dessins animés qui ne sont pas considérés strictement comme "éducatifs" et les films classés "G" ou "PG" en Amérique du Nord peuvent tomber dans cette catégorie.
         '3':
-          meaning: Cette classification d'âge concerne les programmes jugés inappropriés pour les moins de 12 ans. La discrétion des parents doit être utilisée. Habituellement utilisée pour les animations qui contiennent des thèmes ou de la violence plus forts que ceux conçus pour les enfants, ou pour des émissions de téléréalité qui contiennent une violence, des thèmes ou un langage légers.
+          meaning: Cette classification d'âge concerne les programmes jugés inappropriés pour les moins de 12 ans, et le contrôle parental devrait être utilisé. Elle est habituellement utilisée pour les programmes qui contiennent des thèmes ou de la violence plus forts que ceux conçus pour les enfants, ou les émissions de téléréalité présentant une violence, des thèmes ou un langage moins sévères.
         '4':
           meaning: Cette classification d'âge concerne les programmes qui contiennent du matériel pouvant ne pas convenir aux enfants de moins de 15 ans. La discrétion des parents doit être utilisée. Les exemples incluent la plupart des dramatiques et des émissions de paroles sur « OTA (over-the-air) TV » (« KBS », « MBC », « SBS »), et de nombreuses séries / émissions dramatiques américaines sur les chaînes de télévision par câble comme « OCN » et « OnStyle ». Les programmes qui portent cette classification d'âge peuvent inclure des thèmes pour adultes, du langage, des inférences sexuelles et de la violence modérés à forts. Comme pour la classification d'âge « TV-MA » en Amérique du Nord, cette classification est généralement appliquée aux évènements en direct où l'occurrence d'un dialogue inapproprié est imprévisible. Depuis 2007, cette classification d'âge est la classification la plus utilisée pour la télévision.
         '5':
@@ -1481,7 +1481,7 @@ fr-FR:
     backdrop_image_message: Voici quelques images / photos d'arrière-plan que nous avons dénichées pour vous pour l'en-tête. Veuillez en sélectionner une, deux ou trois afin de le mettre à jour.
     backdrop_oops_message: Oups ! Vous ne pouvez pas sélectionner plus de 3 images / photos d'en-tête.
     backdrop_window_title: Choisir une photo d'arrière-plan pour le personnage
-    below_is_example_text: Vous trouverez ci-dessous un exemple de l'apparence que prendra la page Batman. Veuillez parcourir les informations ci-dessous,<br>les vérifier, puis enregistrez la page afin de la lancer sur TMDB.
+    below_is_example_text: Vous trouverez ci-dessous un exemple de l'apparence que prendra la page Batman. Veuillez parcourir les informations ci-dessous,<br>et les vérifier, avant d'enregistrer la page et de la charger sur TMDB.
     cancel_edits: Annuler les modifications
     character_backdrop_photo: Photo d'arrière-plan du personnage
     character_bio: Biographie du personnage
@@ -1501,7 +1501,7 @@ fr-FR:
     choose_header_images: Sélectionner des images / photos d'en-tête
     choose_reason: Vous devez choisir une raison.
     community: COMMUNAUTÉ
-    confirm_buffer_time: Le temps de mise en mémoire tampon est-il requis pour poursuivre la modification ?
+    confirm_buffer_time: Veuillez confirmer si un délai tampon est nécessaire pour poursuivre la modification.
     confirmation: Confirmation
     continue: Continuer
     contribute: Contribuez à notre base de données
@@ -1515,7 +1515,7 @@ fr-FR:
     delete_backdrop: Supprimer l'arrière-plan
     delete_character: Supprimer le personnage
     delete_group: Supprimer le groupe
-    delete_group_check: Voulez-vous vraiment supprimer ce groupe ?
+    delete_group_check: Êtes vous sûrs de vouloir supprimer ce groupe ?
     do_you_want_continue: Voulez-vous continuer ?
     done_editing: Avez-vous terminé vos modifications ?
     drag_title: Faites glisser le titre pour créer un nouveau groupe
@@ -1628,21 +1628,21 @@ fr-FR:
     select_backdrop: Sélectionner un arrière-plan
     select_cast_credit: Veuillez sélectionner un crédit de distribution des rôles
     select_group_title: Sélectionner et regrouper les titres
-    select_message: Sélectionnez toutes les vedettes qui ont interprété cette version du personnage. Par exemple, pour une émission télévisée ou une saga de films, si la personne qui interprète le personnage a été changée au fil des tournages, vous devrez alors sélectionner plusieurs vedettes. Si nous prenons l'exemple précis du personnage de Hulk, tiré de l'univers cinématographique Marvel, à la fois Edward Norton et Mark Ruffalo devront être sélectionnés.
+    select_message: Sélectionnez tous les acteurs ayant incarné cette version du personnage. Par exemple, dans une série, si l'acteur qui interprète le personnage a changé, veuillez sélectionner les deux (par exemple, Edward Norton et Mark Ruffalo seraient tous deux sélectionnés pour le Hulk du MCU)
     select_person: Sélectionner une personne
     select_person_association: Sélectionner une association de personne
-    select_person_for_media: Veuillez sélectionner une nouvelle personne pour le média sélectionné
-    selected_appearance_linked_to_character: La ou les apparition(s) sélectionnée(s) sera / seront liée(s) au personnage.
+    select_person_for_media: Veuillez sélectionner une nouvelle personne pour le média sélectionné.
+    selected_appearance_linked_to_character: L'apparence sélectionnée sera liée au personnage.
     session_expired: La session a expiré !
     session_inactive: La session était inactive depuis trop longtemps.
     session_over_so_redirect: La session a expiré. Cliquer sur OK vous redirigera vers la page du personnage.
-    session_timeout: La limite de la durée de la session a été atteinte.
+    session_timeout: Délai d'expiration de la session atteint
     session_timeout_continue: Votre session va s'achever sous peu. Voulez-vous vraiment poursuivre votre session ?
     star: Vedette
     submit: Soumettre
     submit_and_preview: Prévisualiser et soumettre
-    submit_confirmation: Voulez-vous vraiment le soumettre ?
-    submitted: Soumis !
+    submit_confirmation: <h3>Hé <strong>%{user}</strong>! Bien joué !</h3> Êtes vous sûr de vouloir le soumettre ?
+    submitted: Transmis
     suggested_backdrops: Sélectionner les arrière-plans suggérés
     suggested_backdrops_not_available: Aucun arrière-plan suggéré n'est disponible !
     suggested_character_backdrop_photos: Photos d'arrière-plan de personnage suggérées
@@ -1650,7 +1650,7 @@ fr-FR:
     switch_mode_translate: Basculer vers le mode %{available_language} à traduire.
     switch_to_edit_mode: Basculer vers le mode de modification
     switch_translate_mode: Basculer vers le mode de traduction
-    text_for_character_card: Les personnages sont dorénavant pris en charge. Cela permet à la communauté TMDB de répertorier les apparitions de personnages entre les franchises, mais également au travers des émissions télévisées et des films.
+    text_for_character_card: Nous prenons désormais en charge les personnages, ce qui permet à la communauté de suivre leurs apparitions dans différentes franchises, à la télévision comme au cinéma.
     title_drag_info: Tous les titres que vous souhaitez ajouter peuvent être glissés-déposés vers la barre latérale gauche.
     total_Results: Total de résultats
     total_appearance: Apparitions cumulées
@@ -1660,7 +1660,7 @@ fr-FR:
     tv: Émission télévisée
     tv_titles: Titres d'émissions télévisées
     unloading_message: Décharger cette page peut causer la perte de données. Que souhaitez-vous faire ?
-    unlock_existing_appearances: Déverrouiller les apparitions existantes.
+    unlock_existing_appearances: Déverrouiller les apparitions existantes
     unsaved_change_lost: Toutes les modifications non enregistrées seront perdues !
     unsaved_will_lost_want_to_continue: 'Toutes les modifications non enregistrées seront perdues. Voulez-vous vraiment continuer ?'
     update_backdrop: Mettre à jour l'arrière-plan
@@ -1676,7 +1676,7 @@ fr-FR:
     view_by: Vu par
     want_to_delete_group: Voulez-vous vraiment supprimer ce groupe ?
     want_to_go_back: Voulez-vous vraiment y retourner ?
-    welcome_message: 'Bienvenue au sein de la communauté de TMDB dans laquelle vous pouvez :'
+    welcome_message: 'Bienvenue au sein de la communauté de The Movie Database dans laquelle vous pouvez:'
     what_next: Que voulez-vous faire ensuite ?
   character name: Nom du personnage
   collection_includes: Comprend %{movie_titles}
