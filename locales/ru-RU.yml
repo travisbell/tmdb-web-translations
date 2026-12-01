@@ -482,7 +482,7 @@ ru-RU:
   URL: URL
   Upcoming Movies: Ожидаемые фильмы
   Update: Обновить
-  Upload Logo: Выгрузить логотип
+  Upload Logo: Загрузить логотип
   User Score: Рейтинг
   Username: Имя пользователя
   Value: 'Значение'
@@ -508,7 +508,7 @@ ru-RU:
   Website Terms: Условия обслуживания вeбсайта
   Website Updates: Обновления вeбсайта
   Wrappers & Libraries: Врапперы и библиотеки
-  Written by: 'Сценарий'
+  Written by: 'Сценарист'
   Year: Год
   'Yes': Да
   Your lists: Ваши списки
@@ -1086,7 +1086,7 @@ ru-RU:
         '3':
           meaning: Фильм может содержать жестокое насилие, кровь или ужасы/террор, которые люди могут счесть нежелательными.
         '4':
-          meaning: Фильм может содержать сцены секса, наготу или сексуальный диалог/намёки, которые люди могут счесть нежелательными (несмотря на то, что сцены секса и наготы строго подвергаются цензуре со стороны LPF).
+          meaning: '(Секс: «Сексуальный контент») — Фильм может содержать сцены секса, обнажение или сексуальные диалоги/намёки, которые могут показаться неприемлемыми (хотя сцены секса и обнажения строго вырезаются цензурой LPF.)'
         '5':
           meaning: Фильм может содержать элементы, которые включают религиозные, социальные или политические аспекты, которые люди могут счесть нежелательными. Редко используемый.
         '6':
@@ -1491,21 +1491,21 @@ ru-RU:
     check_it_out: Проверить
     check_out_bible: '<p>Пожалуйста, ознакомьтесь с <a target="_blank" href=''%{bible}''>руководством по внесению данных</a>, чтобы узнать больше о добавлении информации в The Movie Database.</p>'
     choose_a_character: Выберите персонажа
-    choose_a_character_info: ''
+    choose_a_character_info: 'Добавление персонажа означает связывание появлений актёра или актрисы в конкретной роли. Например, трилогия «Тёмный рыцарь» (три фильма), в которой Кристиан Бейл играет Брюса Уэйна / Бэтмена. Эти три появления в роли считаются одним персонажем.'
     choose_backdrop: 'Выбирете фоновое изображение'
     choose_header_images: 'Выбрать изображения для шапки'
     choose_reason: 'Вам необходимо выбрать причину.'
     community: 'СООБЩЕСТВО'
-    confirm_buffer_time: ''
-    confirmation: ''
+    confirm_buffer_time: 'Пожалуйста, подтвердите, требуется ли буферное время для продолжения редактирования.'
+    confirmation: 'Подтверждение'
     continue: 'Продолжение'
-    contribute: ''
-    correct_errors_in_forms: ''
-    create_overview: ''
-    create_overview_bio_help: ''
-    create_overview_help: ''
+    contribute: 'Добавить в нашу базу данных'
+    correct_errors_in_forms: 'Пожалуйста, исправьте ошибки в полях формы.'
+    create_overview: 'Создать обзор'
+    create_overview_bio_help: 'Пожалуйста, напишите биографию для этой конкретной версии персонажа, поскольку у него много воплощений.'
+    create_overview_help: 'Помогите нам заполнить биографию этого персонажа на основе его появлений в фильмах и сериалах.'
     create_overview_name_help: Пожалуйста, меняйте имя персонажа только по определенной причине или на обычное имя, под которым он известен.
-    create_overview_note: ''
+    create_overview_note: 'Актёр и его портрет не могут быть изменены здесь.'
     default_language_results_text: Результаты показаны на «en-US», поскольку по запросу на выбранном языке совпадений не найдено.
     delete_backdrop: Удалить фоновое изображение
     delete_character: 'Удалить персонажа'
@@ -1540,8 +1540,8 @@ ru-RU:
     group_name: 'Имя группы'
     group_name_already_exists: ''
     group_name_required: Требуется указать название группы.
-    groups_minimum_appearance_msg: ''
-    groups_not_present: ''
+    groups_minimum_appearance_msg: 'У группы должно быть хотя бы одно появление. Пожалуйста, добавьте появление.'
+    groups_not_present: 'Для этого персонажа ещё не добавлено ни одной группы.'
     headshot: ''
     headshot_window_title: ''
     help_our_mods: 'Помочь нашим модераторам'
@@ -1568,9 +1568,9 @@ ru-RU:
     movie_titles: 'Названия фильмов'
     name: 'Имя'
     navigate_to_dashboard: ''
-    navigate_to_master: ''
-    need_help: ''
-    new_to_tmdb: ''
+    navigate_to_master: 'Перейти на главную страницу'
+    need_help: 'Нужна помощь?'
+    new_to_tmdb: 'Впервые на TMDb'
     next: ''
     next_edit_groups: ''
     next_launch_page: ''
@@ -1586,12 +1586,12 @@ ru-RU:
     note_info: 'Для продолжения, выберите человека из выпадающего списка.'
     note_mods: ''
     okay: ''
-    optional: ''
-    page_is_live: ''
+    optional: 'необязательно'
+    page_is_live: 'Страница уже опубликована!'
     person: ''
     person_image_association: ''
-    placeholder_synopsis: ''
-    played_by: ''
+    placeholder_synopsis: 'Введите краткое описание персонажа здесь'
+    played_by: 'Исполнитель роли'
     please_select_a_person: ''
     popularity_weight: ''
     popularity_weight_multiplier: ''
@@ -2319,7 +2319,7 @@ ru-RU:
       present: ''
       required: должно быть
       series_status_invalid_to_create_season: указывается как, либо «Прекращено», либо «Закончено», поэтому новые сезоны нельзя создать.
-      suspected_tv_series: предположительно, является существующим сериалом или минисериалом. Вы можете продолжить добавление этого элемента, если вы уверены, но если он уже существует в нашем разделе сериалов, то будет удален.
+      suspected_tv_series: Похоже, это существующий сериал или мини-сериал. Вы всё равно можете добавить его, если уверены, но он будет удалён, если уже есть в нашем разделе сериалов.
       taken: уже занято
       too_long:
         one: ''
@@ -3825,7 +3825,7 @@ ru-RU:
         bible: Для получения справки по правке в TMDB, нажмите «?» и читайте Библию участия.
         character: ''
         homepage: Только официальные сайты. Любительские сайты запрещены.
-        logo_format: Поддерживаются SVG и PNG. SVG предпочтительнее, поскольку они независимы от разрешения.
+        logo_format: Поддерживаются форматы SVG и PNG. Предпочтительнее SVG, поскольку он не зависит от разрешения.
         original_title: Исходное название должно вводиться на исходном языке. В большинстве случаев он должен совпадать с языком, выбранным в поле "исходный язык".
         overview: При написании обзора старайтесь быть кратким, четким и избегать спойлеров.
         social_links: Социальные ссылки только для официальных (подтверждённых) страниц. Любительские страницы не разрешены.
@@ -3834,17 +3834,17 @@ ru-RU:
       translation_already_exists: ''
       translation_not_found: ''
       unlock_all_appearances: ''
-      upload_logo: Выгрузить логотип
+      upload_logo: Загрузить логотип
       videos:
         locked: ''
     external_links:
       visit_facebook: Посетить Facebook
-      visit_homepage: Посетить Домашнюю страницу
+      visit_homepage: Посетить домашнюю страницу
       visit_instagram: Посетить Instagram
-      visit_justwatch: Перейти на сайт JustWatch
-      visit_tiktok: ''
-      visit_twitter: Посетить Twitter
-      visit_youtube: ''
+      visit_justwatch: Посетить JustWatch
+      visit_tiktok: 'Посетить TikTok'
+      visit_twitter: Посетить X
+      visit_youtube: 'Посетить YouTube'
     genre:
       movie_page_title: "%{name} фильмы"
       tv_page_title: "%{name} сериалы"
@@ -4593,7 +4593,7 @@ ru-RU:
       notification:
         finished_import: Импорт закончен!
         started_import: Импорт начинается...
-      page_title: Выгрузить список
+      page_title: Импортировать список
       previous:
         date: Дата
         imported: Импортировано
@@ -4615,12 +4615,12 @@ ru-RU:
             row_is_invalid: Эта строка неверна.
             updated_date: Дата обновлена.
           reason: Причина? (Если применимо)
-          summary: Нам удалось импортировать всего %{imported_count} из %{total_count} (%{imported_percentage}%) элементов, которые мы обнаружили в экспортируемом списке.
+          summary: Мы импортировали %{imported_count} из %{total_count} элементов (%{imported_percentage}%), найденных в вашем экспортированном списке.
         currently_running: Выполняется импорт. Вы можете обновить эту страницу, чтобы узнать, завершен ли он.
         import_results: Импортировать Результаты
         in_progress:
           import_status: Импортировать Статус
-          summary: Обнаружено %{total_count} элементов для импорта. Импорт в настоящее время выполняется в фоновом режиме, и вы будете автоматически уведомлены, когда он будет завершен.
+          summary: 'Найдено элементов для импорта: %{total_count}. Сейчас импорт выполняется в фоновом режиме, и вы будете автоматически уведомлены, когда он будет завершён.'
       select_csv: Выберите CSV файл
       type:
         favorite: Избранное
@@ -4654,16 +4654,16 @@ ru-RU:
       avatar:
         current_avatar: Текущий аватар
         explain: На данный момент, свой аватар можно поставить только при помощи сервиса <a href="https://www.gravatar.com/" target="_blank">Gravatar</a>. Если Вы хотите установить произвольный аватар на TMDB, Вам необходимо зарегистрировать учётную запись Gravatar, привязав к нему адрес э-почты, используемый на этом сайте. Когда сделаете это, нажмите кнопку обновить ниже.
-        explain_gravatar: Если Вы хотите использовать сервис <a href="https://www.gravatar.com/" target="_blank">Gravatar</a>, как источник своего аватара, убедитесь, что на Gravatar добавлен тот же адрес э-почты, используемый на этом сайте. Если все верно (и вы не забыли загрузить изображение), нажмите кнопку обновления аватара ниже.
+        explain_gravatar: Если вы хотите использовать сервис <a href="[https://www.gravatar.com/](https://www.gravatar.com/)" target="_blank">Gravatar</a> как источник своего аватара, убедитесь, что на Gravatar добавлен тот же адрес электронной почты, который вы используете здесь. Когда всё будет готово (и, конечно, вы загрузите изображение), нажмите кнопку обновления ниже, и мы постараемся загрузить ваше новое изображение.
         not_found: Аватар не найден.
         not_found_add: Аватар не найден. Хотите <a href="#">добавить</a>?
         remove_own: Удалить аватар?
         update_avatar: Обновить аватар
         update_gravatar: Обновить Gravatar?
         updated: Аватар обновлен!
-        upload_avatar: Выгрузить аватар
-        upload_own: Выгрузить свой аватар?
-        upload_window_tip: Используйте форму ниже, чтобы выгрузить фотографию. Если она не квадратная, мы её обрежем.
+        upload_avatar: Загрузить аватар
+        upload_own: Загрузить свой?
+        upload_window_tip: Выберите файл ниже, чтобы загрузить свой аватар. Если изображение ещё не квадратное, мы автоматически обрежем его до квадрата.
         use_gravatar: Использовать Gravatar?
       background:
         background_image: Фоновое изображение
@@ -4671,7 +4671,7 @@ ru-RU:
         remove_background: Удалить фоновое изображение?
         set_image: Задать фоновое изображение?
       change_password: Сменить пароль
-      edit_profile: Править Профиль
+      edit_profile: Править профиль
       email:
         invalid_dialog_title: Сбросить адрес э-почты?
         reset_button: Сбросить и отправить?
@@ -4720,7 +4720,7 @@ ru-RU:
     sharing:
       favorite_list:
         favorite_settings: Параметры списка Избранного
-        share_on_twitter: Поделиться новыми избранными на Twitter?
+        share_on_twitter: Поделиться новым избранным в X?
         share_publicly: Поделиться этим списком публично?
       page_title: Чем делиться
       rated_list:
@@ -4740,10 +4740,10 @@ ru-RU:
         info: Инфо
         reload_text: Перезагрузите эту страницу после авторизации учётной записи!
         service: Служба
-      favorite_message_hint: При пометке элемента в качестве избранного и публикации в Twitter или Facebook...
+      favorite_message_hint: Когда вы отмечаете элемент как избранное и делитесь им в X или Facebook...
       message_settings: Параметры сообщения
       page_title: Настройки соцсетей
-      sharing_message_hint: При публикации элемента в Twitter или Facebook...
+      sharing_message_hint: При публикации элемента в X или Facebook...
       social_settings: Параметры социальных сетей
       supported_template_values: 'Поддерживаемые значения шаблона:'
     streaming_services:
@@ -4757,7 +4757,7 @@ ru-RU:
       contribute: Внесение и улучшение информации в нашей базе данных
       discussions: Участие в обсуждениях фильмов и телепередач
       find_something_to_watch: ''
-      keep_track: Отслеживать избранные фильмы и сериалы и получать на их основе рекомендации
+      keep_track: Отслеживать любимые фильмы и сериалы и получать рекомендации на их основе.
       log_movies: Журналировать отслеживаемые фильмы и телепередачи
     by_clicking_agree_to_terms: Нажимая кнопку «Зарегистрироваться» ниже, я подтверждаю, что я прочитал и согласен с Условиями использования TMDB и Политикой конфиденциальности.
     javascript_required: Для продолжения требуется JavaScript.
@@ -4799,9 +4799,9 @@ ru-RU:
     many: переводов
   upload_backdrop: Загрузить фоновое изображение
   upload_headshot: ''
-  upload_poster: Выгрузить постер
-  upload_profile: Выгрузить профиль
-  upload_title_logo: ''
+  upload_poster: Загрузить постер
+  upload_profile: Загрузить профиль
+  upload_title_logo: 'Загрузить логотип заголовка'
   used_by_developers: TMDB используется более чем 400 тыс. разработчиками.<br>Ознакомитесь с их наработками ниже.
   vibes:
     done: ''
