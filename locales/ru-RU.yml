@@ -24,7 +24,7 @@ ru-RU:
   Account Filtering: Фильтровать учётную запись
   Add Alternative Name: Добавить альтернативное имя
   Add Alternative Title: Добавить альтернативное название
-  Add Backdrop: Добавить задник
+  Add Backdrop: Добавить фоновое изображение
   Add Content Rating: Добавить возрастную категорию
   Add Creator: Добавить создателя
   Add Data & Content: Добавить дату и содержание
@@ -52,7 +52,7 @@ ru-RU:
   Add to list: Добавить в список
   Add to your favorite list: Добавить в свой список избранных
   Add to your watchlist: Добавить в свой список отслеживания
-  Added By: 'Добавлено:'
+  Added By: 'Добавлено'
   Added to Watchlist: Добавлено в список отслеживания
   Adding & Editing Content: Добавление и правка содержания
   Address 1: Адрес 1
@@ -64,7 +64,7 @@ ru-RU:
   Also Known As: Также известность как
   Alternative Names: Альтернативные имена
   Alternative Titles: Альтернативные названия
-  Apiary Documentation: Документация по API
+  Apiary Documentation: Документация Apiary
   App Directory: Каталог приложений
   App Showcase: Презентация приложений
   Appearances: 'Внешний вид'
@@ -81,7 +81,7 @@ ru-RU:
   Auto: Авто
   Awards: 'Награды'
   Back to top: Наверх
-  Backdrop Card View: Вид задник-карты
+  Backdrop Card View: Карточки с фоновыми изображениями
   Bad Image: Негодное изображение
   Best Match: Лучшее совпадение
   Biography: Биография
@@ -123,7 +123,7 @@ ru-RU:
   Create Application: Создать приложение
   Create New List: Создать новый список
   Create Translation: Создать перевод
-  Created By: 'Создано:'
+  Created By: 'Создано'
   Credits: Авторство
   Crew: Съёмочный состав
   Currently Airing TV Shows: Текущие сериалы в эфире
@@ -147,9 +147,9 @@ ru-RU:
   Desktop Application: Настольное приложение
   Destination Record: Место назначения записи
   Details: Подробности
-  Developed By: 'Разработано:'
+  Developed By: 'Разработано'
   Digital: Цифровой
-  Directed by: 'Режиссёр:'
+  Directed by: 'Режиссёр'
   Directory: Каталог
   Discover Examples: Ознакомиться с примерами
   Discover New Movies: Ознакомьтесь с новыми фильмами
@@ -196,7 +196,7 @@ ru-RU:
   Featured Crew: Постановщики
   Featured Lists: Рекомендуемые списки
   Filter: Фильтр
-  Filter Profanity?: Отсеивать непристойности?
+  Filter Profanity?: Фильтровать нецензурную лексику?
   Filter by genre: Фильтровать по жанру
   Filter by genres: Фильтровать по жанрам
   Filter by keywords: Фильтровать по ключевым словам
@@ -256,7 +256,7 @@ ru-RU:
   Lists: Списки
   Load More: Загрузить ещё
   Locked?: Заблокировано?
-  Login to Add a Backdrop: Войти для добавления задника
+  Login to Add a Backdrop: Войти, чтобы добавить фоновое изображение
   Login to Add a Poster: Войти для добавления постера
   Login to Add a Video: Войти для добавления видеоролика
   Login to Edit Cast & Crew: Войти для правки актёрского и съёмочного состава
@@ -267,7 +267,7 @@ ru-RU:
   Login to create and edit custom lists: Войти для создания и правки своих списков
   Login to rate this TV show: Авторизуйтесь для оценки этого сериала
   Login to rate this movie: Авторизуйтесь для оценки этого фильма
-  Login to report an issue: Войти для для отчёта о проблеме
+  Login to report an issue: Войдите, чтобы сообщить о проблеме
   Logo: Логотип
   Logout: Выйти
   Mark as Favorite: Добавить в Избранное
@@ -482,13 +482,13 @@ ru-RU:
   URL: URL
   Upcoming Movies: Ожидаемые фильмы
   Update: Обновить
-  Upload Logo: Выгрузить логотип
+  Upload Logo: Загрузить логотип
   User Score: Рейтинг
   Username: Имя пользователя
   Value: 'Значение'
   Video?: Видео?
   View: Вид
-  View All Backdrops: Смотреть все задники
+  View All Backdrops: Смотреть все фоновые изображения
   View All Episode Images: Смотреть все изображения эпизодов
   View All Episodes: Смотреть все эпизоды
   View All Posters: Смотреть все постеры
@@ -508,7 +508,7 @@ ru-RU:
   Website Terms: Условия обслуживания вeбсайта
   Website Updates: Обновления вeбсайта
   Wrappers & Libraries: Врапперы и библиотеки
-  Written by: 'Сценарий:'
+  Written by: 'Сценарист'
   Year: Год
   'Yes': Да
   Your lists: Ваши списки
@@ -517,7 +517,7 @@ ru-RU:
   account:
     reviews:
       delete:
-        message: 'Это действие навсегда удалит рецензию и не может быть отменено.'
+        message: 'Удаление этой рецензии необратимо и не может быть отменено.'
   account_drop_down:
     discussions: Обсуждения
     edit_profile: Править профиль
@@ -592,9 +592,9 @@ ru-RU:
             Messages: Сообщения
             type: Тип
         notifications:
-          one: Уведомления
-          few:
-          many:
+          one: Уведомление
+          few: Уведомления
+          many: Уведомлений
         number_of_items:
           one: '%{count} Уведомление'
           few: '%{count} Уведомления'
@@ -718,13 +718,13 @@ ru-RU:
         public: Список отслеживания %{username}
       next_month: Следующий месяц
       no_upcoming_movies:
-        one: В списке отслеживания нет ожидаемых фильмов. Однако есть %{count} элемент в списке.
-        few: В списке отслеживания нет ожидаемых фильмов. Однако есть %{count} элемента в списке.
-        many: В списке отслеживания нет ожидаемых фильмов. Однако есть %{count} элементов в списке.
+        one: Ожидаемых фильмов нет. Однако в вашем списке отслеживания есть %{count} элемент.
+        few: Ожидаемых фильмов нет. Однако в вашем списке отслеживания есть %{count} элемента.
+        many: Ожидаемых фильмов нет. Однако в вашем списке отслеживания есть %{count} элементов.
       no_upcoming_tv_shows:
-        one: В списке отслеживания нет ожидаемых сериалов. Однако есть %{count} элемент в списке.
-        few: В списке отслеживания нет ожидаемых сериалов. Однако есть %{count} элемента в списке.
-        many: В списке отслеживания нет ожидаемых сериалов. Однако есть %{count} элементов в списке.
+        one: Ожидаемых сериалов нет. Однако в вашем списке отслеживания есть %{count} элемент.
+        few: Ожидаемых сериалов нет. Однако в вашем списке отслеживания есть %{count} элемента.
+        many: Ожидаемых сериалов нет. Однако в вашем списке отслеживания есть %{count} элементов.
       page_title:
         page_owner: Мой список отслеживания
         public: Список отслеживания %{username}
@@ -831,8 +831,8 @@ ru-RU:
       location: 'Место проведения'
       locked: 'Добавление новых церемоний отключено и заблокировано модератором.'
       number: 'Номер'
-      release_date_max: ''
-      release_date_min: ''
+      release_date_max: 'Максимальная дата выхода'
+      release_date_min: 'Минимальная дата выхода'
       title: 'Церемонии'
     field:
       homepage: 'Домашняя страница'
@@ -840,7 +840,7 @@ ru-RU:
       overview: 'Обзор'
     new_award:
       award_details: 'Подробности награды'
-      click_next: 'Этот мастер из 3 шагов проведёт вас через процесс создания. Чтобы начать, нажмите "Далее".'
+      click_next: 'Этот пошаговый мастер из трёх этапов проведёт вас через создание награды. Чтобы начать, нажмите «Далее».'
       getting_started: 'Начало работы'
       header_1: 'Новая награда'
       header_2: 'Добавить новую награду'
@@ -854,17 +854,17 @@ ru-RU:
       one: '1 номинация'
       other: '%{count} номинаций'
       title: 'Номинации'
-      shared_with: ''
-    nominee: ''
+      shared_with: 'Разделена с...'
+    nominee: 'Номинант'
     show_info:
-      directed_by: ''
-      hosted_by: ''
-      location: ''
-      network: ''
-      preshow_hosts: ''
-      produced_by: ''
+      directed_by: 'Режиссёр'
+      hosted_by: 'Ведущий'
+      location: 'Место проведения'
+      network: 'Телесеть'
+      preshow_hosts: 'Ведущие предварительного шоу'
+      produced_by: 'Продюсер'
       runtime: 'Продолжительность'
-      title: ''
+      title: 'Информация о шоу'
     title: 'Награды'
     winner: 'Победитель'
     wins:
@@ -872,14 +872,14 @@ ru-RU:
       few: '%{count} Победителя'
       many: '%{count} Победителей'
     most_awarded_films: 'Самые награждаемые фильмы'
-    most_awarded_people: ''
-    most_nominated_films: ''
-    most_nominated_people: ''
-    media_page_description: ''
+    most_awarded_people: 'Самые титулованные персоны'
+    most_nominated_films: 'Фильмы с наибольшим числом номинаций'
+    most_nominated_people: 'Персоны с наибольшим числом номинаций'
+    media_page_description: 'Посмотрите номинации и победы «%{name}» на TMDB. В активе «%{name}» — %{nominations} и %{wins}.'
   back_options:
-    award: ''
+    award: 'Вернуться к награде'
     back: Назад
-    ceremony: ''
+    ceremony: 'Вернуться к церемонии'
     episode: Назад к эпизоду
     episode_groups: Назад к группе эпизодов
     episode_list: Назад к списку эпизодов
@@ -938,7 +938,7 @@ ru-RU:
           meaning: Не рекомендуется для детей младше 18 лет. Сцены откровенного полового акта, инцеста, педофилии, одобрения использования запрещенных наркотических средств и насилия с сильным изобразительным воздействием.
       CA:
         '1':
-          meaning: Все возрасты.
+          meaning: Для всех возрастов.
         '2':
           meaning: Рекомендуется сопровождение родителей. Нет ограничений по возрасту, но некоторые материалы могут подходить не ко всем детям.
         '3':
@@ -1029,7 +1029,7 @@ ru-RU:
         '4':
           meaning: Домашние носители только с 2002 года. Фильм с рейтингом 12А обычно получают сертификат 12 для версии VHS/DVD, если не был добавлен дополнительный материал, требующий более высокой оценки. Никто младше 12 не может взять напрокат или купить VHS, DVD, Blu-ray Disc, UMD или игру с рейтингом 12. Методические указания по содержанию идентичны тем, которые используются для сертификата 12А.
         '5':
-          meaning: Допускаются только лица старше 15 лет. Никто младше 15 лет не может взять напрокат или купить VHS, DVD, Blu-ray Disc, UMD или игру с рейтингом 15, или посмотреть фильм в кинотеатре с этим рейтингом. Фильмы в этой категории могут содержать темы для взрослых, тяжёлые наркотики, частые крепкие выражения и ограниченное использование очень очень крепких выражений, жестокое насилие и откровенные сексуальные намёки, а также наготу без графических детализации. Сексуальная активность может быть изображена, но без каких-либо чётких деталей. Сексуальное насилие может проявляться, если оно сдержанно и оправдано контекстом.
+          meaning: Допускаются только лица от 15 лет и старше. Лицам младше 15 лет запрещено брать напрокат или покупать VHS, DVD, Blu-ray Disc, UMD или игры с рейтингом «15», а также смотреть фильмы с этим рейтингом в кинотеатре. Фильмы этой категории могут содержать взрослые темы, тяжёлые наркотики, частую ненормативную лексику и ограниченное употребление крайне грубой лексики, жёсткое насилие и откровенные отсылки к сексу, а также наготу без натуралистичных подробностей. Сексуальная активность может быть показана, но без излишней детализации. Сексуальное насилие допускается, если оно показано сдержанно и оправдано контекстом.
         '6':
           meaning: Допускаются только взрослые. Никто младше 18 лет не может взять напрокат или купить VHS, DVD, Blu-ray Disc, UMD или игру с рейтингом 18, или посмотреть фильм в кинотеатре с этим рейтингом. Фильмы в этой категории не имеют ограничений на используемый нецензурный язык. Тяжёлые наркотики, как правило, разрешены, также допускаются откровенные сексуальные намёки наряду с детализированной сексуальной активностью. Сцены откровенного реального секса могут быть разрешены, если это оправдано контекстом. Обычно разрешено очень жестокое, кровавое и/или садистское насилие. Откровенное сексуальное насилие разрешено, если оно не является эротизированным или чрезмерно графическим.
         '7':
@@ -1086,7 +1086,7 @@ ru-RU:
         '3':
           meaning: Фильм может содержать жестокое насилие, кровь или ужасы/террор, которые люди могут счесть нежелательными.
         '4':
-          meaning: Фильм может содержать сцены секса, наготу или сексуальный диалог/намёки, которые люди могут счесть нежелательными (несмотря на то, что сцены секса и наготы строго подвергаются цензуре со стороны LPF).
+          meaning: '(Секс: «Сексуальный контент») — Фильм может содержать сцены секса, обнажение или сексуальные диалоги/намёки, которые могут показаться неприемлемыми (хотя сцены секса и обнажения строго вырезаются цензурой LPF.)'
         '5':
           meaning: Фильм может содержать элементы, которые включают религиозные, социальные или политические аспекты, которые люди могут счесть нежелательными. Редко используемый.
         '6':
@@ -1277,17 +1277,17 @@ ru-RU:
         '2':
           meaning: Для общего просмотра.
         '3':
-          meaning: Не рекомендуется для зрителей младше 7 лет.
+          meaning: Не рекомендовано для зрителей младше 7 лет.
         '4':
-          meaning: Не рекомендуется для зрителей младше 10 лет.
+          meaning: Не рекомендовано для зрителей младше 10 лет.
         '5':
-          meaning: Не рекомендуется для зрителей младше 12 лет.
+          meaning: Не рекомендовано для зрителей младше 12 лет.
         '6':
-          meaning: Не рекомендуется для зрителей младше 13 лет.
+          meaning: Не рекомендовано для зрителей младше 13 лет.
         '7':
-          meaning: Не рекомендуется для зрителей младше16 лет.
+          meaning: Не рекомендовано для зрителей младше 16 лет.
         '8':
-          meaning: Не рекомендуется для зрителей младше 12 лет.
+          meaning: Не рекомендовано для зрителей младше 18 лет.
       FR:
         '0':
           meaning: Нет информации о рейтинге.
@@ -1444,16 +1444,16 @@ ru-RU:
     Movie: 'Фильм'
     Titles: 'Название'
     add_a_character: Добавить персонажа
-    add_an_appearance: ''
-    add_appearance: ''
-    add_appearances: ''
+    add_an_appearance: 'Добавить появление'
+    add_appearance: 'Добавить появление(-я)'
+    add_appearances: 'Добавить появления'
     add_backdrop: 'Добавить фоновое изображение'
-    add_backdrop_grp: Добавить задник для этой группы
-    add_character_backdrop: ''
+    add_backdrop_grp: Добавить фоновое изображение для этой группы
+    add_character_backdrop: 'Добавить фоновое фото персонажа'
     add_completely_free: Наслаждайтесь полностью без рекламы
     add_missing_character: 'Добавить недостающего персонажа'
-    add_new_appearance: ''
-    add_new_appearance_links_selection: ''
+    add_new_appearance: 'Добавить новое появление'
+    add_new_appearance_links_selection: 'Добавление нового появления свяжет выбранные элементы с существующими появлениями.'
     add_new_group: 'Добавить новую группу'
     add_the_name_of_the_character: Добавить имя персонажа.
     add_to_tmdb: 'Добавить в TMDB'
@@ -1462,52 +1462,52 @@ ru-RU:
     adding_easy: Добавление в TMDB происходит просто и легко.
     all_done: 'Завершено?'
     all_languages: 'Все языки'
-    all_record_exists_in_group: ''
+    all_record_exists_in_group: 'Все записи уже есть в текущей группе.'
     already_added: Уже добавлено
     alter_popularity: Изменить популярность
     are_you_sure: Вы уверены, что хотите продолжить?
     are_you_sure_updates_will_be_lost: Вы уверены, что хотите уйти? Ваши обновления будут потеряны.
-    association_already_exists: Ассоциация уже существует
-    association_updated: Ассоциация обновлена!
-    association_warning: ''
+    association_already_exists: Привязка уже существует
+    association_updated: Привязка обновлена!
+    association_warning: 'Предупреждение об изменении привязки!'
     available_backdrop_images: Доступные фоновые изображения
     back: Назад
-    backdrop: Задник
-    backdrop_image_message: Вот несколько фоновых изображений, которые мы выбрали для заголовка. Пожалуйста, выберите от 1 до 3 фоновых изображений для обновления заголовка.
-    backdrop_oops_message: Упс! Вы Не Можете Выбрать более 3 Заголовочных Изображений.
-    backdrop_window_title: ''
-    below_is_example_text: Ниже приведен пример того, как будет выглядеть страница Batman. Пожалуйста, ознакомьтесь с приведенной ниже информацией и проверьте ее, прежде чем сохранять страницу и запускать ее в TMDB.
+    backdrop: Фоновое изображение
+    backdrop_image_message: Вот несколько фоновых изображений, подобранных для шапки. Выберите от одного до трёх изображений, чтобы обновить её.
+    backdrop_oops_message: Упс! Вы не можете выбрать больше 3 фоновых изображений.
+    backdrop_window_title: 'Выберите фоновое изображение персонажа'
+    below_is_example_text: Ниже приведён пример того, как будет выглядеть страница Batman. Пожалуйста, просмотрите информацию ниже <br> и проверьте её перед сохранением и публикацией страницы на TMDB.
     cancel_edits: Отменить правки
-    character_backdrop_photo: ''
+    character_backdrop_photo: 'Фоновое изображение персонажа'
     character_bio: Биография персонажа
-    character_header_images: ''
+    character_header_images: 'Изображения для шапки персонажа'
     character_login_signup_text: Вам необходимо войти в систему, чтобы продолжить. Нажмите <a href="%{login}">здесь</a> для входа в систему или <a href="%{signup}">здесь</a> для регистрации.
     character_name: Имена персонажа
     character_search_label: Которого персонажа Вы ищите?
-    character_search_text: Которого персонажа Вы хотели бы найти?
-    character_to_search: ''
+    character_search_text: Какого персонажа вы хотели бы найти?
+    character_to_search: 'Какого персонажа или название вы ищете?'
     character_wiki: Wiki персонажа
-    characters: 'Персонаж'
+    characters: 'Персонажи'
     check_it_out: Проверить
-    check_out_bible: ''
+    check_out_bible: '<p>Пожалуйста, ознакомьтесь с <a target="_blank" href=''%{bible}''>руководством по внесению данных</a>, чтобы узнать больше о добавлении информации в The Movie Database.</p>'
     choose_a_character: Выберите персонажа
-    choose_a_character_info: ''
+    choose_a_character_info: 'Добавление персонажа означает связывание появлений актёра или актрисы в конкретной роли. Например, трилогия «Тёмный рыцарь» (три фильма), в которой Кристиан Бейл играет Брюса Уэйна / Бэтмена. Эти три появления в роли считаются одним персонажем.'
     choose_backdrop: 'Выбирете фоновое изображение'
-    choose_header_images: ''
+    choose_header_images: 'Выбрать изображения для шапки'
     choose_reason: 'Вам необходимо выбрать причину.'
-    community: ''
-    confirm_buffer_time: ''
-    confirmation: ''
+    community: 'СООБЩЕСТВО'
+    confirm_buffer_time: 'Пожалуйста, подтвердите, требуется ли буферное время для продолжения редактирования.'
+    confirmation: 'Подтверждение'
     continue: 'Продолжение'
-    contribute: ''
-    correct_errors_in_forms: ''
-    create_overview: ''
-    create_overview_bio_help: ''
-    create_overview_help: ''
+    contribute: 'Добавить в нашу базу данных'
+    correct_errors_in_forms: 'Пожалуйста, исправьте ошибки в полях формы.'
+    create_overview: 'Создать обзор'
+    create_overview_bio_help: 'Пожалуйста, напишите биографию для этой конкретной версии персонажа, поскольку у него много воплощений.'
+    create_overview_help: 'Помогите нам заполнить биографию этого персонажа на основе его появлений в фильмах и сериалах.'
     create_overview_name_help: Пожалуйста, меняйте имя персонажа только по определенной причине или на обычное имя, под которым он известен.
-    create_overview_note: ''
-    default_language_results_text: По умолчанию в результатах отображается 'en-US', поскольку для искомого текста на выбранном языке не найдено совпадений!
-    delete_backdrop: Удалить изображение фона
+    create_overview_note: 'Актёр и его портрет не могут быть изменены здесь.'
+    default_language_results_text: Результаты показаны на «en-US», поскольку по запросу на выбранном языке совпадений не найдено.
+    delete_backdrop: Удалить фоновое изображение
     delete_character: 'Удалить персонажа'
     delete_group: Удалить группу
     delete_group_check: Вы уверены, что хотите удалить эту группу?
@@ -1528,29 +1528,29 @@ ru-RU:
     enter_group_synopsis: 'Введите описание группы'
     enter_text_search: 'Пожалуйста введите текст для поиска.'
     enter_valid_translation: 'Пожалуйста введите правильный перевод.'
-    era: ''
-    error_while_submitting: ''
-    failed_draft: ''
-    filter_subscribed_services: ''
-    find_character: ''
-    find_character_note: ''
+    era: 'Эра'
+    error_while_submitting: 'Ошибка при отправке'
+    failed_draft: 'Не удалось получить черновик.'
+    filter_subscribed_services: 'Фильтровать по вашим подпискам на сервисы.'
+    find_character: 'Каких персонажей или названия вы хотите найти?'
+    find_character_note: 'Находите любимых персонажей, названия и многое другое'
     finished_selections: ''
     found_everything: ''
     frequent_translations: ''
     group_name: 'Имя группы'
     group_name_already_exists: ''
-    group_name_required: Требуется указать название Группы
-    groups_minimum_appearance_msg: ''
-    groups_not_present: ''
+    group_name_required: Требуется указать название группы.
+    groups_minimum_appearance_msg: 'У группы должно быть хотя бы одно появление. Пожалуйста, добавьте появление.'
+    groups_not_present: 'Для этого персонажа ещё не добавлено ни одной группы.'
     headshot: ''
     headshot_window_title: ''
-    help_our_mods: ''
-    help_our_mods_info: ''
-    icon: ''
-    image_change_1: ''
+    help_our_mods: 'Помочь нашим модераторам'
+    help_our_mods_info: 'Расскажите нам о персонаже! Это закрытое поле, которое видите только вы и команда модераторов. Любая информация о персонаже и о том, зачем вы создаёте страницу, поможет модераторам при её проверке.'
+    icon: 'Иконка'
+    image_change_1: 'Это изображение связано с медиазаписью из выбранной группы. Если вы продолжите, привязки персон для связанного медиа также изменятся.'
     image_media_association: ''
     in_translate_mode: Вы находитесь в режиме перевода
-    inline_edit_original_name: Оригинальное Имя
+    inline_edit_original_name: Оригинальное имя
     join_community_tmdb: Присоединяйтесь к нашему сообществу, чтобы внести свой вклад в The Movie Database.
     launch_label: ''
     lock_existing_appearances: ''
@@ -1561,37 +1561,37 @@ ru-RU:
     media_character_id: ''
     media_type: ''
     media_types:
-      character: ''
-      movie_character_name: ''
-      tv_character_name: ''
-      tv_show: ''
-    movie_titles: ''
-    name: ''
+      character: 'Персонаж'
+      movie_character_name: 'Имена персонажей фильма'
+      tv_character_name: 'Имена персонажей сериала'
+      tv_show: 'Сериалы'
+    movie_titles: 'Названия фильмов'
+    name: 'Имя'
     navigate_to_dashboard: ''
-    navigate_to_master: ''
-    need_help: ''
-    new_to_tmdb: ''
-    next: ''
-    next_edit_groups: ''
-    next_launch_page: ''
-    next_nav_label: ''
-    next_review_page: ''
+    navigate_to_master: 'Перейти на главную страницу'
+    need_help: 'Нужна помощь?'
+    new_to_tmdb: 'Впервые на TMDb'
+    next: 'Далее'
+    next_edit_groups: 'Далее: редактировать группы'
+    next_launch_page: 'Далее: запустить страницу'
+    next_nav_label: 'Далее'
+    next_review_page: 'Далее: проверка страницы'
     no_appearance_text: ''
     no_appearance_text_1: ''
     no_appearance_text_2: ''
-    no_backdrop_in_group: ''
+    no_backdrop_in_group: 'Новые фоновые изображения персонажей не добавлены ни в одну группу.'
     no_cast_credits: ''
     no_records_found: ''
     note: ''
     note_info: 'Для продолжения, выберите человека из выпадающего списка.'
     note_mods: ''
     okay: ''
-    optional: ''
-    page_is_live: ''
+    optional: 'необязательно'
+    page_is_live: 'Страница уже опубликована!'
     person: ''
     person_image_association: ''
-    placeholder_synopsis: ''
-    played_by: ''
+    placeholder_synopsis: 'Введите краткое описание персонажа здесь'
+    played_by: 'Исполнитель роли'
     please_select_a_person: ''
     popularity_weight: ''
     popularity_weight_multiplier: ''
@@ -1612,7 +1612,7 @@ ru-RU:
     revenue: ''
     review_and_launch_title: ''
     review_label: ''
-    save_backdrop: ''
+    save_backdrop: 'Сохранить фоновое изображение'
     save_edits: ''
     search: ''
     search_all: ''
@@ -1620,7 +1620,7 @@ ru-RU:
     search_characters_you_want_to_see: ''
     search_error_info: ''
     see_batman_appearance: ''
-    select_backdrop: ''
+    select_backdrop: 'Выбрать фоновое изображение'
     select_cast_credit: ''
     select_group_title: ''
     select_message: ''
@@ -1638,10 +1638,10 @@ ru-RU:
     submit_and_preview: ''
     submit_confirmation: ''
     submitted: ''
-    suggested_backdrops: ''
-    suggested_backdrops_not_available: ''
-    suggested_character_backdrop_photos: ''
-    suggested_window_title: ''
+    suggested_backdrops: 'Выбрать предложенные фоновые изображения'
+    suggested_backdrops_not_available: 'Предложенных фоновых изображений нет!'
+    suggested_character_backdrop_photos: 'Предложенные фоновые изображения персонажа'
+    suggested_window_title: 'Предложенные фоновые изображения персонажа'
     switch_mode_translate: ''
     switch_to_edit_mode: ''
     switch_translate_mode: ''
@@ -1658,10 +1658,10 @@ ru-RU:
     unlock_existing_appearances: ''
     unsaved_change_lost: ''
     unsaved_will_lost_want_to_continue: ''
-    update_backdrop: ''
-    upload_backdrop_title: ''
-    user_added_backdrop_info: ''
-    user_added_backdrop_label: ''
+    update_backdrop: 'Обновить фоновое изображение'
+    upload_backdrop_title: 'Выберите человека, с которым вы хотите связать это изображение.'
+    user_added_backdrop_info: 'Вот фоновые изображения персонажа, добавленные вами. Пожалуйста, выберите изображения, с которыми вы хотите продолжить работу.'
+    user_added_backdrop_label: 'Фоновые изображения, добавленные пользователем'
     user_variant_description: ''
     user_variant_intro: ''
     validation_charactername: ''
@@ -1672,7 +1672,7 @@ ru-RU:
     want_to_delete_group: ''
     want_to_go_back: ''
     welcome_message: ''
-    what_next: ''
+    what_next: 'Что бы вы хотели сделать дальше?'
   character name: ''
   collection_includes: Коллекция включает %{movie_titles}
   confirm_delete: Вы уверены, что хотите удалить эту запись?
@@ -1687,13 +1687,13 @@ ru-RU:
     missing_a_biography: Без биографии
     missing_a_profile_image: Без изображения профиля
     movie_language_distribution: Язык распространения фильма
-    movies_missing_a_backdrop: Фильмы без задников
+    movies_missing_a_backdrop: Фильмы без фонового изображения
     movies_missing_a_overview: Фильмы без обзора
     movies_missing_a_poster: Фильмы без постера
     movies_missing_a_title: Фильмы без названия
     page_title: Внести недостающие сведения
     selected_language: Выбранный язык
-    tv_missing_a_backdrop: Сериалы без задников
+    tv_missing_a_backdrop: Сериалы без фонового изображения
     tv_missing_a_poster: Сериалы без постера
     tv_show_language_distribution: Язык распространения сериала
     tv_shows_missing_a_name: Сериалы без названия
@@ -1808,7 +1808,7 @@ ru-RU:
     - декабря
   day: день
   days:
-    one: день
+    one: '%{count} день'
     few: '%{count} дня'
     many: '%{count} дней'
   deleted_content:
@@ -2319,7 +2319,7 @@ ru-RU:
       present: ''
       required: должно быть
       series_status_invalid_to_create_season: указывается как, либо «Прекращено», либо «Закончено», поэтому новые сезоны нельзя создать.
-      suspected_tv_series: предположительно, является существующим сериалом или минисериалом. Вы можете продолжить добавление этого элемента, если вы уверены, но если он уже существует в нашем разделе сериалов, то будет удален.
+      suspected_tv_series: Похоже, это существующий сериал или мини-сериал. Вы всё равно можете добавить его, если уверены, но он будет удалён, если уже есть в нашем разделе сериалов.
       taken: уже занято
       too_long:
         one: ''
@@ -2450,7 +2450,7 @@ ru-RU:
       '7': Минимальное разрешение 1280х720
       '8': Соотношение сторон 16x9 (1.78:1)
       '9': Минимальное разрешение 300х450
-      backdrops_must_meet: 'Задники должны соответствовать следующим критериям:'
+      backdrops_must_meet: 'Фоновые изображения должны соответствовать следующим критериям:'
       episode_stills_must_meet: 'Эпизод должен соответствовать следующим критериям:'
       headshots_must_meet: ''
       posters_must_meet: 'Постеры должны соответствовать следующим критериям:'
@@ -2463,9 +2463,9 @@ ru-RU:
       file_type: ''
       max_res: ''
       min_res: ''
-      read_guidelines: Ознакомьтесь с нашим обновленным <a href="%{link}" target="_blank" rel="noopener">руководством по добавлению изображений</a>.<br>Обращаем ваше внимание, что фан-арт и иллюстрации, созданные или отредактированные с помощью ИИ, запрещены. С нашим определением фан-арта можно ознакомиться <a href="/bible/image/59f7582c9251416e7100005f" target="_blank" rel="noopener">здесь</a>.
+      read_guidelines: Ознакомьтесь с нашим обновленным <a href="%{link}" target="_blank" rel="noopener">руководством по добавлению изображений</a>.<br>Обращаем ваше внимание, что фан-арт и иллюстрации, созданные или отредактированные с помощью ИИ, запрещены. С нашим определением фан-арта можно ознакомиться <a href="/bible/image/59f7582c9251416e7100005f#6b0f2d8bc3be643abc0b1a53" target="_blank" rel="noopener">здесь</a>.
       tip: Если ваш браузер поддерживает эту функцию, вы можете перетащить изображение в область ниже. В противном случае просто нажмите кнопку "Выбрать файлы..." и выберите изображение с вашего компьютера.
-      type_backdrops: ''
+      type_backdrops: 'Фоновые изображения'
       type_episode_stills: ''
       type_headshots: ''
       type_posters: ''
@@ -3437,7 +3437,7 @@ ru-RU:
       toggle_close: закрыть/открыть
       toggle_private: публичное/приватное
       toggle_watching: сменить статус отслеживания
-    enable: ''
+    enable: 'Включить горячие клавиши'
     groups:
       discussion_pages: На страницах обсуждения
       edit_pages: На всех страницах правки
@@ -3744,7 +3744,7 @@ ru-RU:
       missing_data:
         fields:
           air_date: ''
-          backdrop: ''
+          backdrop: 'Фоновое изображение'
           biography: ''
           cast_min_4: ''
           created_by: ''
@@ -3825,7 +3825,7 @@ ru-RU:
         bible: Для получения справки по правке в TMDB, нажмите «?» и читайте Библию участия.
         character: ''
         homepage: Только официальные сайты. Любительские сайты запрещены.
-        logo_format: Поддерживаются SVG и PNG. SVG предпочтительнее, поскольку они независимы от разрешения.
+        logo_format: Поддерживаются форматы SVG и PNG. Предпочтительнее SVG, поскольку он не зависит от разрешения.
         original_title: Исходное название должно вводиться на исходном языке. В большинстве случаев он должен совпадать с языком, выбранным в поле "исходный язык".
         overview: При написании обзора старайтесь быть кратким, четким и избегать спойлеров.
         social_links: Социальные ссылки только для официальных (подтверждённых) страниц. Любительские страницы не разрешены.
@@ -3834,31 +3834,31 @@ ru-RU:
       translation_already_exists: ''
       translation_not_found: ''
       unlock_all_appearances: ''
-      upload_logo: Выгрузить логотип
+      upload_logo: Загрузить логотип
       videos:
         locked: ''
     external_links:
       visit_facebook: Посетить Facebook
-      visit_homepage: Посетить Домашнюю страницу
+      visit_homepage: Посетить домашнюю страницу
       visit_instagram: Посетить Instagram
-      visit_justwatch: Перейти на сайт JustWatch
-      visit_tiktok: ''
-      visit_twitter: Посетить Twitter
-      visit_youtube: ''
+      visit_justwatch: Посетить JustWatch
+      visit_tiktok: 'Посетить TikTok'
+      visit_twitter: Посетить X
+      visit_youtube: 'Посетить YouTube'
     genre:
       movie_page_title: "%{name} фильмы"
       tv_page_title: "%{name} сериалы"
     images:
       format: Формат
-      no_backdrop_stills: К этой записи не добавлены задники стоп-кадры.
-      no_backdrops: К этой записи не добавлены задники.
+      no_backdrop_stills: К этой записи не добавлены фоновые кадры.
+      no_backdrops: К этой записи не добавлены фоновые изображения.
       no_headshots: ''
       no_logos: К этой записи не добавлено логотипов.
       no_posters: К этой записи не добавлено постеров.
       no_profiles: К этой записи не добавлено профилей.
       primary: Основной?
       types:
-        backdrop_stills: Задники стоп-кадры
+        backdrop_stills: Фоновые кадры
     keyword:
       movie_page_title: '"%{name}" фильмы'
       tv_page_title: '"%{name}" сериалы'
@@ -3993,14 +3993,14 @@ ru-RU:
     shortcut_bar:
       alternative_titles: Альтернативные названия
       back_to_series: ''
-      backdrops: Задники
+      backdrops: Фоновые изображения
       cast_crew: Актёры и команда
       changes: Правки
       characters: ''
-      episodes: ''
+      episodes: 'Эпизоды'
       fandom: Фандом
       headshots: ''
-      logos: ''
+      logos: 'Логотипы'
       main: Основное
       media: Медиа
       overview: Обзор
@@ -4011,11 +4011,12 @@ ru-RU:
       seasons: ''
       translations: Переводы
       videos: Видеоролики
-      awards: ''
+      awards: 'Награды'
+      popularity: Популярность
     social_panel:
       discussions:
         currently_subscribed: В текущее время вы подписаны на получение уведомления, когда кто-то создает первое сообщение.
-        no_discussions: Нет обсуждений для %{item_title}. Войдите, чтобы стать первым!
+        no_discussions: Нет обсуждений для %{item_title}. Войдите, чтобы начать!
         unsubscribe_me: Отписаться
         want_to_be_notified: Хотите получать уведомления, когда кто-то делает первый пост?
         yes_notify_me: Да, уведомьте меня!
@@ -4094,7 +4095,7 @@ ru-RU:
         adult:
           adult_show: Шоу для взрослых?
         alternative_names:
-          no_records: Альтернативных названий не было добавлено.
+          no_records: Альтернативных названий не добавлено.
         content_ratings:
           no_records: Рейтинги содержания не добавлены.
         creator:
@@ -4148,6 +4149,7 @@ ru-RU:
             few: '%{count} группы'
             many: '%{count} групп'
         original_air_date: Дата исходного эфира
+        next_group: Следующая группа
       networks:
         one: Телесеть
         few: Телесети
@@ -4171,6 +4173,8 @@ ru-RU:
         Talk Show: "Ток-шоу"
         Video: Видеофильм
       user_characters: ''
+      episode_tile:
+        next_episode: Следующий эпизод
     video:
       audio_language: Язык аудио
       channel: Канал
@@ -4189,41 +4193,41 @@ ru-RU:
       tags: Теги
     wizard:
       award_details: ''
-      getting_started: ''
-      intro_1: ''
-      intro_2: ''
-      verify: ''
+      getting_started: 'Начало работы'
+      intro_1: 'Добавить новый %{media_type} на TMDb просто и удобно. Если у вас есть вопросы о том, как работает наша система редактирования, обязательно прочитайте нашу <a href="%{bible_href}">Библию редакторов</a> или загляните на <a href="%{talk_href}">форумы</a>.'
+      intro_2: 'Эта форма поможет вам пройти процесс создания. Чтобы начать, нажмите «Далее».'
+      verify: 'Проверить и сохранить'
     more_like_this:
-      if_you_liked_this: ''
-      or_something_more: ''
+      if_you_liked_this: 'Если вам по душе <em>%{name}</em>, вам также может понравиться...'
+      or_something_more: 'Или, может быть, что-то немного другое...'
       genres:
-        '12': ''
-        '14': ''
-        '16': ''
-        '18': ''
-        '27': ''
-        '28': ''
-        '35': ''
-        '36': ''
-        '37': ''
-        '53': ''
-        '80': ''
-        '99': ''
-        '878': ''
-        '9648': ''
-        '10402': ''
-        '10749': ''
-        '10751': ''
-        '10752': ''
-        '10762': ''
-        '10763': ''
-        '10764': ''
-        '10759': ''
-        '10765': ''
-        '10766': ''
-        '10767': ''
-        '10768': ''
-        '10770': ''
+        '12': 'приключенческое'
+        '14': 'фантастическое'
+        '16': 'анимационное'
+        '18': 'драматическое'
+        '27': 'пугающее'
+        '28': 'динамичное'
+        '35': 'смешное'
+        '36': 'историческое'
+        '37': 'суровое'
+        '53': 'напряжённое'
+        '80': 'мрачное'
+        '99': 'философское'
+        '878': 'внеземное'
+        '9648': 'таинственное'
+        '10402': 'музыкальное'
+        '10749': 'романтическое'
+        '10751': 'семейное'
+        '10752': 'героическое'
+        '10762': 'детское'
+        '10763': 'актуальное'
+        '10764': 'реалистичное'
+        '10759': 'остросюжетное'
+        '10765': 'изобретательное'
+        '10766': 'скандальное'
+        '10767': 'откровенное'
+        '10768': 'острополитическое'
+        '10770': 'телевизионное'
   message_templates:
     help_translate:
       message: |-
@@ -4327,13 +4331,13 @@ ru-RU:
   no_keyword_search_results: Нет ключевых слов соответствующих запросу.
   no_keywords: Ключевые слова не добавлены.
   no_list_search_results: Нет списков соответствующих запросу.
-  no_media: Видео, задники или постеры для %{title} отсутствуют.
+  no_media: Видео, фоновые изображения или постеры для %{title} отсутствуют.
   no_movie_search_results: Нет фильмов соответствующих запросу.
   no_overview: Нет обзора, переведённого на русский язык. Помогите расширить базу данных, добавив его.
   no_person_search_results: Нет людей соответствующих запросу.
   no_personal_recommendations:
-    movie: Чтобы получить персональные рекомендации для фильмов, добавьте все свои любимые фильмы и сериалы. После этого, вероятно, Вы обнаружите, что многие рекомендуемые фильмы Вы уже видели. Чтобы отфильтровать эти фильмы, их необходимо оценить, после этого они будут автоматически скрыты.
-    tv: Чтобы получить персональные рекомендации для сериалов, добавьте все свои любимые фильмы и сериалы. После этого, вероятно, Вы обнаружите, что многие рекомендуемые сериалы Вы уже видели. Чтобы отфильтровать эти сериалы, их необходимо оценить, после этого они будут автоматически скрыты.
+    movie: Чтобы получать персональные рекомендации по фильмам, начните с добавления всех любимых фильмов. На этом этапе вы, вероятно, заметите, что многие рекомендуемые фильмы вы уже видели. Чтобы скрыть их, оцените их! После этого мы автоматически отфильтруем их.
+    tv: Чтобы получать персональные рекомендации по сериалам, начните с добавления всех любимых сериалов. На этом этапе вы, вероятно, заметите, что многие рекомендуемые сериалы вы уже видели. Чтобы скрыть их, оцените их! После этого мы автоматически отфильтруем их.
   no_rated_movies:
     current_user: Вы не оценили ни одного фильма.
     public: "%{username} не оценил ни одного фильма."
@@ -4439,7 +4443,7 @@ ru-RU:
     available_snippet:
       flatrate: Сейчас транслируется
       rent_or_buy: Доступны прокат или покупка
-      summary_sentence: ''
+      summary_sentence: '%{available_snippet} на %{service_name}'
     description: JustWatch позволяет легко узнать, где вы можете легально смотреть ваши любимые фильмы и телепередачи онлайн. Посетите {justwatch_link} для получения дополнительной информации.
     filters:
       4k: 4K
@@ -4542,7 +4546,7 @@ ru-RU:
       resend_verification_email_text: Потеряли письмо для подтверждения учётной записи? Введите свое имя пользователя ниже, чтобы получить его заново.
       reset_password_text: ''
       adult_content:
-        show_adult_content: ''
+        show_adult_content: 'Отображать контент для взрослых?'
         confirm_popup:
           title: ''
           message: ''
@@ -4592,7 +4596,7 @@ ru-RU:
       notification:
         finished_import: Импорт закончен!
         started_import: Импорт начинается...
-      page_title: Выгрузить список
+      page_title: Импортировать список
       previous:
         date: Дата
         imported: Импортировано
@@ -4614,12 +4618,12 @@ ru-RU:
             row_is_invalid: Эта строка неверна.
             updated_date: Дата обновлена.
           reason: Причина? (Если применимо)
-          summary: Нам удалось импортировать всего %{imported_count} из %{total_count} (%{imported_percentage}%) элементов, которые мы обнаружили в экспортируемом списке.
+          summary: Мы импортировали %{imported_count} из %{total_count} элементов (%{imported_percentage}%), найденных в вашем экспортированном списке.
         currently_running: Выполняется импорт. Вы можете обновить эту страницу, чтобы узнать, завершен ли он.
         import_results: Импортировать Результаты
         in_progress:
           import_status: Импортировать Статус
-          summary: Обнаружено %{total_count} элементов для импорта. Импорт в настоящее время выполняется в фоновом режиме, и вы будете автоматически уведомлены, когда он будет завершен.
+          summary: 'Найдено элементов для импорта: %{total_count}. Сейчас импорт выполняется в фоновом режиме, и вы будете автоматически уведомлены, когда он будет завершён.'
       select_csv: Выберите CSV файл
       type:
         favorite: Избранное
@@ -4653,16 +4657,16 @@ ru-RU:
       avatar:
         current_avatar: Текущий аватар
         explain: На данный момент, свой аватар можно поставить только при помощи сервиса <a href="https://www.gravatar.com/" target="_blank">Gravatar</a>. Если Вы хотите установить произвольный аватар на TMDB, Вам необходимо зарегистрировать учётную запись Gravatar, привязав к нему адрес э-почты, используемый на этом сайте. Когда сделаете это, нажмите кнопку обновить ниже.
-        explain_gravatar: Если Вы хотите использовать сервис <a href="https://www.gravatar.com/" target="_blank">Gravatar</a>, как источник своего аватара, убедитесь, что на Gravatar добавлен тот же адрес э-почты, используемый на этом сайте. Если все верно (и вы не забыли загрузить изображение), нажмите кнопку обновления аватара ниже.
+        explain_gravatar: Если вы хотите использовать сервис <a href="[https://www.gravatar.com/](https://www.gravatar.com/)" target="_blank">Gravatar</a> как источник своего аватара, убедитесь, что на Gravatar добавлен тот же адрес электронной почты, который вы используете здесь. Когда всё будет готово (и, конечно, вы загрузите изображение), нажмите кнопку обновления ниже, и мы постараемся загрузить ваше новое изображение.
         not_found: Аватар не найден.
         not_found_add: Аватар не найден. Хотите <a href="#">добавить</a>?
         remove_own: Удалить аватар?
         update_avatar: Обновить аватар
         update_gravatar: Обновить Gravatar?
         updated: Аватар обновлен!
-        upload_avatar: Выгрузить аватар
-        upload_own: Выгрузить свой аватар?
-        upload_window_tip: Используйте форму ниже, чтобы выгрузить фотографию. Если она не квадратная, мы её обрежем.
+        upload_avatar: Загрузить аватар
+        upload_own: Загрузить свой?
+        upload_window_tip: Выберите файл ниже, чтобы загрузить свой аватар. Если изображение ещё не квадратное, мы автоматически обрежем его до квадрата.
         use_gravatar: Использовать Gravatar?
       background:
         background_image: Фоновое изображение
@@ -4670,7 +4674,7 @@ ru-RU:
         remove_background: Удалить фоновое изображение?
         set_image: Задать фоновое изображение?
       change_password: Сменить пароль
-      edit_profile: Править Профиль
+      edit_profile: Править профиль
       email:
         invalid_dialog_title: Сбросить адрес э-почты?
         reset_button: Сбросить и отправить?
@@ -4719,7 +4723,7 @@ ru-RU:
     sharing:
       favorite_list:
         favorite_settings: Параметры списка Избранного
-        share_on_twitter: Поделиться новыми избранными на Twitter?
+        share_on_twitter: Поделиться новым избранным в X?
         share_publicly: Поделиться этим списком публично?
       page_title: Чем делиться
       rated_list:
@@ -4739,10 +4743,10 @@ ru-RU:
         info: Инфо
         reload_text: Перезагрузите эту страницу после авторизации учётной записи!
         service: Служба
-      favorite_message_hint: При пометке элемента в качестве избранного и публикации в Twitter или Facebook...
+      favorite_message_hint: Когда вы отмечаете элемент как избранное и делитесь им в X или Facebook...
       message_settings: Параметры сообщения
       page_title: Настройки соцсетей
-      sharing_message_hint: При публикации элемента в Twitter или Facebook...
+      sharing_message_hint: При публикации элемента в X или Facebook...
       social_settings: Параметры социальных сетей
       supported_template_values: 'Поддерживаемые значения шаблона:'
     streaming_services:
@@ -4756,7 +4760,7 @@ ru-RU:
       contribute: Внесение и улучшение информации в нашей базе данных
       discussions: Участие в обсуждениях фильмов и телепередач
       find_something_to_watch: ''
-      keep_track: Отслеживать избранные фильмы и сериалы и получать на их основе рекомендации
+      keep_track: Отслеживать любимые фильмы и сериалы и получать рекомендации на их основе
       log_movies: Журналировать отслеживаемые фильмы и телепередачи
     by_clicking_agree_to_terms: Нажимая кнопку «Зарегистрироваться» ниже, я подтверждаю, что я прочитал и согласен с Условиями использования TMDB и Политикой конфиденциальности.
     javascript_required: Для продолжения требуется JavaScript.
@@ -4796,11 +4800,11 @@ ru-RU:
     one: перевод
     few: перевода
     many: переводов
-  upload_backdrop: Выгрузить задник
+  upload_backdrop: Загрузить фоновое изображение
   upload_headshot: ''
-  upload_poster: Выгрузить постер
-  upload_profile: Выгрузить профиль
-  upload_title_logo: ''
+  upload_poster: Загрузить постер
+  upload_profile: Загрузить профиль
+  upload_title_logo: 'Загрузить логотип заголовка'
   used_by_developers: TMDB используется более чем 400 тыс. разработчиками.<br>Ознакомитесь с их наработками ниже.
   vibes:
     done: ''
@@ -4885,5 +4889,5 @@ ru-RU:
   view all: смотреть все
   will_paginate:
     next_label: Следующий →
-    page_gap: "..."
+    page_gap: "…"
     previous_label: "← Предыдущий"

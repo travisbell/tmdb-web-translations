@@ -431,7 +431,7 @@ de-DE:
   Step 5: Schritt 5
   Store URL: Shop-URL
   Subject: Betreff
-  Submit: Erstellen
+  Submit: Absenden
   Success: Erledigt
   Summary: Zusammenfassung
   Support: Support
@@ -1484,7 +1484,7 @@ de-DE:
     character_wiki: Charakterwiki
     characters: Charaktere
     check_it_out: Probiere es aus
-    check_out_bible: <p>Bitte lies <a target="_blank" href='%{bible}'>die Beitragsbibel</a> für weitere Informationen zum Hinzufügen zur Filmdatenbank.</p>
+    check_out_bible: <p>Bitte lies <a target="_blank" href='%{bible}'>die Beitragsbibel</a> für weitere Informationen zum Hinzufügen zu The Movie Database.</p>
     choose_a_character: Charakter auswählen
     choose_a_character_info: Das Hinzufügen eines Charakters bedeutet, dass das Aussehen eines Schauspielers oder einer Schauspielerin, der/die eine bestimmte Rolle spielt, miteinander verknüpft wird. Ein Beispiel wäre die Dark Knight Trilogie (drei Filme), in der Christen Bale Bruce Wayne / Batman spielt. Diese drei Auftritte in dieser Rolle ergeben eine Figur.
     choose_backdrop: Hintergrundbild auswählen
@@ -1741,6 +1741,37 @@ de-DE:
       tv_bible: Richtlinien für Serien
     welcome_1: Willkommen bei den
     welcome_2: Richtlinien für Beiträge
+    ask:
+      assistant: Beitragsbibel
+      button: Stelle eine Frage
+      copied: Kopiert
+      copy: Kopieren
+      disclaimer: Antworten sind generiert und können falsch sein. Schau dir die verlinkten Bereiche an.
+      error_failed: Etwas ist schiefgelaufen. Versuche es nochmal in Kürze.
+      error_invalid_question: Fragen dürfen bis zu %{max} Zeichen lang sein.
+      error_login_required: Deine Sitzung ist abgelaufen. Melde dich bitte erneut an, um deine Frage zu stellen.
+      error_rate_limited: Du hast viele Fragen gestellt. Versuche es später nochmal.
+      example_1: Kann ich einen Fan-Edit oder einen Director's Cut hinzufügen?
+      example_2: Wie füge ich eine TV-Pilotfolge hinzu, die nie in Serie gegangen ist?
+      example_3: Welchen Quellen sollte ich in Bezug auf die Besetzung und das Produktionsteam vertrauen?
+      example_4: Wie kann ich ein Poster mit falschem Seitenverhältnis korrigieren?
+      forums: Frag in den Foren nach
+      heading: Was wird unterstützt?
+      hint: Enter zum Senden · Umschalt+Enter für eine neue Zeile
+      intro: Nutze diesen Chat, um Fragen zu stellen und Klarheit darüber zu erhalten, was TMDB unterstützt, was nicht und wie man etwas hinzufügen oder bearbeiten kann. Die Antworten stammen direkt aus der Beitragsbibel.
+      login_button: Melde dich an, um zu fragen
+      login_title: Melde dich an, um der Beitragsbibel eine Frage zu stellen
+      not_covered: Die Bibel geht darauf nicht ausführlich ein.
+      placeholder: Stelle eine Frage zur Mitarbeit bei TMDB…
+      rate_down: Nicht hilfreich
+      rate_up: Hilfreich
+      reset: Neue Konversation
+      retry: Nochmal versuchen
+      sources: Quellen
+      submit: Fragen
+      thanks: Danke für das Feedback
+      thinking: Die Bibel wird gelesen…
+      title: Frage die Beitragsbibel
   contribution_type:
     character_appearance: Charakter-Auftritt
     movie: Film
@@ -2481,7 +2512,7 @@ de-DE:
       file_type: Dateityp %{file_type}
       max_res: Maximale Auflösung %{res}
       min_res: Minimale Auflösung %{res}
-      read_guidelines: Mache dich bitte mit unseren aktualisierten <a href="%{link}" target="_blank" rel="noopener">Richtlinien für Bilder</a> vertraut.<br>Bitte beachte, dass Fan-Art und Bilder, die mithilfe von KI erstellt oder bearbeitet wurden, nicht erlaubt sind. Unsere Definition von Fan-Art findest du <a href="/bible/image/59f7582c9251416e7100005f" target="_blank" rel="noopener">hier</a>.
+      read_guidelines: Mache dich bitte mit unseren aktualisierten <a href="%{link}" target="_blank" rel="noopener">Richtlinien für Bilder</a> vertraut.<br>Bitte beachte, dass Fan-Art und Bilder, die mithilfe von KI erstellt oder bearbeitet wurden, nicht erlaubt sind. Unsere Definition von Fan-Art findest du <a href="/bible/image/59f7582c9251416e7100005f#6b0f2d8bc3be643abc0b1a53" target="_blank" rel="noopener">hier</a>.
       tip: Falls von deinem Browser unterstützt, kann ein Bild auf die Fläche unterhalb gezogen und abgelegt werden. Ansonsten einfach auf die Schaltfläche „Dateien auswählen” klicken und ein Bild auswählen.
       type_backdrops: Hintergrundbilder
       type_episode_stills: Folgenfotos
@@ -4153,8 +4184,8 @@ de-DE:
       episode_groups:
         groups:
           count:
-            one: "%{count} Teil"
-            other: "%{count} Teile"
+            one: '%{count} Gruppe'
+            other: '%{count} Gruppen'
         original_air_date: Erstausstrahlung
       networks:
         one: Sender
@@ -4907,3 +4938,4 @@ de-DE:
     top_percent: Top %{percent}
     unranked: Nicht platziert
     of_board: von %{count}
+  episode_part_name: '%{name} (Teil %{part_number})'
