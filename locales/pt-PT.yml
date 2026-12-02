@@ -1573,7 +1573,7 @@ pt-PT:
     next_nav_label: 'Seguinte'
     next_review_page: 'Seguinte: rever página'
     no_appearance_text: 'Não foram encontrados grupos!'
-    no_appearance_text_1: 'Não foram encontradas participações! <a href="/character/%{page_url}/edit/add_appearances?character_name=%{obj_name}">Clica aqui </a>para adicionar novas participações!'
+    no_appearance_text_1: 'Não foram encontradas participações! <a href="/character/%{page_url}/edit/add_appearances?character_name=%{obj_name}">Clica aqui</a> para adicionar novas participações!'
     no_appearance_text_2: 'Não foram encontrados grupos! <a href="/character/%{page_url}/edit/">Clica aqui </a>para adicionar um novo grupo!'
     no_backdrop_in_group: 'Parece que não foram adicionadas novas imagens de fundo da personagem a nenhum grupo.'
     no_cast_credits: Não foram encontrados créditos de elenco. Tenta outro filme ou série.
@@ -2145,8 +2145,8 @@ pt-PT:
     replies:
       count:
         one: '%{number} resposta'
-        other: '%{number} respostas'
         many: '%{number} respostas'
+        other: '%{number} respostas'
       jump_to_last: 'Ir para a última publicação'
       page_of: 'Página %{current_page} de %{total_pages}'
   dmca_takedown:
@@ -2531,7 +2531,7 @@ pt-PT:
       file_type: 'Tipo de ficheiro: %{file_type}'
       max_res: 'Resolução máxima de %{res}'
       min_res: 'Resolução mínima de %{res}'
-      read_guidelines: Consulta a versão atualizada das nossas <a href="%{link}" target="_blank" rel="noopener">diretrizes de contribuição de imagens</a>.<br>Tem em atenção que não são permitidas obras de arte criadas por fãs nem imagens geradas ou editadas com IA. Podes consultar a nossa definição de arte de fãs <a href="/bible/image/59f7582c9251416e7100005f" target="_blank" rel="noopener">aqui</a>.
+      read_guidelines: Consulta a versão atualizada das nossas <a href="%{link}" target="_blank" rel="noopener">diretrizes de contribuição de imagens</a>.<br>Tem em atenção que não são permitidas obras de arte criadas por fãs nem imagens geradas ou editadas com IA. Podes consultar a nossa definição de arte de fãs <a href="/bible/image/59f7582c9251416e7100005f#6b0f2d8bc3be643abc0b1a53" target="_blank" rel="noopener">aqui</a>.
       tip: Se o teu navegador o permitir, podes arrastar e largar uma imagem na área abaixo. Caso contrário, clica em «Selecionar ficheiros...» e escolhe uma imagem do teu computador.
       type_backdrops: 'Imagens de fundo'
       type_episode_stills: 'Imagens dos episódios'
@@ -4309,13 +4309,13 @@ pt-PT:
         aired_order: 'Temporadas originais'
         all_types: 'Todos'
         combined_episode:
-          one: 'Episódio combinado, %{count} parte'
-          other: 'Episódio combinado, %{count} partes'
-          many: 'Episódio combinado, %{count} partes'
+          one: Episódio combinado, %{count} parte
+          many: Episódio combinado, %{count} partes
+          other: Episódio combinado, %{count} partes
         episode_range:
-          one: 'Episódio %{first}'
-          other: 'Episódios %{first}–%{last}'
-          many: 'Episódios %{first}–%{last}'
+          one: Episódio %{first}
+          many: Episódios %{first}–%{last}
+          other: Episódios %{first}–%{last}
         more_groups: '+%{count}'
         next_group: 'Grupo seguinte'
         previous_group: 'Grupo anterior'
@@ -4717,56 +4717,56 @@ pt-PT:
       types:
         behind_the_scenes:
           one: '%{count} vídeo de bastidores'
-          other: '%{count} vídeos de bastidores'
           many: '%{count} vídeos de bastidores'
+          other: '%{count} vídeos de bastidores'
         bloopers:
           one: '%{count} compilação de erros de gravação'
-          other: '%{count} compilações de erros de gravação'
           many: '%{count} compilações de erros de gravação'
+          other: '%{count} compilações de erros de gravação'
         deleted_scenes:
           one: '%{count} conjunto de cenas eliminadas'
-          other: '%{count} conjuntos de cenas eliminadas'
           many: '%{count} conjuntos de cenas eliminadas'
+          other: '%{count} conjuntos de cenas eliminadas'
         episode:
           one: '%{count} especial narrativo'
-          other: '%{count} especiais narrativos'
           many: '%{count} especiais narrativos'
+          other: '%{count} especiais narrativos'
         interview:
           one: '%{count} entrevista'
-          other: '%{count} entrevistas'
           many: '%{count} entrevistas'
+          other: '%{count} entrevistas'
         live_event:
           one: '%{count} evento em direto'
-          other: '%{count} eventos em direto'
           many: '%{count} eventos em direto'
+          other: '%{count} eventos em direto'
         movie:
           one: '%{count} filme'
-          other: '%{count} filmes'
           many: '%{count} filmes'
+          other: '%{count} filmes'
         other:
           one: '%{count} outro extra'
-          other: '%{count} outros extras'
           many: '%{count} outros extras'
+          other: '%{count} outros extras'
         promo:
           one: '%{count} trailer ou vídeo promocional'
-          other: '%{count} trailers e vídeos promocionais'
           many: '%{count} trailers e vídeos promocionais'
+          other: '%{count} trailers e vídeos promocionais'
         recap:
           one: '%{count} resumo'
-          other: '%{count} resumos'
           many: '%{count} resumos'
+          other: '%{count} resumos'
         short:
           one: '%{count} curta-metragem'
-          other: '%{count} curtas-metragens'
           many: '%{count} curtas-metragens'
+          other: '%{count} curtas-metragens'
         unaired:
           one: '%{count} episódio não emitido'
-          other: '%{count} episódios não emitidos'
           many: '%{count} episódios não emitidos'
+          other: '%{count} episódios não emitidos'
         untagged:
           one: '%{count} outro especial'
-          other: '%{count} outros especiais'
           many: '%{count} outros especiais'
+          other: '%{count} outros especiais'
   settings:
     account:
       account_settings: Definições da conta

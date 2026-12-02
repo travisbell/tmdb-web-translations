@@ -722,9 +722,9 @@ it-IT:
         many: Non ci sono film in uscita nella tua watchlist. Tuttavia, hai %{count} voci nella tua watchlist.
         other: Non ci sono film in uscita nella tua watchlist. Tuttavia, hai %{count} voci nella tua watchlist.
       no_upcoming_tv_shows:
-        one: Non ci sono serie Tv imminenti nella tua lista di controllo. C'è tuttavia, %{count} elemento nella tua lista watchlist.
-        many: Non ci sono serie Tv imminenti nella tua lista di controllo. Ci sono tuttavia, %{count} elementi nella tua watchlist.
-        other: Non ci sono serie Tv imminenti nella tua lista di controllo. Ci sono tuttavia, %{count} elementi nella tua watchlist.
+        one: Non ci sono serie Tv imminenti nella tua watchlist. C'è tuttavia, %{count} elemento nella tua lista watchlist.
+        many: Non ci sono serie Tv imminenti nella tua watchlist. Ci sono tuttavia, %{count} elementi nella tua watchlist.
+        other: Non ci sono serie Tv imminenti nella tua watchlist. Ci sono tuttavia, %{count} elementi nella tua watchlist.
       page_title:
         page_owner: La mia Watchlist
         public: Watchlist di %{username}
@@ -852,27 +852,27 @@ it-IT:
       movie: 'Film'
       nomination: 'Candidatura'
       one: '1 candidatura'
-      other: ''
-      title: ''
-      shared_with: ''
-    nominee: ''
+      other: 'Nominations'
+      title: 'Nominations'
+      shared_with: 'Condiviso con...'
+    nominee: 'Nominato'
     show_info:
-      directed_by: ''
-      hosted_by: ''
-      location: ''
-      network: ''
-      preshow_hosts: ''
-      produced_by: ''
-      runtime: ''
-      title: ''
-    title: ''
-    winner: ''
+      directed_by: 'Diretto da'
+      hosted_by: 'Condotto da'
+      location: 'Luogo'
+      network: 'Canale'
+      preshow_hosts: 'Conduttori del pre-show'
+      produced_by: 'Prodotto da'
+      runtime: 'Durata'
+      title: 'Informazioni'
+    title: 'Premi'
+    winner: 'Vincitore'
     wins:
-      one: ''
-      many: ''
-      other: ''
-    most_awarded_films: ''
-    most_awarded_people: ''
+      one: Vittoria
+      many: Vittorie
+      other: Vittorie
+    most_awarded_films: 'Film più premiato'
+    most_awarded_people: 'Persone più premiate'
     most_nominated_films: ''
     most_nominated_people: ''
     media_page_description: ''
@@ -1577,7 +1577,7 @@ it-IT:
     next_nav_label: Successivo
     next_review_page: 'Successivo: riesamina la pagina'
     no_appearance_text: ''
-    no_appearance_text_1: Nessuna apparizione trovata! Per favore <a href="/character/%{page_url}/edit/add_appearances?character_name=%{obj_name}">clicca qui </a>per aggiungere nuove apparizioni!
+    no_appearance_text_1: Nessuna apparizione trovata! Per favore <a href="/character/%{page_url}/edit/add_appearances?character_name=%{obj_name}">clicca qui</a> per aggiungere nuove apparizioni!
     no_appearance_text_2: ''
     no_backdrop_in_group: ''
     no_cast_credits: ''
@@ -2466,7 +2466,7 @@ it-IT:
       file_type: ''
       max_res: ''
       min_res: ''
-      read_guidelines: Ti invitiamo a familiarizzare con le nostre <a href="%{link}" target="_blank" rel="noopener">linee guida per il contributo alle immagini</a> aggiornate.<br>Si prega di tenere presente che non sono ammesse opere di fan art né immagini generate o modificate tramite intelligenza artificiale. La nostra definizione di fan art è disponibile <a href="/bible/image/59f7582c9251416e7100005f" target="_blank" rel="noopener">qui</a>.
+      read_guidelines: Ti invitiamo a familiarizzare con le nostre <a href="%{link}" target="_blank" rel="noopener">linee guida per il contributo alle immagini</a> aggiornate.<br>Si prega di tenere presente che non sono ammesse opere di fan art né immagini generate o modificate tramite intelligenza artificiale. La nostra definizione di fan art è disponibile <a href="/bible/image/59f7582c9251416e7100005f#6b0f2d8bc3be643abc0b1a53" target="_blank" rel="noopener">qui</a>.
       tip: Se il tuo browser lo supporta, puoi trascinare e rilasciare un'immagine nell'area sottostante. Altrimenti, fai semplicemente clic sul pulsante "Seleziona file ..." e scegli l'immagine dal tuo computer.
       type_backdrops: ''
       type_episode_stills: ''
@@ -3882,11 +3882,11 @@ it-IT:
         confirm_collection: |-
           <p> Le raccolte sono un modo conveniente di raggruppare sequel insieme su TMDB. Anche se a volte controverso, le raccolte non sono intese come un modo per raggruppare film dello stesso "universo". Per questo, per favore <a href="%{list_link}" target="_blank" rel="noopener"> crea un elenco </a>. Per ulteriori informazioni sulle raccolte, puoi visitare <a href="%{docs_link}" target="_blank" rel="noopener"> la nostra documentazione </a>.</p>
 
-          <p>Se la raccolta che stai per creare soddisfa questi criteri, continua.</ p>
+          <p>Se la raccolta che stai per creare soddisfa questi criteri, continua.</p>
         confirm_video: |-
-          p> La codifica di un film come video ci aiuta a differenziare tipi di contenuti che non sono veramente film. </ p>
+          <p>La codifica di un film come video ci aiuta a differenziare tipi di contenuti che non sono veramente film.</p>
 
-          <p> Se questo contenuto è ad esempio un DVD di compilation, un video di fitness o forse un DVD "migliore di", dovresti contrassegnarlo come un video. </ p>
+          <p>Se questo contenuto è ad esempio un DVD di compilation, un video di fitness o forse un DVD "migliore di", dovresti contrassegnarlo come un video.</p>
         crew:
           job_required: e richiesta un lavoro.
           no_records: Nessun membro della troupe aggiunto.
@@ -4584,7 +4584,7 @@ it-IT:
       confirm_delete: Conferma eliminazione
       delete_account: Eliminare l'account
       page_title: ''
-      summary_text: Hai appena varcato la <strong>zona di pericolo</ strong>! Se desideri continuare e rimuovere il tuo account, puoi farlo inserendo la tua password qui sotto e confermando le istruzioni.
+      summary_text: Hai appena varcato la <strong>zona di pericolo</strong>! Se desideri continuare e rimuovere il tuo account, puoi farlo inserendo la tua password qui sotto e confermando le istruzioni.
     import_list:
       import_button: Importa
       import_list: Importa lista
