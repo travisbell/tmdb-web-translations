@@ -1710,7 +1710,7 @@ ru-RU:
       collection_bible: Руководство по коллекциям
       tall_bible:
         bottom: Библия
-        top: Коллекции
+        top: Коллекция
     contribution_bible: Библия редакторов
     featured_articles: Рекомендуемые статьи
     general:
@@ -1743,7 +1743,7 @@ ru-RU:
         bottom: Библия
         top: Сериалы
       tv: ТВ
-      tv_bible: Писание о ТВ
+      tv_bible: Руководство по сериалам
     welcome_1: 'Добро пожаловать в'
     welcome_2: Библия редакторов
     ask:
@@ -1832,7 +1832,7 @@ ru-RU:
           Это просто дружеская записка от модераторов содержания в TMDB. Запись, которую вы создали под названием "%{title}" была удалена. Это название нельзя добавить в TMDB, например, потому что это любительский проект. О том, что можно добавлять, вы можете прочитать в наших [новых методических рекомендациях по содержанию](https://www.themoviedb.org/bible/new_content).
 
           Если у вас есть какие-либо вопросы об этом удалении, не стесняйтесь отвечать на это сообщение.
-        subject: Он не соответствует нашим методическим рекомендациям по содержанию (любительский и т. д...)
+        subject: Не соответствует нашим правилам оформления контента (любительское и т. п.)
       '3':
         message: |-
           Привет,
@@ -2321,7 +2321,7 @@ ru-RU:
         many: ''
       present: ''
       required: должно быть
-      series_status_invalid_to_create_season: указывается как, либо «Прекращено», либо «Закончено», поэтому новые сезоны нельзя создать.
+      series_status_invalid_to_create_season: имеет статус «Отменён» или «Завершён», поэтому создать новые сезоны нельзя.
       suspected_tv_series: Похоже, это существующий сериал или мини-сериал. Вы всё равно можете добавить его, если уверены, но он будет удалён, если уже есть в нашем разделе сериалов.
       taken: уже занято
       too_long:
@@ -3277,8 +3277,8 @@ ru-RU:
     Standby Painter: Маляр в резерве
     Standby Property Master: Мастер-реквизитор в резерве
     Standby Rigger: Такелажник в резерве
-    Steadicam Operator: Оператор Steadicam
-    Steadycam: Оператор Steadycam
+    Steadicam Operator: Оператор стедикама
+    Steadycam: Стедикам
     Stereoscopic Coordinator: Координатор стереоскопии
     Stereoscopic Editor: Монтажёр стереоскопии
     Stereoscopic Supervisor: Супервайзер стереоскопии
@@ -3975,11 +3975,11 @@ ru-RU:
         all: Все
         movies: Фильмы
         tv: ТВ
-        tv_shows: ТВ сериалы
+        tv_shows: Сериалы
       years_old:
-        one: ''
-        few: ''
-        many: ''
+        one: '%{count} год'
+        few: '%{count} года'
+        many: '%{count} лет'
     rating:
       not_rateable: ''
       rated_with_rating: Оценка %{value}
