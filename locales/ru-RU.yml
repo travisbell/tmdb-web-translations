@@ -197,7 +197,7 @@ ru-RU:
   Featured Lists: Рекомендуемые списки
   Filter: Фильтр
   Filter Profanity?: Фильтровать нецензурную лексику?
-  Filter by genre: Фильтровать по жанру
+  Filter by genre: Фильтр по жанру
   Filter by genres: Фильтровать по жанрам
   Filter by keywords: Фильтровать по ключевым словам
   First Air Date: Дата первого эфира
@@ -776,7 +776,7 @@ ru-RU:
         message: "<p>Вы отказали в доступе приложению <strong>%{application_name}</strong>. Если это было ошибкой или вы хотите перезапустить процесс проверки подлинности, вернитесь и запросите разрешение снова.</p>"
         name: Проверка подлинности не пройдена
       invalid_request_token:
-        message: Отправленный вами токен доступа недействителен. Скорее всего, он устарел. Попробуйте создать новый и убедитесь, что вы скопировали его правильно. Если у вас по-прежнему возникают проблемы, обратитесь к разработчику приложения, которое вы используете.
+        message: Отправленный вами токен недействителен. Скорее всего, срок его действия истёк. Создайте новый токен и убедитесь, что вы скопировали его точно. Если проблема не исчезнет, напишите разработчику приложения, которое вы используете.
         name: Токен запроса недействителен
   attributes:
     biography: Биография
@@ -1515,13 +1515,13 @@ ru-RU:
     done_editing: Завершить редактирование?
     drag_title: Перенесите заголовок для новой группы
     edit_groups: Редактировать группу
-    edit_groups_description: ''
+    edit_groups_description: 'Ниже приведён шаблон для страниц персонажей. Заполните названия групп, <br> описание и изображения, чтобы завершить страницу.'
     edit_header_images: Редактировать Заголовочные Изображения
     edit_label: править
     edit_mode: Вы находитесь в режиме редактирования
-    edit_translate: Редактирование и Перевод
+    edit_translate: Редактирование и перевод
     edit_translating: 'Правка и перевод'
-    editing_character_name_uv: ''
+    editing_character_name_uv: '<h3>Привет, <strong>%{user}</strong>!</h3> Похоже, вы создаёте персонажа с предложенным именем. Хотите продолжить?'
     enter: Ввод
     enter_character_name: Введите имя персонажа
     enter_character_synopsis: 'Введите описание персонажа'
@@ -1534,7 +1534,7 @@ ru-RU:
     filter_subscribed_services: 'Фильтровать по вашим подпискам на сервисы.'
     find_character: 'Каких персонажей или названия вы хотите найти?'
     find_character_note: 'Находите любимых персонажей, названия и многое другое'
-    finished_selections: ''
+    finished_selections: 'Закончили выбор?'
     found_everything: ''
     frequent_translations: ''
     group_name: 'Имя группы'
@@ -1707,48 +1707,51 @@ ru-RU:
       tv: тв
     collection:
       collection: Коллекции
-      collection_bible: Писание о коллекциях
+      collection_bible: Руководство по коллекциям
       tall_bible:
-        bottom: о коллекциях
-        top: Писание
+        bottom: Библия
+        top: Коллекции
     contribution_bible: Библия редакторов
     featured_articles: Рекомендуемые статьи
     general:
       general: Общее
-      general_bible: 'Писание об общем'
+      general_bible: 'Общее руководство'
     image:
       image: Изображения
-      image_bible: Писание об изображениях
+      image_bible: Руководство по изображениям
     movie:
-      movie: Кино
-      movie_bible: Писание о кино
+      movie: Фильмы
+      movie_bible: Руководство по фильмам
       tall_bible:
-        bottom: о кино
-        top: Писание
+        bottom: Библия
+        top: Фильм
     new_content:
-      new_content: Новое содержание
-      new_content_bible: Писание о новом содержании
+      new_content: Новый контент
+      new_content_bible: Руководство по добавлению нового контента
     note: Примечание
     people:
       people: Люди
-      people_bible: Писание о людях
+      people_bible: Руководство по персонам
       tall_bible:
-        bottom: о людях
-        top: Писание
+        bottom: Библия
+        top: Персоны
     pro_tip: Совет профи
     search:
       placeholder_1: С чем вам помочь?
     tv:
       tall_bible:
-        bottom: о ТВ
-        top: Писание
+        bottom: Библия
+        top: Сериалы
       tv: ТВ
       tv_bible: Писание о ТВ
     welcome_1: 'Добро пожаловать в'
     welcome_2: Библия редакторов
+    ask:
+      button: Задать вопрос
+      title: Задать вопрос Библии редакторов
   contribution_type:
     character_appearance: ''
-    movie: ''
+    movie: 'Фильм'
     primary_character: ''
     tv_show: ''
   cookie_popup:
@@ -2416,7 +2419,7 @@ ru-RU:
         in_theaters: В кинотеатрах
         movies: Фильмы
         on_tv: По ТВ
-        popular: ''
+        popular: 'Популярно'
         streaming: Онлайн
         this_week: На этой неделе
         today: Сегодня
@@ -4055,25 +4058,63 @@ ru-RU:
       title: ''
     tv_episode:
       edit:
-        episode_type_confirm: ''
-        episode_type_label: ''
+        episode_type_confirm: 'В этом сезоне уже есть эпизод с типом «%{episode_type}». Нажмите «Да», чтобы подтвердить выбор.'
+        episode_type_label: 'Тип эпизода'
         episode_types:
-          finale: ''
-          mid_season: ''
-          standard: ''
+          finale: 'Финал сезона'
+          mid_season: 'Финал середины сезона'
+          standard: 'Обычный'
         guest_stars:
           no_records: Приглашенные звезды не добавлены.
         screened_as_part_of_season: Да, как часть сезона
         screened_confirm: Если этот эпизод был показан на фестивале или в кинотеатре, нажмите «Да», чтобы продолжить.
         screened_label: Этот эпизод был показан театрально?
+        canon_statuses:
+          canon: Канон
+          filler: Филлер
+          mixed: Смешанный (канон/филлер)
+          recap: Краткий повтор
+        special_types:
+          promo: Трейлер или промо
+          movie: Фильм
+          short: Короткометражка или веб-эпизод
+          unaired: Невышедший эпизод (пилот, снятый с эфира)
+          bloopers: Неудачные дубли
+          deleted_scenes: Удалённые сцены
+          episode: Сюжетный эпизод (спецвыпуск, OVA)
+          interview: Интервью
+          live_event: Прямой эфир или воссоединение
+          none: Не задано
+          other: Другой дополнительный материал
+          behind_the_scenes: За кадром
+          recap: Краткий повтор
+        special_type_label: Тип спецвыпуска
+        canon_status_label: Канон
       episode_label:
-        finale: ''
-        mid_season: ''
+        finale: 'Финал сезона'
+        mid_season: 'Финал середины сезона'
       episode_selector:
         current_episode: Эпизод %{season_number}x%{episode_number}
         episode: "%{episode_name} (%{season_number}x%{episode_number})"
         next_episode: Следующий эпизод
         previous_episode: Предыдущий эпизод
+      special_type:
+        movie: Фильм
+        behind_the_scenes: За кадром
+        bloopers: Неудачные дубли
+        deleted_scenes: Удалённые сцены
+        episode: Сюжет
+        interview: Интервью
+        live_event: Прямой эфир
+        other: Дополнительный материал
+        promo: Промо
+        short: Короткометражка
+        unaired: Невышедший
+        recap: Краткий повтор
+      canon_status:
+        filler: Филлер
+        mixed: Смешанный канон
+        recap: Краткий повтор
     tv_season:
       edit:
         create_episode: Создать эпизод
@@ -4089,6 +4130,15 @@ ru-RU:
         last_season: Последний сезон
         next_season: Следующий сезон
         previous_season: Предыдущий сезон
+      special_sections:
+        bloopers: Неудачные дубли
+        behind_the_scenes: За кадром
+        deleted_scenes: Удалённые сцены
+        movie: Фильмы
+      special_filter:
+        story: Сюжет
+        all: Все
+        extras: Дополнительные материалы
     tv_show:
       create_season: Создать Сезон
       edit:
@@ -4150,6 +4200,7 @@ ru-RU:
             many: '%{count} групп'
         original_air_date: Дата исходного эфира
         next_group: Следующая группа
+        all_types: Все
       networks:
         one: Телесеть
         few: Телесети
@@ -4541,7 +4592,7 @@ ru-RU:
   settings:
     account:
       account_settings: Параметры учётной записи
-      auto_detect: ''
+      auto_detect: 'Определять автоматически?'
       page_title: Мои настройки
       resend_verification_email_text: Потеряли письмо для подтверждения учётной записи? Введите свое имя пользователя ниже, чтобы получить его заново.
       reset_password_text: ''
@@ -4868,12 +4919,12 @@ ru-RU:
     popular: Популярное
     refresh_from_youtube: ''
     types:
-      Behind the Scenes: '"За кулисами"'
-      Blooper: '"Ляп"'
-      Bloopers: '"Ляпы"'
+      Behind the Scenes: 'За кадром'
+      Blooper: 'Неудачный дубль'
+      Bloopers: 'Неудачные дубли'
       Clip: '"Отрывок"'
       Clips: '"Отрывки"'
-      Featurette: Короткометражка
+      Featurette: Фильм о фильме
       Featurettes: Короткометражки
       Opening Credits: Вступительная заставка
       Recap: Краткий повтор
@@ -4891,3 +4942,6 @@ ru-RU:
     next_label: Следующий →
     page_gap: "…"
     previous_label: "← Предыдущий"
+  popularity:
+    ranges:
+      all: Все
