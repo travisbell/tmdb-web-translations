@@ -1158,17 +1158,17 @@ uk-UA:
         '1':
           meaning: Без вікових обмежень.
         '2':
-          meaning: 3+
+          meaning: Підходить для глядачів віком від 3 років.
         '3':
-          meaning: 6+
+          meaning: Підходить для глядачів віком від 6 років.
         '4':
-          meaning: 12+
+          meaning: Підходить для глядачів віком від 12 років.
         '5':
-          meaning: 14+
+          meaning: Підходить для глядачів віком від 14 років.
         '6':
-          meaning: 16+
+          meaning: Підходить для глядачів віком від 16 років.
         '7':
-          meaning: 18+
+          meaning: Підходить для глядачів віком від 18 років.
         '8':
           meaning: 18+
       RU:
@@ -1392,7 +1392,7 @@ uk-UA:
         '4':
           meaning: 16+
         '5':
-          meaning: Не підходить для дітей до 18 років.
+          meaning: Не підходить для глядачів до 18 років.
       RU:
         '1':
           meaning: Без вікових обмежень.
@@ -1753,6 +1753,8 @@ uk-UA:
       tv_bible: Інструкції щодо серіалів
     welcome_1: Ласкаво просимо
     welcome_2: Біблія зі створення контенту
+    ask:
+      sources: Джерела
   contribution_type:
     character_appearance: Поява персонажа
     movie: Фільм
@@ -4126,6 +4128,10 @@ uk-UA:
           episodes:
             move_episodes: Перемістити вибрані епізоди
             no_records: Не додано жодної серії до цієї групи.
+            add_to_group: Додати до групи
+            all_episodes: Усі серії
+            filter: Фільтрувати за назвою
+            in_group: У цій групі
           grid:
             episodes: Серії
             groups: Групи
@@ -4146,6 +4152,13 @@ uk-UA:
             '5': Сюжетна лінія
             '6': Виробництво
             '7': ТБ
+          order: Порядок
+          translations:
+            groups: Групи
+            language: Мова
+            title: Переклади
+            translation: Переклад
+          unsaved_changes: Незбережені зміни
         networks:
           no_records: Не додано жодної мережі.
           none_found: Немає результатів із такою мережею. Хочете додати її?
@@ -4166,6 +4179,10 @@ uk-UA:
             few: '%{count} групи'
             many: '%{count} групи'
         original_air_date: Дата першого показу
+        add_episodes: Додати серії
+        add_group: Додати групу
+        next_group: Наступна група
+        previous_group: Попередня група
       networks:
         one: Мережа
         few: Мережі
@@ -4189,6 +4206,9 @@ uk-UA:
         Talk Show: Ток-шоу
         Video: Відео
       user_characters: Персонажі користувача
+      episode_tile:
+        latest_episode: Остання серія
+        next_episode: Наступна серія
     video:
       audio_language: Мова аудіо
       channel: Канал
@@ -4903,3 +4923,4 @@ uk-UA:
       '30': 30 днів
       '90': 90 днів
       '365': 1 рік
+    title: Історія популярності
