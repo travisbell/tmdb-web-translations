@@ -32,7 +32,7 @@ sv-SE:
   Add Missing Cast & Crew: Lägg till saknade skådespelare & medarbetare
   Add Network: Lägg till tv-bolag
   Add New Award: 'Lägg till ny pris'
-  Add New Episode: Lägg till avsnitt
+  Add New Episode: Lägg till nytt avsnitt
   Add New Movie: Lägg till en film
   Add New Release: Lägg till utgåva
   Add New Season: Lägg till säsong
@@ -309,7 +309,7 @@ sv-SE:
   Original Air Date: Ursprungligt sändningsdatum
   Original Language: Originalspråk‎
   Original Movie Language: Originalspråk‎
-  Original Name: Ursprungligt namn
+  Original Name: Originalnamn
   Original Order: Ursprunglig ordning
   Original TV Show Language: Originalspråk‎
   Original Title: Originaltitel
@@ -496,7 +496,7 @@ sv-SE:
   View Edit History: Visa redigeringshistorik
   View Episodes: Visa avsnitt
   View More: Visa Mer
-  View Original: Visa ursprunglig
+  View Original: Visa original
   View Profile Images: Visa Profilbilder
   View the Collection: Visa samlingen
   Watch Online: Titta online
@@ -515,7 +515,7 @@ sv-SE:
   account:
     reviews:
       delete:
-        message: 'Att radera denna recension är permanent, det kan inte ångras.'
+        message: 'Att ta bort den här recensionen är permanent och kan inte ångras.'
   account_drop_down:
     discussions: Diskussioner
     edit_profile: Redigera profil
@@ -713,11 +713,11 @@ sv-SE:
         public: "%{username}s bevakningslista"
       next_month: Nästa månad
       no_upcoming_movies:
-        one: Det finns inga kommande filmer på din bevakningslista. Det finns däremot %{count} objekt i din bevakningslista.
-        other: Det finns inga kommande filmer på din bevakningslista. Det finns däremot %{count} objekt i din bevakningslista.
+        one: Det finns inga kommande filmer på din bevakningslista. Däremot har du %{count} objekt på din bevakningslista.
+        other: Det finns inga kommande filmer på din bevakningslista. Däremot har du %{count} objekt på din bevakningslista.
       no_upcoming_tv_shows:
-        one: Det finns inga kommande tv-serier på din bevakningslista. Det finns däremot %{count} objekt i din bevakningslista.
-        other: Det finns inga kommande tv-serier på din bevakningslista. Det finns däremot %{count} objekt i din bevakningslista.
+        one: Det finns inga kommande tv-program på din bevakningslista. Däremot har du %{count} objekt på din bevakningslista.
+        other: Det finns inga kommande tv-program på din bevakningslista. Däremot har du %{count} objekt på din bevakningslista.
       page_title:
         page_owner: Min bevakningslista
         public: "%{username}s bevakningslista"
@@ -769,7 +769,7 @@ sv-SE:
         message: "<p>Du har nekat åtkomst till <strong>%{application_name}</strong>. Om detta var ett misstag eller om du vill starta autentiseringen igen, gå då tillbaka till applikationen och begär tillgång en gång till.</p>"
         name: Autentisering nekad
       invalid_request_token:
-        message: Igenkänningstecknet för åtkomst som du har skickat med är ogiltigt. Detta beror oftast på att igenkänningstecknet har upphört att gälla. Testa att skapa ett nytt och se till att du har kopierat det korrekt. Om problemen fortsätter, kontakta utvecklaren av appen som du använder.
+        message: Begäranstoken du har angett är ogiltig. Oftast beror detta på att token har gått ut. Prova att skapa en ny och se till att du har kopierat den korrekt. Om problemen kvarstår, kontakta utvecklaren av appen du använder.
         name: Ogiltigt igenkänningstecken för begäran
   attributes:
     biography: Biografi
@@ -795,10 +795,10 @@ sv-SE:
       past: 'Sändes %{date}'
     alternative_names: 'Alternativa namn'
     award: 'Pris'
-    broadcast_episode: ''
-    broadcast_episode_tooltip: ''
-    broadcast_series: ''
-    broadcast_series_tooltip: ''
+    broadcast_episode: 'Sändningsavsnitt'
+    broadcast_episode_tooltip: 'Länkning till ett tv-avsnitt kommer att visa produktionsinformation.'
+    broadcast_series: 'TV-serie'
+    broadcast_series_tooltip: 'Länkning av en tv-serie möjliggör visning av produktionsinformation för varje ceremoni.'
     categories:
       add_category: 'Lägg till kategori'
       categories: 'Kategorier'
@@ -807,7 +807,7 @@ sv-SE:
       crew_credit_jobs: ''
       date_ended: 'Sista sändningsdatum'
       date_started: 'Första sändningsdatum'
-      display_type: ''
+      display_type: 'Visningstyp'
       locked: 'Tilägg av nya kategorier har inaktiverats och låsts av en moderator.'
       media_type: 'Mediatyp'
       name: 'Namn'
@@ -824,15 +824,15 @@ sv-SE:
       location: 'Plats'
       locked: 'Tillägg av nya ceremonier har inaktiverats och låsts av en moderator.'
       number: Nummer
-      release_date_max: ''
-      release_date_min: ''
+      release_date_max: 'Utgivningsdatum Max'
+      release_date_min: 'Utgivningsdatum Min'
       title: 'Ceremonier'
     field:
       homepage: 'Hemsida'
       name: 'Namn'
       overview: 'Översikt'
     new_award:
-      award_details: ''
+      award_details: 'Utmärkelsedetaljer'
       click_next: 'Den här 3-stegs guiden kommer att hjälpa dig genom skapandeprocessen. Tryck på nästa för att starta.'
       getting_started: 'Kom igång'
       header_1: 'Ny pris'
@@ -854,17 +854,17 @@ sv-SE:
       hosted_by: 'Programlett av'
       location: 'Plats'
       network: 'Nätverk'
-      preshow_hosts: ''
+      preshow_hosts: 'Programledare för försnacket'
       produced_by: 'Producerat av'
       runtime: 'Speltid'
-      title: ''
+      title: 'Programinformation'
     title: 'Priser'
     winner: Vinnare
     wins:
       one: 1 vinst
       other: '%{count} vinster'
-    most_awarded_films: ''
-    most_awarded_people: ''
+    most_awarded_films: 'Mest prisbelönta filmerna'
+    most_awarded_people: 'Personer som fått flest utmärkelser'
     most_nominated_films: 'Filmer med flest nomineringar'
     most_nominated_people: 'Personer med flest nomineringar'
     media_page_description: 'Bläddra bland nomineringar och vinster för %{name} på TMDB. %{name} har fått %{nominations} och %{wins}.'
@@ -919,7 +919,7 @@ sv-SE:
         '1':
           meaning: För alla. Utsätt inte barn för potentiellt skadligt innehåll.
         '2':
-          meaning: Rekommenderas inte för unga under tio år. Våldsamt innehåll eller opassande språk för barn, även om det är av en mindre grad.
+          meaning: Rekommenderas inte för barn under tio år. Innehåller våld eller ett språkbruk som är olämpligt för barn, även om det är av mindre allvarlig karaktär.
         '3':
           meaning: Rekommenderas inte för unga under tolv år. Scener kan innehålla fysisk aggression, användande av lagliga droger samt sexuella insinuationer.
         '4':
@@ -1004,7 +1004,7 @@ sv-SE:
         '1':
           meaning: "(Tous publics) tillåten från alla åldrar."
         '2':
-          meaning: '(Déconseillé aux moins de 10 ans) olämplig för barn under 10 år (denna åldersgräns används endast för tv); motsvarighet på biografer : "avertissement" (varning), en del scener kan vara stötande för små barn och känsliga personer; motsvarighet för video : "accord parental" (föräldraansvar).'
+          meaning: '(Déconseillé aux moins de 10 ans) olämplig för barn under 10 år (denna åldersgräns används endast för tv); motsvarighet på biografer: "avertissement" (varning), en del scener kan vara stötande för små barn och känsliga personer; motsvarighet för video: "accord parental" (föräldraansvar).'
         '3':
           meaning: "(Interdit aux moins de 12 ans) olämplig för barn under 12 år eller förbjuden på biografer för barn under 12 år."
         '4':
@@ -1141,21 +1141,21 @@ sv-SE:
           meaning: 'Inte för allmän visning. Barnförbjudna filmer är inte lämpliga för allmän visning.'
       PT:
         '1':
-          meaning: 'För alla (särskilt gjord för barn under 3 år).'
+          meaning: 'Passar alla, särskilt avsedd för barn i åldern 3 år och yngre.'
         '2':
-          meaning: Godkänd för tittare som är 3 år och äldre.
+          meaning: Lämplig för tittare från 3 år och uppåt.
         '3':
-          meaning: Godkänd för tittare som är 6 år och äldre.
+          meaning: Lämplig för tittare från 6 år och uppåt.
         '4':
-          meaning: Godkänd för tittare som är 12 år och äldre.
+          meaning: Lämplig för tittare från 12 år och uppåt.
         '5':
-          meaning: 'Tillåten för tittare från 14 år och uppåt.'
+          meaning: 'Lämplig för tittare från 14 år och uppåt.'
         '6':
-          meaning: 'Tillåten för tittare från 16 år och uppåt.'
+          meaning: 'Lämplig för tittare från 16 år och uppåt.'
         '7':
-          meaning: 'Tillåten för tittare från 18 år och uppåt.'
+          meaning: 'Lämplig för tittare från 18 år och uppåt.'
         '8':
-          meaning: 'Special tilläggsklassificering till M/18 åldersgränsen för att ange pornografi.'
+          meaning: 'Särskild beteckning kompletterar M/18-klassificeringen, indikerar pornografiskt innehåll.'
       RU:
         '1':
           meaning: 'Alla åldrar tillåtna.'
@@ -1177,12 +1177,12 @@ sv-SE:
         '3':
           meaning: 11-årsgräns betyder att man utan vuxet sällskap på filmen måste fyllt 11 år. Med vuxet sällskap är det tillåtet att från 7 års ålder se filmen. För att räknas som vuxen måste man ha fyllt 18 år och vara myndig.
         '4':
-          meaning: 15-årsgräns betyder att man utan vuxet sällskap ska ha fyllt 15 år och också kan styrka detta vid insläpp till filmen. Från och med 11 års ålder kan man i vuxet sällskap se filmer med 15-årsgräns. För att räknas som vuxen måste man ha fyllt 18 år och vara myndig.
+          meaning: Åldersgräns 15 år. Barn från 11 år är välkomna i vuxens sällskap.
       US:
         '0':
           meaning: Ingen klassificerings information.
         '1':
-          meaning: 'Lämplig för alla åldrar. De flesta föräldrar skulle inte anse att innehållet är skadligt. En av endast två klassificeringar som har använts sedan 1968 som fortfarande används idag.'
+          meaning: 'Tillåtet för alla åldrar. De flesta föräldrar skulle inte anse att innehållet är skadligt. En av endast två klassificeringar som har använts sedan 1968 som fortfarande används idag.'
         '2':
           meaning: 'Visst innehåll kan vara olämpligt för barn under 10 år. De här filmerna kan innehålla ett milt språkbruk, rå/suggestiv humor, skrämmande scener och/eller våld. Ingen droganvändning förekommer. Det finns ett fåtal undantag från denna regel. Kan innehålla rasistiska glåpord.'
         '3':
@@ -1213,99 +1213,99 @@ sv-SE:
         '0':
           meaning: Innehållet är lämpligt för alla tittare.
         '1':
-          meaning: ''
+          meaning: 'Innehåll lämpligt för tittare över 10 år.'
         '2':
-          meaning: ''
+          meaning: 'Innehåll lämpligt för tittare över 12 år.'
         '3':
-          meaning: ''
+          meaning: 'Innehåll lämpligt för tittare över 14 år.'
         '4':
-          meaning: ''
+          meaning: 'Innehåll lämpligt för tittare över 16 år.'
         '5':
-          meaning: ''
+          meaning: 'Innehåll lämpligt för tittare över 18 år.'
       CA:
         '0':
           meaning: ''
         '1':
-          meaning: ''
+          meaning: 'Programinnehåll anpassat för barn i åldern 2–7 år. Inget grovt språk eller sexuellt innehåll av något slag är tillåtet. Innehåller en liten mängd våld.'
         '2':
           meaning: ''
         '3':
-          meaning: ''
+          meaning: 'Lämpligt för en bred publik. Programinnehåll som passar hela familjen, med inslag av milt våld samt milt svordomsbruk och/eller censurerat språk.'
         '4':
-          meaning: ''
+          meaning: 'Föräldravägledning. Måttligt våld och måttligt svordomsbruk är tillåtet, liksom kortvarig nakenhet och sexuella anspelningar, förutsatt att de är viktiga för berättelsens sammanhang.'
         '5':
-          meaning: ''
+          meaning: 'Programinnehåll avsett för tittare från 14 år och uppåt. Kan innehålla grovt våld och grovt språk, samt skildringar av sexuella aktiviteter, förutsatt att dessa ingår i ett berättarmässigt sammanhang.'
         '6':
-          meaning: ''
+          meaning: 'Program avsedda för tittare från 18 år och uppåt. Kan innehålla grovt våld och sexuella inslag. Program med denna klassificering får inte sändas före den tidpunkt då innehåll för vuxna tillåts (kl. 21.00–06.00).'
       CA-QC:
         '0':
           meaning: Ingen klassificerings information.
         '1':
-          meaning: ''
+          meaning: 'Lämpligt för alla åldrar; får innehålla lite eller inget våld samt lite eller inget sexuellt innehåll.'
         '2':
-          meaning: ''
+          meaning: 'Lämpligt för barn från 8 år; kan innehålla inslag av våld, ett visst språkbruk samt få eller inga sexuella inslag.'
         '3':
-          meaning: ''
+          meaning: 'Lämpligt – passar barn från 13 år och uppåt; kan innehålla måttligt våld, ett visst språkbruk och inslag av sexuell karaktär.'
         '4':
-          meaning: ''
+          meaning: 'Rekommenderas för personer över 16 år och kan innehålla grovt våld, grovt språk och starkt sexuellt innehåll.'
         '5':
-          meaning: ''
+          meaning: 'Får endast ses av vuxna och kan innehålla extremt våld och grafiskt sexuellt innehåll. Det används mest för 18+ filmer och pornografi.'
       DE:
         '0':
           meaning: Kan sändas när som helst.
         '1':
           meaning: Kan sändas när som helst.
         '2':
-          meaning: ''
+          meaning: 'Sändaren måste fatta beslut om sändningstiden med hänsyn till vilken inverkan den kan ha på små barn under tidsperioden kl. 06.00–20.00.'
         '3':
-          meaning: ''
+          meaning: 'Får endast sändas mellan kl. 22.00 och 06.00.'
         '4':
-          meaning: ''
+          meaning: 'Får endast sändas mellan kl. 23.00 och 06.00.'
       ES:
         '0':
           meaning: Ingen klassificerings information.
         '1':
           meaning: Rekommenderas speciellt för yngre barn.
         '2':
-          meaning: ''
+          meaning: 'För allmän visning.'
         '3':
-          meaning: ''
+          meaning: 'Rekommenderas inte för tittare under 7 år.'
         '4':
-          meaning: ''
+          meaning: 'Rekommenderas inte för tittare under 10 år.'
         '5':
-          meaning: ''
+          meaning: 'Rekommenderas inte för tittare under 12 år.'
         '6':
-          meaning: ''
+          meaning: 'Rekommenderas inte för tittare under 13 år.'
         '7':
-          meaning: ''
+          meaning: 'Rekommenderas inte för tittare under 16 år.'
         '8':
-          meaning: ''
+          meaning: 'Rekommenderas inte för tittare under 18 år.'
       FR:
         '0':
           meaning: Ingen klassificerings information.
         '1':
-          meaning: ''
+          meaning: 'Rekommenderas inte för barn under 10 år. Inte tillåtet i tv-serier för barn.'
         '2':
-          meaning: ''
+          meaning: 'Rekommenderas inte för barn under 12 år. Får inte sändas före kl. 22.00. Vissa kanaler och program omfattas av undantag.'
         '3':
-          meaning: ''
+          meaning: 'Rekommenderas inte för barn under 16 år. Får inte sändas före kl. 22.30. Vissa kanaler och program omfattas av undantag.'
         '4':
-          meaning: ''
+          meaning: 'Rekommenderas inte för personer under 18 år. Tillåtet mellan midnatt och kl. 05.00, och endast på vissa kanaler; åtkomsten till dessa program är låst med ett personligt lösenord.'
       GB:
         '0':
-          meaning: ''
+          meaning: 'Symbolen U står för ”Universal”. En film med U-märkning bör passa en publik från fyra års ålder och uppåt.'
         '1':
-          meaning: ''
+          meaning: 'PG står för ”Parental Guidance” (föräldravägledning). Det innebär att en film lämpar sig för allmän visning, men att vissa scener kan vara olämpliga för små barn. En PG-film bör inte verka oroande för ett barn i åttaårsåldern eller äldre.'
         '2':
-          meaning: ''
+          meaning: 'Filmer med åldersgränsen 12A och videoverk med åldersgränsen 12 innehåller material som i allmänhet inte är lämpligt för barn under 12 år. För filmer med åldersgränsen 12A gäller att barn under 12 år måste åtföljas av en vuxen vid biobesöket.'
         '3':
-          meaning: ''
+          meaning: 'Filmer klassificerade som 12A och videoverk klassificerade som 12 innehåller material som i allmänhet inte är lämpligt för barn under 12 år.'
         '4':
-          meaning: ''
+          meaning: 'Ingen under 15 år får se en film med 15-årsgräns på bio eller köpa/hyra en film med 15-årsgräns. Verk med 15-årsgräns är inte lämpliga för barn under 15 år.'
         '5':
-          meaning: ''
+          meaning: 'Filmer med 18-årsgräns är avsedda för vuxna. Ingen under 18 år får se en film med 18-årsgräns på bio, eller köpa eller hyra en film med 18-årsgräns. Inga verk med 18-årsgräns är lämpliga för barn.'
         '6':
-          meaning: ''
+          meaning: 'Kategorin R18 är en särskild och juridiskt begränsad klassificering som främst avser explicit material med samtyckande sex eller utpräglat fetischmaterial som involverar vuxna.'
       HU:
         '0':
           meaning: Ingen klassificerings information.
@@ -1314,124 +1314,124 @@ sv-SE:
         '2':
           meaning: ''
         '3':
-          meaning: ''
+          meaning: 'Program som inte rekommenderas för barn under 6 år får inte innehålla våld eller sexuellt innehåll. För denna åldersmärkning används en gul cirkel med siffran 6 inuti.'
         '4':
-          meaning: ''
+          meaning: 'Program som inte rekommenderas för barn under 12 år kan innehålla inslag av sexuell karaktär eller ett grovt språkbruk. De flesta filmer som saknar allvarligt våld eller sexuellt innehåll hamnar också i denna kategori. För denna åldersgräns används en gul cirkel med siffran 12 inuti.'
         '5':
-          meaning: ''
+          meaning: 'Program som inte rekommenderas för tonåringar och barn under 16 år kan innehålla mer intensivt våld och sexuellt innehåll. För denna åldersgräns används en gul cirkel med siffran 16 inuti.'
         '6':
-          meaning: ''
+          meaning: 'Programmet rekommenderas endast för vuxna tittare (från 18 år och uppåt) och kan innehålla grovt våld samt uttryckligt sexuellt innehåll. För denna åldersgräns används en röd cirkel med siffran 18 inuti (den röda cirkeln användes även fram till 2002, men innehöll då ingen siffra).'
       KR:
         '0':
-          meaning: ''
+          meaning: 'Denna klassificering gäller endast för kunskapsbaserade frågesporter, livsstilsprogram, dokumentärprogram, nyheter, diskussionsprogram om aktuella ämnen, utbildnings- och kulturprogram, sport (exklusive MMA eller andra våldsamma sporter) samt andra program som erkänns av Korea Communications Standards Commission.'
         '1':
-          meaning: ''
+          meaning: 'Denna klassificering gäller program som är lämpliga för alla åldrar. Det rör sig oftast om program som är utformade för barn eller familjer.'
         '2':
-          meaning: ''
+          meaning: 'Denna klassificering gäller program som kan innehålla material som inte är lämpligt för barn under 7 år; föräldrar bör därför göra en egen bedömning. Vissa tecknade program som inte bedöms vara utpräglat ”pedagogiska”, samt filmer som i Nordamerika har klassificerats som ”G” eller ”PG”, kan omfattas av denna kategori.'
         '3':
-          meaning: ''
+          meaning: 'Denna klassificering gäller program som kan anses olämpliga för personer under 12 år, och föräldrar bör göra en egen bedömning. Den används vanligtvis för animerade program med teman eller våldsinslag som är mer intensiva än i material avsett för barn, eller för realityserier som innehåller inslag av milt våld, specifika teman eller ett visst språkbruk.'
         '4':
-          meaning: ''
+          meaning: 'Denna klassificering gäller program som innehåller material som kan vara olämpligt för barn under 15 år, och där föräldrar bör göra en bedömning av lämpligheten. Exempel på detta är de flesta dramer och pratshower i marksänd TV (KBS, MBC, SBS), samt många amerikanska TV-serier och dramer på kabel-TV-kanaler som OCN och OnStyle. Program med denna klassificering kan innehålla teman för vuxna, ett grovt språkbruk, sexuella anspelningar och våld – i varierande grad. I likhet med klassificeringen TV-MA i Nordamerika används denna märkning ofta för direktsända evenemang, där det är svårt att förutse om olämpligt språkbruk kan förekomma. Sedan 2007 är detta den vanligaste klassificeringen för TV-program.'
         '5':
-          meaning: ''
+          meaning: 'Denna klassificering gäller program som enbart är avsedda för vuxna. Program med 19-märkning får inte sändas under tiderna 07.00–09.00 samt 13.00–22.00. Program som får denna klassificering innehåller nästan uteslutande teman för vuxna, sexuella inslag, frekvent användning av grovt språk samt obehagliga våldsscener.'
       LT:
         '1':
-          meaning: ''
+          meaning: 'Avsedd för tittare från 7 år.'
         '2':
-          meaning: ''
+          meaning: 'Avsett för tittare från 14 års ålder och sänds mellan klockan 21.00 och 06.00.'
         '3':
-          meaning: ''
+          meaning: 'Avsedd för vuxna tittare från 18 års ålder (motsvarande åldersmärkningen N-18) och sänds mellan klockan 23.00 och 06.00; ej lämplig för minderåriga, avsedd för en vuxen publik.'
       NL:
         '0':
           meaning: Ingen klassificerings information.
         '1':
           meaning: Inte skadlig / Alla åldrar.
         '2':
-          meaning: ''
+          meaning: 'Var försiktig med barn under 6 år.'
         '3':
-          meaning: ''
+          meaning: 'Var försiktig med barn under 9 år.'
         '4':
-          meaning: ''
+          meaning: 'Var försiktig med barn under 12 år.'
         '5':
-          meaning: ''
+          meaning: 'Var försiktig med barn under 16 år.'
       PH:
         '0':
           meaning: Ingen klassificerings information.
         '1':
           meaning: Passar för alla åldrar.
         '2':
-          meaning: ''
+          meaning: 'Vuxen närvaro rekommenderas.'
         '3':
-          meaning: ''
+          meaning: 'Starkare och mer vaksam föräldravägledning föreslås.'
         '4':
-          meaning: ''
+          meaning: 'Alla tv-program som inte uppfyller klassificeringarna ”G”, ”PG” eller ”SPG” ska underkännas för tv-sändning.'
       PT:
         '0':
           meaning: Ingen klassificerings information.
         '1':
-          meaning: Att göra (lämplig för alla).
+          meaning: Passar alla åldrar.
         '2':
-          meaning: ''
+          meaning: 'Avsedd för tittare från 10 år och uppåt. För yngre tittare rekommenderas vuxet sällskap.'
         '3':
-          meaning: ''
+          meaning: 'Avsedd för tittare från 12 år och uppåt. För yngre tittare rekommenderas vuxet sällskap.'
         '4':
-          meaning: ''
+          meaning: 'Avsedd för tittare från 16 år och uppåt. Innehållet kan påverka barns och ungdomars utveckling negativt.'
         '5':
-          meaning: ''
+          meaning: 'Inte lämplig för tittare under 18 år.'
       RU:
         '1':
           meaning: Kan ses av Alla åldrar.
         '2':
           meaning: Endast barn som är 6 år eller äldre kan titta.
         '3':
-          meaning: ''
+          meaning: 'Endast barn som är 12 år eller äldre kan titta.'
         '4':
-          meaning: ''
+          meaning: 'Endast tonåringar som är 16 år eller äldre kan titta.'
         '5':
-          meaning: ''
+          meaning: 'Begränsat till personer som är 18 år eller äldre.'
       SK:
         '0':
-          meaning: ''
+          meaning: 'Ingen åldersgräns angiven.'
         '1':
           meaning: Innehållet är lämpligt för alla.
         '2':
-          meaning: ''
+          meaning: 'Innehåll lämpligt för ungdomar över 7 år.'
         '3':
-          meaning: ''
+          meaning: 'Innehåll lämpligt för ungdomar över 12 år.'
         '4':
-          meaning: ''
+          meaning: 'Innehåll lämpligt för tonåringar över 15 år.'
         '5':
           meaning: 'Innehåll uteslutande för vuxna.'
       TH:
         '0':
-          meaning: ''
+          meaning: 'Sor – Utbildningsfilmer som allmänheten bör uppmuntras att se.'
         '1':
-          meaning: ''
+          meaning: 'Tor – G: Filmer som passar för en bred publik. Innehåller varken sex, grovt språk eller våld.'
         '2':
-          meaning: ''
+          meaning: 'Nor 13+ Filmer lämpliga för publik från 13 år och uppåt.'
         '3':
-          meaning: ''
+          meaning: 'Nor 15+ Filmer lämpliga för en publik från 15 år och uppåt. Viss förekomst av våld, brutalitet, omänsklighet, grovt språk eller oanständiga gester är tillåten.'
         '4':
-          meaning: ''
+          meaning: 'Filmer för 18 år och uppåt – lämpliga för en publik från 18 års ålder.'
         '5':
-          meaning: ''
+          meaning: 'Chor 20 – Filmer förbjudna för publik under 20 år.'
         '6':
           meaning: Bannlyst.
       US:
         '0':
-          meaning: Ingen klassificerings information.
+          meaning: Ingen klassificeringsinformation.
         '1':
           meaning: Det här programmet är designat för att vara lämpligt för alla barn.
         '2':
-          meaning: ''
+          meaning: 'Detta program är utformat för barn från 7 års ålder.'
         '3':
-          meaning: ''
+          meaning: 'De flesta föräldrar skulle anse att det här programmet passar alla åldrar.'
         '4':
-          meaning: ''
+          meaning: 'Detta program innehåller material som föräldrar kan anse vara olämpligt för yngre barn.'
         '5':
-          meaning: ''
+          meaning: 'Detta program innehåller material som många föräldrar skulle anse vara olämpligt för barn under 14 år.'
         '6':
-          meaning: ''
+          meaning: 'Detta program är särskilt utformat för att ses av vuxna och kan därför vara olämpligt för barn under 17 år.'
   character:
     Movie: Film
     Titles: Titlar
@@ -1452,7 +1452,7 @@ sv-SE:
     add_translation: Lägg till översättning
     add_valid_translation: Vänligen lägg till en giltig översättning.
     adding_easy: Att till i TMDB är enkelt och lätt.
-    all_done: Är du färdig?
+    all_done: Allt klart?
     all_languages: Alla språk
     all_record_exists_in_group: ''
     already_added: Redan tillagd
@@ -1462,13 +1462,13 @@ sv-SE:
     association_already_exists: ''
     association_updated: ''
     association_warning: ''
-    available_backdrop_images: ''
+    available_backdrop_images: 'Tillgängliga bakgrundsbilder'
     back: Bakåt
     backdrop: Bakgrund
-    backdrop_image_message: ''
+    backdrop_image_message: 'Här är några bakgrundsbilder som vi har valt ut för sidhuvudet. Välj en till tre bilder för att uppdatera det.'
     backdrop_oops_message: ''
-    backdrop_window_title: ''
-    below_is_example_text: ''
+    backdrop_window_title: 'Välj ett bakgrundsfoto för karaktären'
+    below_is_example_text: 'Nedan följer ett exempel på hur Batmans sida kommer att se ut. Vänligen gå igenom informationen nedan <br>och kontrollera att den stämmer innan du sparar och publicerar sidan på TMDB.'
     cancel_edits: Avbryt redigeringar
     character_backdrop_photo: Karaktärens bakgrundsbild
     character_bio: Karaktärens biografi
@@ -1476,155 +1476,155 @@ sv-SE:
     character_login_signup_text: Du behöver vara inloggad för att fortsätta. Klicka <a href="%{login}">här</a> för att logga in eller <a href="%{signup}">här</a> för att registrera dig.
     character_name: Karaktärsnamn
     character_search_label: Vilken karaktär letar du efter?
-    character_search_text: Vilken karaktär vill du hitta?
-    character_to_search: Vilken karaktär eller titel letar du efter ?
+    character_search_text: Vilken karaktär skulle du vilja hitta?
+    character_to_search: Vilken karaktär eller titel letar du efter?
     character_wiki: Karaktär wiki
     characters: Karaktärer
-    check_it_out: ''
-    check_out_bible: ''
+    check_it_out: 'Kolla in det'
+    check_out_bible: '<p>Ta gärna en titt på <a target="_blank" href=''%{bible}''>bidragsbibeln</a> för mer information om hur du lägger till innehåll i The Movie Database.</p>'
     choose_a_character: Välj en karaktär
-    choose_a_character_info: ''
-    choose_backdrop: ''
+    choose_a_character_info: 'Att lägga till en karaktär innebär att man kopplar samman en skådespelares gestaltning av en specifik roll. Ett exempel är trilogin om Dark Knight (tre filmer), där Christian Bale spelar Bruce Wayne/Batman. Dessa tre framträdanden i rollen räknas som en enda karaktär.'
+    choose_backdrop: 'Välj bakgrund'
     choose_header_images: ''
     choose_reason: Du behöver välja en anledning.
     community: GEMENSKAP
-    confirm_buffer_time: ''
+    confirm_buffer_time: 'Vänligen bekräfta om bufferttid krävs för att kunna fortsätta redigera.'
     confirmation: Bekräftelse
     continue: Fortsätt
     contribute: Bidra till vår databas
-    correct_errors_in_forms: ''
+    correct_errors_in_forms: 'Vänligen rätta till felen i formulärfälten.'
     create_overview: Skapa Översikt
-    create_overview_bio_help: ''
-    create_overview_help: ''
-    create_overview_name_help: ''
-    create_overview_note: ''
-    default_language_results_text: ''
+    create_overview_bio_help: 'Skriv en biografi för just den här versionen av karaktären, eftersom karaktären har många inkarnationer.'
+    create_overview_help: 'Hjälp oss att bygga upp den här karaktärens biografi baserat på hens framträdanden i filmer och tv-serier.'
+    create_overview_name_help: 'Ändra endast karaktärsnamnet om det finns en särskild anledning, eller till ett vanligt namn som karaktären är känd som.'
+    create_overview_note: 'Skådespelaren och dennes porträttbild kan inte redigeras här.'
+    default_language_results_text: 'Resultaten visas på ''en-US'' eftersom inga träffar hittades för söktexten på det valda språket.'
     delete_backdrop: Radera Bakgrund
     delete_character: Ta bort karaktär
     delete_group: Ta bort grupp
     delete_group_check: Är du säker på att du vill ta bort den här gruppen?
-    do_you_want_continue: Vill du fortsätta ?
+    do_you_want_continue: Vill du fortsätta?
     done_editing: Är du färdig med redigeringen?
-    drag_title: ''
+    drag_title: 'Dra titel för en ny grupp'
     edit_groups: Redigera grupper
-    edit_groups_description: ''
-    edit_header_images: ''
+    edit_groups_description: 'Nedan finns mallen för karaktärssidorna. Gå igenom och lägg till gruppnamn, <br> sammanfattning och bilder för att färdigställa sidan.'
+    edit_header_images: 'Redigera sidhuvudsbilder'
     edit_label: redigera
     edit_mode: Du är i redigeringsläge
-    edit_translate: Ändra & Översätt
-    edit_translating: Ändra & Översätt
-    editing_character_name_uv: ''
-    enter: ''
-    enter_character_name: Ange namn på karaktär
-    enter_character_synopsis: ''
-    enter_group_synopsis: ''
-    enter_text_search: ''
-    enter_valid_translation: ''
+    edit_translate: Redigera och översätt
+    edit_translating: Redigering och översättning
+    editing_character_name_uv: '<h3>Hej <strong>%{user}</strong>!</h3> Det verkar som att du skapar en karaktär med ett föreslaget namn. Vill du fortsätta?'
+    enter: 'Fyll i'
+    enter_character_name: Fyll i namn på karaktär
+    enter_character_synopsis: 'Fyll i karaktärssammanfattning'
+    enter_group_synopsis: 'Fyll i gruppsammanfattning'
+    enter_text_search: 'Ange en sökterm.'
+    enter_valid_translation: 'Ange en giltig översättning.'
     era: Epok
     error_while_submitting: ''
     failed_draft: ''
-    filter_subscribed_services: ''
-    find_character: ''
-    find_character_note: ''
-    finished_selections: ''
+    filter_subscribed_services: 'Filtrera efter dina prenumerationstjänster.'
+    find_character: 'Vilka karaktärer eller titlar skulle du vilja hitta?'
+    find_character_note: 'Hitta dina favoritkaraktärer, titlar och mer'
+    finished_selections: 'Är du klar med dina val?'
     found_everything: Hittar du allt?
     frequent_translations: Frekventa översättningar
     group_name: Gruppnamn
-    group_name_already_exists: ''
+    group_name_already_exists: 'En grupp med dessa objekt finns redan. Vill du skapa ytterligare en grupp?'
     group_name_required: Gruppnamn krävs.
     groups_minimum_appearance_msg: ''
-    groups_not_present: ''
-    headshot: ''
-    headshot_window_title: ''
+    groups_not_present: 'Inga grupper har lagts till för den här karaktären.'
+    headshot: 'Porträttbild'
+    headshot_window_title: 'Byt karaktärsporträtt'
     help_our_mods: Hjälp våra moderatorer
-    help_our_mods_info: ''
+    help_our_mods_info: 'Berätta om karaktären! Detta är ett privat fält, endast synligt för dig och modereringsteamet. All information du lämnar om karaktären – och varför du skapar den – är till hjälp när de granskar din sida.'
     icon: Ikon
-    image_change_1: ''
-    image_media_association: ''
+    image_change_1: 'Denna bild är kopplad till en mediepost från den valda gruppen. Om du fortsätter kommer även personkopplingarna för det länkade mediet att ändras.'
+    image_media_association: 'Denna bild är kopplad till en mediepost. Om du fortsätter kommer även personkopplingarna för det länkade mediet att ändras.'
     in_translate_mode: Du är i översättningsläge
-    inline_edit_original_name: Ursprungligt namn
-    join_community_tmdb: ''
-    launch_label: ''
+    inline_edit_original_name: Originalnamn
+    join_community_tmdb: 'Gå med i vår gemenskap för att bidra till The Movie Database.'
+    launch_label: 'lansera'
     lock_existing_appearances: Lås befintliga framträdanden
-    log_tv_movies_watch: ''
-    master_group_limit_error: ''
+    log_tv_movies_watch: 'Logga de tv-serier och filmer du tittar på'
+    master_group_limit_error: 'Tyvärr har du nått den maximala gränsen för antal grupper.'
     media: Media
-    media_association: ''
-    media_character_id: ''
+    media_association: 'Detta medium är kopplat till en bildpost från den valda gruppen. Om du fortsätter kommer även personkopplingarna för den länkade bilden att ändras.'
+    media_character_id: 'ID för mediekaraktär'
     media_type: Mediatyp
     media_types:
       character: Karaktär
-      movie_character_name: ''
-      tv_character_name: ''
+      movie_character_name: 'Namn på filmkaraktärer'
+      tv_character_name: 'Namn på tv-karaktärer'
       tv_show: TV-serier
     movie_titles: Filmtitlar
     name: Namn
-    navigate_to_dashboard: ''
+    navigate_to_dashboard: 'Gå till min instrumentpanel'
     navigate_to_master: Gå till huvudsidan
     need_help: Behöver du hjälp?
-    new_to_tmdb: Ny hos TMDb
+    new_to_tmdb: Ny på TMDB
     next: Nästa
     next_edit_groups: 'Nästa: Redigera grupper'
-    next_launch_page: ''
+    next_launch_page: 'Nästa: Lanseringssida'
     next_nav_label: Nästa
-    next_review_page: ''
+    next_review_page: 'Nästa: Granskningssida'
     no_appearance_text: Inga grupper hittades!
     no_appearance_text_1: Inga framträdanden hittades! Vänligen <a href="/character/%{page_url}/edit/add_appearances?character_name=%{obj_name}">klicka här</a> för att lägga till nya framträdanden!
     no_appearance_text_2: Inga grupper hittades! Vänligen <a href="/character/%{page_url}/edit/">klicka här</a> för att lägga till en ny grupp!
-    no_backdrop_in_group: ''
-    no_cast_credits: ''
-    no_records_found: ''
+    no_backdrop_in_group: 'Inga nya bakgrunder för karaktärer har lagts till i någon grupp.'
+    no_cast_credits: 'Inga uppgifter om rollbesättning hittades. Prova en annan titel.'
+    no_records_found: 'Inga poster hittades. Prova en annan titel.'
     note: Notering
     note_info: Välj en person från rullgardinsmenyn nedan för att fortsätta.
     note_mods: En notering till moderatorerna
     okay: Okej
     optional: valfritt
-    page_is_live: ''
+    page_is_live: 'Sidan är live nu!'
     person: Person
-    person_image_association: ''
-    placeholder_synopsis: ''
+    person_image_association: 'Vänligen välj en ny personkoppling för den här bilden'
+    placeholder_synopsis: 'Ange en sammanfattning av karaktären här'
     played_by: Spelad av
     please_select_a_person: Vänligen välj en person
-    popularity_weight: ''
-    popularity_weight_multiplier: ''
+    popularity_weight: 'Popularitetsvikt'
+    popularity_weight_multiplier: 'Multiplikator för popularitetsvikt'
     previous: Föregående
     previous_nav_label: Föregående
-    primary_character_name: ''
+    primary_character_name: 'Karaktärens primära namn'
     problem_refreshing_results: Det uppstod ett problem när resultaten skulle uppdateras.
     proceed: Fortsätt
-    push_test_v1: ''
-    ready_to_launch: Det var allt. Redo att starta ?
-    record_exists_in_group: ''
+    push_test_v1: 'Push-test v1'
+    ready_to_launch: Det var allt. Redo att köra igång?
+    record_exists_in_group: 'Denna post finns redan i gruppen.'
     refresh_list: Det uppstod ett problem när listan skulle uppdateras.
     register: Registrera
     result: Resultat
-    results_info_text: ''
-    results_selection_info: Du kan bara välja en person för rollen av karaktären. Varje person som spelar karaktären räknas som en annan version och kommer behöva läggas till separat.
+    results_info_text: 'Välj vilken karaktärsskildring du vill lägga till.'
+    results_selection_info: Du kan bara välja en person för rollen som karaktären. Varje person som spelar rollen som denna karaktär räknas som en separat version och måste läggas till var för sig.
     resume_editing: Fortsätt
     revenue: Intäkter
-    review_and_launch_title: ''
+    review_and_launch_title: 'Granska och lansera'
     review_label: förhandsgranska
-    save_backdrop: ''
+    save_backdrop: 'Spara bakgrund'
     save_edits: Spara redigeringar
     search: Sök
     search_all: 'Sök: Alla'
-    search_character_note: ''
-    search_characters_you_want_to_see: ''
-    search_error_info: ''
-    see_batman_appearance: ''
-    select_backdrop: ''
-    select_cast_credit: ''
-    select_group_title: ''
-    select_message: ''
+    search_character_note: 'Sök efter karaktären eller titeln du vill lägga till nedan. Du kan göra flera sökningar för att hitta allt du vill lägga till.'
+    search_characters_you_want_to_see: 'Sök efter de karaktärer eller titlar du vill lägga till nedan. Du kan göra flera sökningar för att hitta allt du vill lägga till.'
+    search_error_info: 'Vänligen justera din sökning eller kontrollera att verket där karaktären förekommer finns med i databasen och har korrekta uppgifter om medverkande och filmteam.'
+    see_batman_appearance: 'Har du någonsin velat se varje framträdande av Batman?'
+    select_backdrop: 'Välj bakgrund'
+    select_cast_credit: 'Välj en rollmedverkan'
+    select_group_title: 'Markera och gruppera titlar'
+    select_message: 'Markera alla skådespelare som har spelat den här versionen av karaktären. Om skådespelaren som gestaltar karaktären byts ut under seriens gång, markera då båda skådespelarna (till exempel Edward Norton och Mark Ruffalo för Hulken i MCU).'
     select_person: Välj en person
-    select_person_association: ''
-    select_person_for_media: ''
-    selected_appearance_linked_to_character: ''
+    select_person_association: 'Välj en personkoppling'
+    select_person_for_media: 'Vänligen välj en ny person för det valda mediet.'
+    selected_appearance_linked_to_character: 'Utvalda framträdanden kommer att kopplas till karaktären.'
     session_expired: Sessionen slutade gälla!
     session_inactive: Sessionen var inaktiv för länge.
-    session_over_so_redirect: Sessionen har löpt ut. Klicka på OK för att omdirigeras till karaktärssidan.
+    session_over_so_redirect: Din session har löpt ut. Klicka på OK för att gå till karaktärssidan.
     session_timeout: Tidsgräns för sessionen har uppnåtts
-    session_timeout_continue: ''
+    session_timeout_continue: 'Din session håller på att avslutas. Vill du fortsätta sessionen?'
     star: Stjärnmärk
     submit: Skicka in
     submit_and_preview: Skicka och Förhandsgranska
@@ -1632,55 +1632,55 @@ sv-SE:
     submitted: Inskickat
     suggested_backdrops: Välj föreslagna bakgrunder
     suggested_backdrops_not_available: Inga föreslagna bakgrunder är tillgängliga!
-    suggested_character_backdrop_photos: ''
-    suggested_window_title: ''
+    suggested_character_backdrop_photos: 'Förslag på bakgrundsbilder för karaktärer'
+    suggested_window_title: 'Förslag på bakgrundsbilder för karaktärer'
     switch_mode_translate: Byt till %{available_language}-läge för att översätta.
     switch_to_edit_mode: Byt till Redigeringsläge
     switch_translate_mode: Byt till Översättningsläge
-    text_for_character_card: ''
-    title_drag_info: ''
-    total_Results: ''
-    total_appearance: ''
-    total_budget: ''
-    translations_language: ''
-    try_again: ''
+    text_for_character_card: 'Vi har nu stöd för karaktärer, vilket gör det möjligt för communityn att följa deras förekomster i olika varumärken – både i tv-serier och filmer.'
+    title_drag_info: 'Alla titlar du vill lägga till kan dras till sidofältet till vänster.'
+    total_Results: 'Totalt antal resultat'
+    total_appearance: 'Totalt antal förekomster'
+    total_budget: 'Total budget'
+    translations_language: 'Översättningsspråk'
+    try_again: 'Försök igen!'
     tv: TV
     tv_titles: TV-titlar
-    unloading_message: ''
-    unlock_existing_appearances: ''
-    unsaved_change_lost: ''
-    unsaved_will_lost_want_to_continue: ''
-    update_backdrop: ''
-    upload_backdrop_title: ''
-    user_added_backdrop_info: ''
-    user_added_backdrop_label: ''
-    user_variant_description: ''
-    user_variant_intro: ''
-    validation_charactername: ''
-    validation_group_synopsis: ''
+    unloading_message: 'Att avbryta sidladdningen kan leda till dataförlust. Vad vill du göra...'
+    unlock_existing_appearances: 'Lås upp befintliga framträdanden'
+    unsaved_change_lost: 'Alla ändringar som inte har sparats går förlorade.'
+    unsaved_will_lost_want_to_continue: 'Alla ändringar som inte har sparats kommer att gå förlorade. Vill du fortsätta?'
+    update_backdrop: 'Uppdatera bakgrund'
+    upload_backdrop_title: 'Välj den person som du vill associera den här bilden mot.'
+    user_added_backdrop_info: 'Här är bakgrundsbilderna som du har lagt till för karaktären. Välj de bilder du vill gå vidare med.'
+    user_added_backdrop_label: 'Bakgrundsbilder tillagda av användare'
+    user_variant_description: 'Här är några förslag på bilder för karaktären. Välj en av dem, eller lägg till en annan som representerar karaktären bättre.'
+    user_variant_intro: 'Hitta din favoritkaraktär från filmer, tv-serier och mer ...'
+    validation_charactername: 'Ett primärt karaktärsnamn krävs.'
+    validation_group_synopsis: 'Ange en giltig gruppsammanfattning.'
     validation_grpname: Vänligen ange ett giltigt gruppnamn.
-    validation_synopsis: ''
-    view_by: ''
+    validation_synopsis: 'Ange en giltig sammanfattning.'
+    view_by: 'Visa efter'
     want_to_delete_group: Är du säker på att du vill ta bort den här gruppen?
-    want_to_go_back: Är du säker på att du vill gå tillbaka ?
-    welcome_message: 'Välkommen till gemenskapen för Film-databasen där du kan:'
-    what_next: ''
-  character name: ''
+    want_to_go_back: Är du säker på att du vill gå tillbaka?
+    welcome_message: 'Välkommen till The Movie Database-communityn, där du kan:'
+    what_next: 'Vad skulle du vilja göra härnäst?'
+  character name: 'Karaktärsnamn'
   collection_includes: Innehåller %{movie_titles}
   confirm_delete: Är du säker på att du vill ta bort den här uppgiften?
   contact:
-    contact_sales: ''
-    general_inquiry: ''
-    general_support: ''
-    get_in_touch: ''
-    where_located: ''
+    contact_sales: 'Kontakta säljavdelningen'
+    general_inquiry: 'Allmän förfrågan'
+    general_support: 'Allmän support'
+    get_in_touch: 'Hör av dig'
+    where_located: 'Var befinner ni er?'
   contribute:
     contribute: Bidra
-    missing_a_biography: Saknar en biografi
-    missing_a_profile_image: Saknar en profilbild
+    missing_a_biography: Saknar biografi
+    missing_a_profile_image: Saknar profilbild
     movie_language_distribution: Filmspråkdistribution
     movies_missing_a_backdrop: Filmer som saknar bakgrundsbild
-    movies_missing_a_overview: Filmer som saknar beskrivning
+    movies_missing_a_overview: Filmer som saknar en översikt
     movies_missing_a_poster: Filmer som saknar affisch
     movies_missing_a_title: Filmer som saknar titel
     page_title: Bidra med saknad data
@@ -1689,7 +1689,7 @@ sv-SE:
     tv_missing_a_poster: TV-serier som saknar affisch
     tv_show_language_distribution: Seriespråkdistribution
     tv_shows_missing_a_name: TV-serier som saknar namn
-    tv_shows_missing_a_overview: TV-serier som saknar beskrivning
+    tv_shows_missing_a_overview: TV-serier som saknar en översikt
   contribution_bible:
     abbreviations:
       collection: saml.
@@ -1738,15 +1738,46 @@ sv-SE:
       tv_bible: TV bibel
     welcome_1: Välkommen till
     welcome_2: Bidragsbibeln
+    ask:
+      disclaimer: Svaren genereras och kan vara felaktiga. Kontrollera de länkade avsnitten.
+      error_failed: Något gick fel. Försök igen om en stund.
+      error_invalid_question: Frågor kan vara upp till %{max} tecken långa.
+      error_login_required: Din session har avslutats. Logga in igen för att ställa en fråga.
+      error_rate_limited: Du har ställt många frågor. Försök igen senare.
+      example_1: Kan jag lägga till en fan-edit eller en director's cut?
+      example_2: Hur lägger jag till ett tv-pilotavsnitt som aldrig togs vidare till serie?
+      example_3: Vilka källor bör jag lita på när det gäller skådespelare och filmteam?
+      example_4: Hur åtgärdar jag en affisch med fel bildförhållande?
+      forums: Fråga i forumen
+      heading: Vad stöds?
+      hint: Enter för att skicka · Shift+Enter för ny rad
+      intro: Använd den här chatten för att ställa frågor och få klarhet i vad TMDB stöder, vad som inte stöds, samt hur man lägger till eller redigerar uppgifter. Svaren hämtas direkt från ”Bidragsbibeln”.
+      login_button: Logga in för att ställa en fråga
+      login_title: Logga in för att ställa en fråga till Bidragsbibeln
+      not_covered: Bibeln täcker inte detta fullt ut.
+      placeholder: Ställ en fråga om att bidra till TMDB…
+      rate_down: Inte till hjälp
+      rate_up: Hjälpsamt
+      reset: Ny konversation
+      retry: Försök igen
+      sources: Källor
+      assistant: Bidragsbibeln
+      submit: Fråga
+      button: Ställ en fråga
+      thanks: Tack för återkopplingen
+      copied: Kopierad
+      thinking: Läser Bibeln…
+      copy: Kopiera
+      title: Fråga bidragsbibeln
   contribution_type:
-    character_appearance: ''
+    character_appearance: 'Karaktärens utseende'
     movie: Film
     primary_character: Primär karaktär
     tv_show: TV-serie
   cookie_popup:
     message: Vi använder webbkakor för att ge dig en bättre upplevelse på TMDB. Du kan granska vår <a href="%{policy_url}" target="_blank" rel="noopener">kakpolicy</a> för att få veta mer. Genom att fortsätta använda TMDB accepterar du denna policy.
     ok_button: Ok
-  create_api: ''
+  create_api: 'Skapa API'
   date:
     abbr_day_names:
     - sön
@@ -1820,7 +1851,7 @@ sv-SE:
           Detta är bara en vänlig notering från innehållsmoderatorerna på TMDB. Posten du skapade med titeln "%{title}" har blivit borttagen. Denna titel kan inte läggas till på TMDB, till exempel för att det är en amatörproduktion. Du kan läsa om vad som får läggas till i våra [riktlinjer för nytt innehåll](https://www.themoviedb.org/bible/new_content).
 
           Om du har några frågor angående denna borttagning, så är det bara att svara på detta meddelande.
-        subject: Det uppfyller inte våra innehållsriktlinjer (amatör, etc...)
+        subject: Det uppfyller inte våra riktlinjer för innehåll (amatör, etc.)
       '3':
         message: |-
           Hej.
@@ -1932,18 +1963,18 @@ sv-SE:
           my_services: Mina tjänster
           restrict: Begränsa sökresultat till de tjänster jag prenumererar på?
           restrict_tooltip: Logga in för att hantera vilka tjänster du prenumererar på.
-        where_to_watch: Strömningstjänster
+        where_to_watch: Var kan man se
       years:
         years: År
       ceremony_date:
-        ceremony_date: ''
-        search_all_ceremonies: ''
-        search_latest_ceremony: ''
-        latest_ceremony: ''
+        ceremony_date: 'Datum för ceremonin'
+        search_all_ceremonies: 'Sök bland alla ceremonier'
+        search_latest_ceremony: 'Sök efter senaste ceremonin'
+        latest_ceremony: 'Senaste ceremonin'
       last_ceremony:
-        latest_ceremony: ''
-        search_all_countries: ''
-        search_latest_ceremony: ''
+        latest_ceremony: 'Senaste ceremonin'
+        search_all_countries: 'Sök i alla länder'
+        search_latest_ceremony: 'Sök utifrån senaste ceremonin'
       adult_content: 'Innehåll för vuxna'
       exclude_adult: 'Exkludera vuxeninnehåll'
       include_adult: 'Inkludera vuxeninnehåll'
@@ -1952,27 +1983,27 @@ sv-SE:
     no_items: Inga objekt hittades som matchade din förfrågan.
     search: Sök
     sort_options:
-      first_air_date_asc: ''
-      first_air_date_desc: ''
-      name_a_z: ''
-      name_z_a: ''
+      first_air_date_asc: 'Första sändningsdatum i stigande ordning'
+      first_air_date_desc: 'Första sändningsdatum i fallande ordning'
+      name_a_z: 'Namn (A–Ö)'
+      name_z_a: 'Namn (Ö–A)'
       original_order_asc: Ursprungligt stigande
       original_order_desc: Ursprungligt fallande
       popularity_asc: Popularitet stigande
       popularity_desc: Popularitet fallande
-      primary_release_date_asc: ''
-      primary_release_date_desc: ''
+      primary_release_date_asc: 'Ursprungligt utgivningsdatum, stigande'
+      primary_release_date_desc: 'Ursprungligt utgivningsdatum, fallande'
       rating_asc: Betyg stigande
       rating_desc: Betyg fallande
       release_date_asc: Utgivningsdatum stigande
       release_date_desc: Utgivningsdatum fallande
       title_a_z: Titel (A-Ö)
       title_z_a: Titel (Ö-A)
-      latest_ceremony_asc: ''
-      latest_ceremony_desc: ''
+      latest_ceremony_asc: 'Senaste ceremonin, stigande'
+      latest_ceremony_desc: 'Senaste ceremonin, fallande'
     tooltips:
       not_member: Inte medlem?
-      options: ''
+      options: 'Visa alternativ för objekt'
       signup: Registrera dig och gå med i vårat community
       want_to_rate: Vill du betygsätta denna artikel eller lägga till den i en lista?
   discussions:
@@ -2012,12 +2043,12 @@ sv-SE:
     category:
       last_reply_with_datetime: "%{date} vid %{time}"
       last_reply_with_datetime_and_username: "%{date} vid %{time}<br>av %{username}"
-      last_reply_with_datetime_v2: ''
-      last_reply_with_datetime_and_username_v2: ''
-      posted_by_with_datetime: ''
-      posted_by_with_datetime_and_username: ''
-      replied_by_with_datetime_and_username: ''
-      replied_by: ''
+      last_reply_with_datetime_v2: 'senaste svaret den %{date} kl. %{time}'
+      last_reply_with_datetime_and_username_v2: 'senaste svaret av %{username} den %{date} kl. %{time}'
+      posted_by_with_datetime: 'publicerat <time class="timeago" datetime="%{time}">%{time}</time>'
+      posted_by_with_datetime_and_username: '%{username} publicerade <time class="timeago" datetime="%{time}">%{time}</time>'
+      replied_by_with_datetime_and_username: '%{username} svarade <time class="timeago" datetime="%{time}">%{time}</time>'
+      replied_by: '%{username} svarade'
     discussion_activity: Diskussions Aktivitet
     email_notifications:
       email_notifications: E-post aviseringar
@@ -2058,7 +2089,7 @@ sv-SE:
         hide_comment: Genom att klicka på 'Ja', kommer denna kommentar att döljas.
         hide_discussion: Genom att klicka på 'Ja', kommer denna diskussion att döljas.
         ignore_user: 'Är du säker på att du vill blockera denna användaren? Alla deras diskussioner och kommentarer kommer att försvinna. Du kan ta bort denna blockeringen genom att gå till "Blockerade Användare" sidan i dina konto inställningar.'
-        mark_as_not_spam: ''
+        mark_as_not_spam: 'Är du säker på att du vill markera den här diskussionen som giltig, och inte som skräppost?'
         mark_as_spam: Är du säker på att du vill markera denna diskussion som spam? Den kommer då automatiskt tas bort och detta kan ej ångras. Att markera diskussioner som spam hjälper till att lära spam detekteringstjänsten som vi använder.
         report_violation: Bekräfta att du vill rapportera denna användare för att ha brutit mot våra <a href="/documentation/community/guidelines" target="_blank" rel="noopener">gemenskapsriktlinjer</a>.
         unhide_discussion: Genom att klicka på 'Ja', kommer denna diskussion att bli synlig igen.
@@ -2092,76 +2123,98 @@ sv-SE:
     your_account: Ditt Konto
     remove_user:
       title: Ta bort användare
+      confirm: Ta bort <strong>%{username}</strong> från den här diskussionen? Personen kommer att avregistreras och får inga fler aviseringar.
     replies:
       page_of: Sida %{current_page} av %{total_pages}
+      jump_to_last: Gå till senaste inlägget
+    admin_actions: Administrativa åtgärder
+    action_messages:
+      closed: Inlägget stängt
+      made_private: Inlägg markerat som privat
+      made_public: Inlägg markerat som offentligt
+      opened: Inlägget har öppnats igen
+      stopped_watching: Slutade titta
+      subscribed: Prenumererar
+      unsubscribed: Avprenumererad
+      watching: Tittar
   dmca_takedown:
     form:
       about_self:
-        label: ''
-        option1: ''
-        option2: ''
-        option3: ''
+        label: 'Jag är'
+        option1: 'Upphovsrättsinnehavaren'
+        option2: 'Upphovsrättsinnehavarens juridiska företrädare'
+        option3: 'Inget av ovanstående'
       attachments:
-        add_files: ''
-        drop_files: ''
-        label: ''
+        add_files: 'Lägg till filer'
+        drop_files: 'eller släpp här'
+        label: 'Bilagor'
       copyright:
-        label: ''
+        label: 'Jag är i god tro övertygad om att upphovsrättsinnehavaren, dennes ombud eller lagen inte tillåter användningen av materialet på det sätt som jag har anmält.'
       e_signature:
-        label: ''
+        label: 'Elektronisk signatur'
       email:
-        error: ''
-        label: ''
-      error: ''
-      error_checkbox: ''
+        error: 'är inte korrekt formaterad'
+        label: 'Din e-postadress'
+      error: 'får inte vara tomt'
+      error_checkbox: 'Måste kontrolleras'
       extra_details:
-        label: ''
-        note: ''
+        label: 'Ytterligare detaljer'
+        note: 'Beskriv det problem du upplever så detaljerat som möjligt.'
       full_name:
-        label: ''
+        label: 'Fullständigt namn'
       infringed_material:
-        label: ''
+        label: 'Länk(ar) till det ursprungliga material som påstås ha gjorts intrång i (en per rad)'
       mail_address:
-        label: ''
+        label: 'Din fullständiga postadress'
       optional:
-        label: ''
+        label: 'Valfri'
       original_material:
-        label: ''
+        label: 'Länk(ar) till det påstått intrångsgörande materialet på TMDB (en per rad)'
       perjury:
-        label: ''
+        label: 'Jag försäkrar, vid straffansvar för mened, att uppgifterna i detta meddelande är korrekta och att jag är upphovsrättsinnehavaren eller en behörig företrädare för upphovsrättsinnehavaren.'
       primary_telephone:
-        error: ''
-        label: ''
+        error: 'är inte giltig'
+        label: 'Ditt primära telefonnummer'
       release:
-        label: ''
+        label: 'Jag är införstådd med att TMDB förbehåller sig rätten att, i enlighet med Digital Millennium Copyright Act och efter eget gottfinnande, offentliggöra detta meddelande om borttagning, med lämpliga strykningar av privat information.'
       request_type:
-        default: ''
-        label: ''
-      success: ''
-      title: ''
+        default: 'Begäran om borttagning enligt DMCA'
+        label: 'Vad kan vi hjälpa dig med?'
+      success: 'Tack för att du skickade in din DMCA-begäran!'
+      title: 'Skicka in en förfrågan'
       username:
-        label: ''
-        note: ''
+        label: 'Ditt användarnamn'
+        note: 'Tänk på att användarnamn är skiftlägeskänsliga.'
     report:
-      error: ''
-      submit: ''
+      error: 'Ett problem uppstod när din rapport skulle skapas. Vill du försöka igen?'
+      submit: 'Skicka in en begäran om borttagning enligt DMCA.'
   dont_fallback: Inget alternativt språk
-  duplicate_character_name: ''
+  duplicate_character_name: 'Karaktärsnamnet finns redan; prova med ett annat namn.'
   edit_list:
     add_edit_items: Lägg till/redigera objekt
     choose_image: Välj Bild
     delete_list: Radera Lista
     edit_list: Redigera Lista
-    contributor_notes: ''
-    contributors: ''
-    create_invite_link: ''
-    edit_invite_link: ''
-    invite_contributor: ''
-    list_collaboration: ''
-    no_contributors: ''
-    created: ''
-    confirm_delete: ''
-    confirm_delete_grid: ''
+    contributor_notes: 'Du kan bjuda in andra konton till både offentliga och privata listor.
+
+      Medarbetare kan endast lägga till och ta bort objekt samt uppdatera kommentarer.
+
+      För att bjuda in en ny medarbetare skickar du inbjudningslänken via e-post eller direktmeddelande.
+
+      Medarbetare måste ha ett konto på TMDB för att kunna acceptera inbjudan.'
+    contributors: 'Medverkande'
+    create_invite_link: 'Skapa inbjudningslänk'
+    edit_invite_link: 'Redigera inbjudningslänk'
+    invite_contributor: 'Bjud in medverkande'
+    list_collaboration: 'Listsamarbete'
+    no_contributors: 'Inga medarbetare har lagts till; skapa en inbjudningslänk och dela den för att komma igång.'
+    created: 'Lista skapad'
+    confirm_delete: '<p>Det här objektet har en kommentar:</p>
+
+      <p>"%{media_comment}"</p>
+
+      <p>Är du säker på att du vill ta bort den?</p>'
+    confirm_delete_grid: 'Är du säker på att du vill ta bort %{media_name}?'
   edits: ändringar
   email:
     confirm_new_email_address: Bekräfta ny e-postadress
@@ -2175,85 +2228,88 @@ sv-SE:
       unsubscribed: Din prenumeration har <strong>avslutats</strong>. Om du gjorde detta av misstag kan du börja prenumerera igen genom att besöka din <a href="%{account_link}">aviseringsinställningar</a>-sida.
   emoji:
     short_name:
-      1f600: ''
-      1f602: ''
-      1f60d: ''
-      1f610: ''
-      1f612: ''
-      1f616: ''
-      1f61e: ''
-      1f621: ''
-      1f622: ''
-      1f623: ''
-      1f626: ''
-      1f628: ''
-      1f629: ''
-      1f62c: ''
-      1f62d: ''
-      1f62e: ''
-      1f630: ''
-      1f631: ''
-      1f633: ''
-      1f635-1f4ab: ''
-      1f641: ''
-      1f914: ''
-      1f922: ''
-      1f923: ''
-      1f928: ''
-      1f92c: ''
-      1f92d: ''
-      1f92e: ''
-      1f92f: ''
-      1f971: ''
-      1f972: ''
-      1fae2: ''
-      1fae3: ''
-      1fae4: ''
+      1f600: 'Flinande ansikte'
+      1f602: 'Ansikte med glädjetårar'
+      1f60d: 'Leende ansikte med hjärtögon'
+      1f610: 'Neutralt ansikte'
+      1f612: 'Oroat ansikte'
+      1f616: 'Förvirrat ansikte'
+      1f61e: 'Besviken min'
+      1f621: 'Ursinnigt ansikte'
+      1f622: 'Gråtande ansikte'
+      1f623: 'Uthållig min'
+      1f626: 'Sur min med öppen mun'
+      1f628: 'Skrämt ansikte'
+      1f629: 'Trött ansikte'
+      1f62c: 'Grimaserande ansikte'
+      1f62d: 'Storgråtande ansikte'
+      1f62e: 'Ansikte som andas ut'
+      1f630: 'Oroligt svettigt ansikte'
+      1f631: 'Ansikte som skriker av fasa'
+      1f633: 'Rodnande ansikte'
+      1f635-1f4ab: 'Ansikte med spiralögon'
+      1f641: 'Ansikte med lite sur mun'
+      1f914: 'Tänkande ansikte'
+      1f922: 'Illamående ansikte'
+      1f923: 'Rullar på golvet och skrattar'
+      1f928: 'Ansikte med höjt ögonbryn'
+      1f92c: 'Ansikte med symboler på munnen'
+      1f92d: 'Ansikte med handen för munnen'
+      1f92e: 'Kräkande ansikte'
+      1f92f: 'Exploderande huvud'
+      1f971: 'Gäspande ansikte'
+      1f972: 'Tårögt leende ansikte'
+      1fae2: 'Ansikte med öppna ögon och hand över mun'
+      1fae3: 'Ansikte med kikande öga'
+      1fae4: 'Ansikte med diagonal mun'
   episode_count:
     one: "%{count} avsnitt"
     other: "%{count} avsnitt"
   episode_number_name: Avsnitt %{episode_number}
   error_pages:
     deleted_account:
-      description: ''
-      title: ''
+      description: 'Ägaren till den här sidan har raderat sitt konto. Även om alla deras bidrag till TMDB finns kvar, har deras användardata anonymiserats.'
+      title: 'Detta konto har raderats'
     missing_privilege:
       description:
-        logged_in: ''
-        public: ''
-      title: ''
+        logged_in: 'Du har inte åtkomst till den här sidan. Om du tror att detta är ett misstag, hör av dig till oss <a href="%{forum_link}">i forumen</a>.'
+        public: 'Du har försökt nå en sida som kräver att du är inloggad. Logga in på ditt konto genom att <a href="%{login_link}">klicka här</a>.'
+      title: 'Du har inte behörighet att komma åt den här sidan'
     out_of_login_attempts:
-      description: ''
-      title: ''
+      description: 'Du har använt alla dina 10 inloggningsförsök. Du kan försöka igen om 30 minuter. Under tiden kan du också prova att <a href="%{reset_password_link}">återställa ditt lösenord</a>.
+
+
+        Du kan också <a href="%{about_us_link}">kontakta oss</a> för support.'
+      title: 'Slut på inloggningsförsök'
     private:
       description:
-        logged_in: ''
-        public: ''
-      title: ''
+        logged_in: 'Du har inte åtkomst till den här sidan.'
+        public: 'Du har försökt begära en sida som är privat.'
+      title: 'Den här sidan är privat'
     suspended:
-      explanation_1: ''
-      go_to_inbox: ''
-      title: ''
+      explanation_1: 'Denna användare har tyvärr stängts av.'
+      go_to_inbox: 'Gå till inkorgen'
+      title: 'Den här användaren har stängts av'
       your_account:
-        explanation_1: ''
-        title: ''
+        explanation_1: 'Om du vill diskutera orsakerna till att ditt konto har stängts av, eller hur du kan få tillbaka åtkomsten till det, vänligen besök meddelandesektionen genom att klicka på länken nedan.'
+        title: 'Ditt konto har stängts av'
     suspended_user_post:
-      description: ''
-      title: ''
+      description: 'Detta inlägg bedömdes bryta mot våra <a href="%{link}">riktlinjer för gemenskapen</a>. Användaren som ligger bakom inlägget kan även ha blivit avstängd.'
+      title: 'Detta inlägg har tagits bort'
     too_many_login_attempts:
-      description: ''
-      title: ''
+      description: 'Vi har tagit emot för många inloggningsförfrågningar från din IP-adress. Vänta några sekunder och försök igen.'
+      title: 'För många inloggningsförsök'
   errors:
     attributes:
       descriptors:
-        invalid_for_country: ''
+        invalid_for_country: 'är inte giltigt för landet %{country_code}'
       iso_3166_1:
-        invalid: ''
+        invalid: 'är inte ett giltigt land'
       iso_639_1:
-        invalid: ''
+        invalid: 'är inte ett giltigt språk'
       release_date:
-        anachronism: ''
-        invalid: ''
+        anachronism: 'föregår utgivningstypen %{min_date}'
+        invalid: 'är inte ett giltigt datum'
     images:
       couldnt_process: Vi kunde inte behandla bilden.
       not_jpeg: Bilden är inte en JPEG.
@@ -2263,16 +2319,16 @@ sv-SE:
       genres: Genre fältet är låst
       keywords: Nyckelords fältet är låst
     messages:
-      accepted: ''
+      accepted: 'måste accepteras'
       blank: är obligatoriska
-      confirmation: ''
-      email_address_not_routable: ''
-      empty: ''
+      confirmation: 'stämmer inte överens med %{attribute}'
+      email_address_not_routable: 'kan inte routas'
+      empty: 'får inte vara tom'
       equal_to:
         one: ''
         other: ''
-      even: ''
-      exclusion: ''
+      even: 'måste vara jämnt'
+      exclusion: 'är reserverad'
       greater_than:
         one: ''
         other: ''
@@ -2284,28 +2340,28 @@ sv-SE:
         other: ''
       inclusion: måste väljas
       invalid: är ogiltig
-      invalid_character_name: ''
-      invalid_email_address: ''
+      invalid_character_name: 'Karaktärsnamnet får inte innehålla specialtecken.'
+      invalid_email_address: 'verkar inte vara en giltig e-postadress'
       invalid_password: Lösenordet du skrev in är felaktigt.
-      invalid_request: ''
+      invalid_request: 'Kan inte slutföra begäran.'
       less_than:
         one: ''
         other: ''
       less_than_or_equal_to:
         one: ''
         other: ''
-      model_invalid: ''
+      model_invalid: 'Valideringen misslyckades: %{errors}'
       no_characters_found: Inga karaktärer hittades
-      not_a_number: ''
-      not_an_integer: ''
-      odd: ''
+      not_a_number: 'Är inte en siffra'
+      not_an_integer: 'måste vara ett heltal'
+      odd: 'måste vara udda'
       other_than:
         one: ''
         other: ''
-      present: ''
+      present: 'måste vara tomt'
       required: måste finnas
-      series_status_invalid_to_create_season: är markerad som antingen "Avbruten" eller "Avslutad" och därför kan inte nya säsonger skapas.
-      suspected_tv_series: misstänks vara en befintlig tv-serie eller miniserie, du kan fortsätta att lägga till detta objekt om du är säker, men om det existerar i vår tv-sektion så kommer det att tas bort.
+      series_status_invalid_to_create_season: är markerad som antingen "Avbruten" eller "Avslutad" därför kan inte nya säsonger skapas.
+      suspected_tv_series: Verkar vara en befintlig tv-serie eller miniserie. Du kan fortfarande lägga till detta objekt om du är säker, men det kommer att tas bort om det redan finns i vår tv-sektion.
       taken: har redan tagits
       too_long:
         one: ''
@@ -2316,11 +2372,11 @@ sv-SE:
       wrong_length:
         one: ''
         other: ''
-      blocked_words: ''
-      duplicate_review: ''
+      blocked_words: 'innehåller blockerade ord'
+      duplicate_review: 'Recensionen finns redan'
     movie:
       duplicate_cast: Denna personen är redan tillagd som en skådespelare.
-    nesting: ''
+    nesting: 'har ogiltig nästling'
     tv:
       create_season_locked: Skapandet av nya säsonger har låsts för denna serie.
       duplicate_created_by: Den här personen har redan lagts till som en skapare.
@@ -2331,9 +2387,9 @@ sv-SE:
       duplicate_season: Den här säsongen finns redan.
       duplicate_season_episode_cast_member: Den här personen är redan tillagd som medverkande till ett avsnitt av den här säsongen. Medverkande måste läggas till antingen en säsong eller ett avsnitt, och inte båda.
       duplicate_season_episode_crew_member: Den här personen är redan tillagd som %{job_name} till ett avsnitt av den här säsongen. Medarbetare måste läggas till antingen en säsong eller ett avsnitt, och inte båda.
-      missing_credit: ''
+      missing_credit: 'Krediteringen du försökte redigera finns inte.'
       missing_person: Personen du skrev in kunde inte hittas.
-    wrong_count: ''
+    wrong_count: 'har fel längd (måste innehålla %{count} objekt)'
   failed_email: Ditt e-postmeddelande skickades tyvärr inte.
   failed_generic: Det uppstod ett problem.
   failed_report: Det var ett problem med att skicka in din anmälan.
@@ -2343,7 +2399,7 @@ sv-SE:
     sidebar:
       account: Konto
       general: Allmänt
-      get_in_touch: 'Kontakta oss'
+      get_in_touch: 'Hör av dig'
       logos_and_attribution: Loggor & tillskrivningar
       our_history: Vår historia
       website: Webbplats
@@ -2352,7 +2408,7 @@ sv-SE:
     min: Filtrera efter releasedatum (min)
   flash:
     email_verified:
-      message: Din e-postadress har blivit verifierad. Du kan nu logga in.
+      message: Din e-postadress har verifierats. Du kan nu logga in.
       title: E-postadress verifierad
     invalid_password_code:
       message: 'Lösenord återställnings koden är ogiltig.'
@@ -2363,18 +2419,24 @@ sv-SE:
       message: Du har loggats ut.
       title: Utloggad!
     password_reset:
-      message: ''
+      message: 'Återställningsinstruktionerna har skickats till den här e-postadressen om den tillhör ett registrerat konto på TMDB.
+
+
+        Se till att kontrollera både din inkorg och skräppostmapp!'
       title: Återställning av lösenord
     password_reset_email_required:
       message: Ange en giltig e-postadress.
       title: E-postadress krävs
     resend_verification_email:
-      message: ''
+      message: 'Vi har skickat ytterligare ett verifieringsmejl till den här adressen om den tillhör ett registrerat konto på TMDB.
+
+
+        Se till att kontrollera både din inkorg och skräppostmapp!'
       title: E-post verifiering skickad
     upstream_problem:
-      message: ''
+      message: 'Ett problem uppstod när denna begäran skulle slutföras. Detta är oftast ett tillfälligt problem som bör vara löst inom kort.'
       title: Det uppstod ett problem
-  headshots_must_meet: ''
+  headshots_must_meet: 'Porträttbilder måste uppfylla följande kriterier:'
   homepage:
     community:
       benefits_list:
@@ -2435,7 +2497,7 @@ sv-SE:
       '9': Minsta upplösning 300x450
       backdrops_must_meet: 'Bakgrundsbilder måste uppfylla följande kriterier:'
       episode_stills_must_meet: 'Avsnittsstillbilder måste uppfylla följande kriterier:'
-      headshots_must_meet: ''
+      headshots_must_meet: 'Porträttbilder måste uppfylla följande kriterier:'
       posters_must_meet: 'Affischer måste uppfylla följande kriterier:'
       profile_must_meet: 'Profilbilder måste uppfylla följande kriterier:'
       read_guidelines: Gör dig bekant med våra uppdaterade <a href="%{link}" target="_blank" rel="noopener">riktlinjer för bilder</a>.
@@ -2466,13 +2528,13 @@ sv-SE:
     '"B" Camera Operator': B-foto
     '"C" Camera Operator': C-foto
     '"D" Camera Operator': '"D" Kamera-operatör'
-    24 Frame Playback: ''
+    24 Frame Playback: 'Uppspelning med 24 bildrutor'
     2D Artist: 2D Artist
-    2D Sequence Supervisor: ''
-    2D Supervisor: ''
-    3D Animator: ''
+    2D Sequence Supervisor: 'Supervisor för 2D-sekvenser'
+    2D Supervisor: '2D-handledare'
+    3D Animator: '3D-animatör'
     3D Artist: 3D Artist
-    3D Coordinator: ''
+    3D Coordinator: '3D-samordnare'
     3D Digital Colorist: ''
     3D Director: 3D-regissör
     3D Editor: ''
@@ -3434,208 +3496,208 @@ sv-SE:
   keywords:
     tone:
       absurd: ''
-      admiring: ''
-      adoring: ''
-      affectation: ''
-      aggressive: ''
-      ambiguous: ''
+      admiring: 'beundrande'
+      adoring: 'tillgiven'
+      affectation: 'tillgjordhet'
+      aggressive: 'aggressiv'
+      ambiguous: 'tvetydig'
       ambivalent: ''
-      amused: ''
-      angry: ''
-      antagonistic: ''
-      anxious: ''
-      apathetic: ''
-      apologetic: ''
-      appreciative: ''
-      approving: ''
+      amused: 'road'
+      angry: 'arg'
+      antagonistic: 'antagonistisk'
+      anxious: 'ängslig'
+      apathetic: 'apatisk'
+      apologetic: 'ursäktande'
+      appreciative: 'uppskattande'
+      approving: 'godkännande'
       arrogant: ''
-      assertive: ''
+      assertive: 'påstridig'
       audacious: ''
-      authoritarian: ''
+      authoritarian: 'auktoritär'
       awestruck: ''
-      baffled: ''
+      baffled: 'snopen'
       bewildered: ''
-      biting: ''
+      biting: 'bitande'
       bitter: ''
-      blunt: ''
-      bold: ''
-      brisk: ''
-      burlesque:
+      blunt: 'trubbig'
+      bold: 'djärv'
+      brisk: 'rask'
+      burlesque: burlesk
       callous: ''
-      calm: ''
+      calm: 'lugn'
       candid: ''
       casual: ''
-      cautionary: ''
-      celebratory: ''
-      cheerful: ''
-      cliché: ''
-      clinical: ''
-      comforting: ''
-      commanding: ''
-      compassionate: ''
-      complex: ''
-      complicated: ''
-      conceited: ''
-      condescending: ''
-      critical: ''
-      cruel: ''
-      curious: ''
-      cynical: ''
-      defiant: ''
-      demeaning: ''
-      depressed: ''
-      depressing: ''
+      cautionary: 'varnande'
+      celebratory: 'festlig'
+      cheerful: 'gladlynt'
+      cliché: 'klyschig'
+      clinical: 'klinisk'
+      comforting: 'tröstande'
+      commanding: 'befallande'
+      compassionate: 'medkännande'
+      complex: 'komplex'
+      complicated: 'komplicerad'
+      conceited: 'egenkär'
+      condescending: 'nedlåtande'
+      critical: 'kritisk'
+      cruel: 'grym'
+      curious: 'nyfiken'
+      cynical: 'cynisk'
+      defiant: 'trotsig'
+      demeaning: 'förnedrande'
+      depressed: 'deprimerad'
+      depressing: 'deprimerande'
       derisive: ''
-      derogatory: ''
-      desperate: ''
+      derogatory: 'nedsättande'
+      desperate: 'desperat'
       detached: ''
-      didactic: ''
+      didactic: 'didaktisk'
       dignified: ''
-      direct: ''
+      direct: 'direkt'
       disapproving: ''
-      disdainful: ''
-      disgusted: ''
-      disheartening: ''
-      disrespectful: ''
-      distressing: ''
-      disturbed: ''
-      domineering: ''
+      disdainful: 'ringaktande'
+      disgusted: 'äcklad'
+      disheartening: 'nedslående'
+      disrespectful: 'respektlös'
+      distressing: 'ömmande'
+      disturbed: 'störd'
+      domineering: 'dominerande'
       doubtful: ''
-      dramatic: ''
+      dramatic: 'dramatisk'
       dreary: ''
-      dubious: ''
+      dubious: 'tvivelaktig'
       earnest: ''
       egotistical: ''
-      embarrassed: ''
-      empathetic: ''
-      enchant: ''
-      enraged: ''
-      enthusiastic: ''
-      euphoric: ''
-      excited: ''
+      embarrassed: 'generad'
+      empathetic: 'empatisk'
+      enchant: 'förtrolla'
+      enraged: 'uppretad'
+      enthusiastic: 'entusiastisk'
+      euphoric: 'euforisk'
+      excited: 'upphetsad'
       exhilarated: ''
-      exuberant: ''
+      exuberant: 'sprudlande'
       factual: ''
-      familiar: ''
-      farcical: ''
+      familiar: 'familjär'
+      farcical: 'farsartad'
       forceful: ''
       foreboding: ''
-      frantic: ''
-      frightened: ''
-      frustrated: ''
-      furious: ''
-      gentle: ''
+      frantic: 'utom sig'
+      frightened: 'skrämd'
+      frustrated: 'frustrerad'
+      furious: 'rasande'
+      gentle: 'blid'
       ghoulish: ''
-      gloomy: ''
-      grand: ''
-      grave: ''
-      grim: ''
-      hard: ''
+      gloomy: 'dyster'
+      grand: 'storstilad'
+      grave: 'grav'
+      grim: 'bister'
+      hard: 'hård'
       harsh: ''
       hilarious: ''
-      hopeful: ''
-      hopeless: ''
-      horrified: ''
-      hostile: ''
-      humorous: ''
-      impartial: ''
-      incredulous: ''
-      indifferent: ''
-      inflammatory: ''
-      informative: ''
-      insecure: ''
-      inspirational: ''
-      instructive: ''
-      intense: ''
-      intimate: ''
-      introspective: ''
-      ironic: ''
-      irreverent: ''
-      joyful: ''
-      joyous: ''
-      lighthearted: ''
-      loving: ''
-      lyrical: ''
-      macabre: ''
-      malicious: ''
+      hopeful: 'hoppfull'
+      hopeless: 'hopplös'
+      horrified: 'förskräckt'
+      hostile: 'fientlig'
+      humorous: 'humoristisk'
+      impartial: 'opartisk'
+      incredulous: 'klentrogen'
+      indifferent: 'likgiltig'
+      inflammatory: 'inflammatorisk'
+      informative: 'informativ'
+      insecure: 'otrygg'
+      inspirational: 'inspirerande'
+      instructive: 'lärorik'
+      intense: 'intensiv'
+      intimate: 'intim'
+      introspective: 'introspektiv'
+      ironic: 'ironisk'
+      irreverent: 'vanvördig'
+      joyful: 'fröjdefull'
+      joyous: 'fylld av glädje'
+      lighthearted: 'lättsam'
+      loving: 'kärleksfull'
+      lyrical: 'lyrisk'
+      macabre: 'makaber'
+      malicious: 'illvillig'
       matter of fact: ''
       mean spirited: ''
-      meditative: ''
-      melancholy: ''
-      melodramatic: ''
-      mischievous: ''
-      mocking: ''
-      modest: ''
+      meditative: 'meditativ'
+      melancholy: 'melankoli'
+      melodramatic: 'melodramatisk'
+      mischievous: 'busig'
+      mocking: 'hånfull'
+      modest: 'blygsam'
       mourning: ''
-      mysterious: ''
-      negative: ''
-      nervous: ''
-      nostalgic: ''
-      objective: ''
-      ominous: ''
-      optimistic: ''
+      mysterious: 'mystisk'
+      negative: 'negativ'
+      nervous: 'nervös'
+      nostalgic: 'nostalgisk'
+      objective: 'objektiv'
+      ominous: 'ominös'
+      optimistic: 'optimistisk'
       paranoid: ''
-      pathetic: ''
-      pessimistic: ''
-      philosophical: ''
-      playful: ''
-      powerful: ''
-      pretentious: ''
-      provocative: ''
-      psychotic: ''
-      questioning: ''
-      reflective: ''
-      relaxed: ''
-      reminiscent: ''
-      ridiculous: ''
-      romantic: ''
-      sarcastic: ''
-      sardonic: ''
-      satirical: ''
-      scathing: ''
-      sceptical: ''
+      pathetic: 'patetisk'
+      pessimistic: 'pessimistisk'
+      philosophical: 'filosofisk'
+      playful: 'lekfull'
+      powerful: 'kraftfull'
+      pretentious: 'pretentiös'
+      provocative: 'provokativ'
+      psychotic: 'psykotisk'
+      questioning: 'frågande'
+      reflective: 'reflekterande'
+      relaxed: 'avslappnad'
+      reminiscent: 'erinrande'
+      ridiculous: 'löjlig'
+      romantic: 'romantisk'
+      sarcastic: 'sarkastisk'
+      sardonic: 'sardonisk'
+      satirical: 'satirisk'
+      scathing: 'svidande'
+      sceptical: 'skeptisk'
       sentimental: ''
-      serene: ''
-      serious: ''
-      shocking: ''
-      sincere: ''
-      sinister: ''
-      skeptical: ''
+      serene: 'seren'
+      serious: 'allvarlig'
+      shocking: 'chockerande'
+      sincere: 'uppriktig'
+      sinister: 'olycksbådande'
+      skeptical: 'skeptisk'
       somber: ''
-      speculative: ''
-      stern: ''
-      straightforward: ''
-      subjective: ''
-      submissive: ''
-      suspenseful: ''
-      suspicious: ''
-      sympathetic: ''
+      speculative: 'spekulativ'
+      stern: 'sträng'
+      straightforward: 'rättfram'
+      subjective: 'subjektiv'
+      submissive: 'undergiven'
+      suspenseful: 'spänningsfull'
+      suspicious: 'misstänksam'
+      sympathetic: 'sympatisk'
       taunting: ''
-      tense: ''
-      thoughtful: ''
-      tragic: ''
-      unassuming: ''
+      tense: 'spänd'
+      thoughtful: 'omtänksam'
+      tragic: 'tragisk'
+      unassuming: 'anspråkslös'
       understated: ''
-      urgent: ''
-      vexed: ''
-      vibrant: ''
-      vindictive: ''
-      whimsical: ''
-      wistful: ''
-      witty: ''
-      wonder: ''
-      wry: ''
-      zealous: ''
+      urgent: 'brådskande'
+      vexed: 'förargad'
+      vibrant: 'livfull'
+      vindictive: 'hämndgirig'
+      whimsical: 'nyckfull'
+      wistful: 'trånande'
+      witty: 'kvick'
+      wonder: 'förundran'
+      wry: 'förvriden'
+      zealous: 'nitisk'
   list_info:
     average_rating: Medelbetyg
-    collaborate: ''
+    collaborate: 'Samarbeta'
     hide_comments: 'Dölj kommentarer'
     image_selected: Vald
-    items_not_seen: ''
+    items_not_seen: 'Saker jag inte har sett'
     items_on_list:
       one: objekt på denna lista
       other: objekt på denna lista
-    items_seen: ''
+    items_seen: 'Saker jag har sett'
     list_by: 'En lista av'
     list_options: 'Listalternativ'
     login_to_create_list: 'Logga in för att skapa en egen lista.'
@@ -3668,8 +3730,8 @@ sv-SE:
     step_3: 'Steg 3: Välj bild'
     step_4: 'Steg 4: Dela'
   login:
-    login_text_1: ''
-    login_text_2: ''
+    login_text_1: 'För att kunna använda funktionerna för redigering och betygssättning på TMDB, samt få personliga rekommendationer, behöver du logga in på ditt konto. Om du inte har något konto är det både gratis och enkelt att registrera sig. <a href="%{signup_link}">Klicka här</a> för att komma igång.'
+    login_text_2: 'Om du har registrerat dig men inte fått ditt verifieringsmejl, <a href="%{verification_link}">klicka här</a> för att få det skickat på nytt.'
     login_to_your_account: Logga in på ditt konto
   login_to_create: Kan du inte hitta en film eller tv-serie? Logga in för att skapa den.
   login_to_edit: Logga in för att redigera
@@ -3683,14 +3745,14 @@ sv-SE:
     award:
       edit:
         adult:
-          adult_award: ''
-        title_logos: ''
+          adult_award: 'Erotikpris'
+        title_logos: 'Titellogotyper'
       header:
-        latest_ceremony: ''
-        upcoming_ceremony: ''
+        latest_ceremony: 'Kolla in den senaste ceremonin'
+        upcoming_ceremony: 'Kolla in den kommande ceremonin'
     cast_credits:
-      cast_credits: ''
-      select: ''
+      cast_credits: 'Medverkande'
+      select: 'Välj rollbesättningsposter...'
     changes:
       filters:
         clear: Rensa
@@ -3704,7 +3766,7 @@ sv-SE:
     character:
       edit:
         appearance:
-          no_records: ''
+          no_records: 'Inga framträdanden har lagts till.'
     collection:
       edit:
         parts:
@@ -3723,27 +3785,27 @@ sv-SE:
       missing_data:
         fields:
           air_date: 'Sändningsdatum'
-          backdrop: ''
+          backdrop: 'Bakgrund'
           biography: 'Biografi'
-          cast_min_4: ''
-          created_by: ''
+          cast_min_4: 'Roller (4 eller fler)'
+          created_by: 'Skapad av'
           credits: 'Medverkan i en film eller TV-serie'
-          crew_min_2: ''
+          crew_min_2: 'Medarbetare (2 eller fler krediter)'
           director: 'Regissör'
-          episode: ''
+          episode: 'Avsnitt (1 eller fler)'
           genres: 'Genrer'
-          guest_stars_min_2: ''
-          name: ''
-          overview: ''
-          parts: ''
-          poster: ''
+          guest_stars_min_2: 'Gästskådespelare (2 eller fler)'
+          name: 'Översatt namn'
+          overview: 'Översikt'
+          parts: 'Delar (1 eller fler)'
+          poster: 'Affisch'
           profile: 'Profilbild'
-          regular_cast_min_4: ''
+          regular_cast_min_4: 'Återkommande skådespelare (4 eller fler)'
           release_date: 'Releasedatum'
           title: 'Översatt Titel'
           video: 'Video'
           writer: 'Manusförfattare'
-        summary: ''
+        summary: 'Det verkar som att vi saknar följande data på <strong>%{language}</strong> eller <strong>%{fallback_language}</strong>...'
       scale:
         '0': Måste börja någonstans...
         '1': Det är åtminstone en början.
@@ -3754,20 +3816,20 @@ sv-SE:
         '5': Lite arbete återstår ännu.
         '6': Vi är så nära, men ändå så långt borta.
         '7': Bara lite till...
-        '8': ''
+        '8': 'Ös på! Vi är nära nu.'
         '9': Nästan där...
     crew_credits:
-      crew_credits: ''
-      select: ''
+      crew_credits: 'Medverkande i produktionsteamet'
+      select: 'Välj medverkande i produktionsteamet...'
     edit:
       alternative_title:
-        lock_existing: ''
-        locked: ''
+        lock_existing: 'Lås befintliga titlar'
+        locked: 'Den här titeln är låst.'
       cast_updated: Skådespelare uppdaterade
-      delete_all_appearances: ''
+      delete_all_appearances: 'Ta bort alla framträdanden'
       genres_updated: Genrer uppdaterade
-      lock_all_appearances: ''
-      lock_all_cast_crew_description: ''
+      lock_all_appearances: 'Genom att klicka på ”ja” låser du alla befintliga poster, vilket förhindrar att vanliga användare kan redigera dem i framtiden. Moderatorer kommer fortfarande att kunna göra ändringar.'
+      lock_all_cast_crew_description: 'Genom att klicka på ”ja” låser du alla befintliga poster, vilket förhindrar att vanliga användare kan redigera dem i framtiden. Moderatorer kommer fortfarande att kunna göra ändringar.'
       lock_all_fields: Lås alla fält
       lock_all_images: Lås alla bilder
       lock_existing_cast: Lås befintliga skådespelare
@@ -3786,7 +3848,7 @@ sv-SE:
         person: Sök efter en person...
         production_companies: Sök efter ett produktionsbolag...
       release_date:
-        locked: ''
+        locked: 'Det här releasedatumet är låst.'
       runtime_in_minutes: 'Speltid (i minuter)'
       success_fields_locked: Fält låsta.
       tagline:
@@ -3800,19 +3862,19 @@ sv-SE:
         taglines: 'Slogans'
         unable_to_delete: 'Sloganen gick inte att ta bort.'
       tooltips:
-        adult: I stort sätt så användas denna bara för pornografi. Se <a href="/bible/movie#59f73b759251416e71000004">bidragsbibeln</a> för mer information.
+        adult: I stort sätt så används denna bara för pornografi. Se <a href="/bible/movie#59f73b759251416e71000004">bidragsbibeln</a> för mer information.
         bible: För hjälp med att redigera information på TMDB, klicka på '?' för att läsa bidragsbibeln.
-        character: ''
+        character: 'Karaktärsnamnet ska anges så som det förekommer i %{media}.'
         homepage: Endast officiell hemsida. Beundrarsidor tillåts inte.
-        logo_format: SVG och PNG filer stödjs. SVG filer är att föredra då de är upplösningsoberoende.
+        logo_format: SVG och PNG-filer stöds. SVG är att föredra eftersom det är oberoende av upplösning.
         original_title: Originaltiteln ska anges på objektets originalspråk. I de flesta fall överensstämmer detta med det språk som angetts i fältet för ”originalspråk”.
         overview: När du skriver en översikt, försök att hålla den kort, koncis och fri från spoilers.
         social_links: Sociala länkar är endast till för officiella (verifierade) sidor. Beundrarsidor tillåts inte.
         softcore: 'Detta alternativ används för att identifiera innehåll som till sin karaktär främst är erotiskt, men som inte nödvändigtvis är hårdporr. Se fler exempel i <a href="/bible/movie#69b97071cfe788db108e926e" target="_blank">bidragsbibeln</a>.'
-        video: ''
-      translation_already_exists: ''
-      translation_not_found: ''
-      unlock_all_appearances: ''
+        video: 'Detta alternativ gäller vanligtvis sammanställningsvideor, professionella konserter, live-teater och PPV-evenemang. Se fler exempel i <a href="/bible/movie#59f73b759251416e71000005" target="_blank">bidragsbibeln</a>.'
+      translation_already_exists: 'Översättningen till %{language} finns redan.'
+      translation_not_found: '%{language}-översättningen har ännu inte skapats.'
+      unlock_all_appearances: 'Genom att klicka på ”ja” låser du upp alla befintliga poster.'
       upload_logo: Ladda upp en logga
       videos:
         locked: 'Denna video är låst.'
@@ -3822,7 +3884,7 @@ sv-SE:
       visit_instagram: Besök Instagram
       visit_justwatch: Besök JustWatch
       visit_tiktok: 'Besök TikTok'
-      visit_twitter: Besök Twitter
+      visit_twitter: Besök X
       visit_youtube: 'Besök YouTube'
     genre:
       movie_page_title: "%{name} filmer"
@@ -3831,7 +3893,7 @@ sv-SE:
       format: Format
       no_backdrop_stills: Det finns inga tillagda bakgrundsbilder för detta föremål.
       no_backdrops: Det finns inga tillagda bakgrundsbilder för detta föremål.
-      no_headshots: ''
+      no_headshots: 'Det finns inga porträttbilder tillagda i denna post.'
       no_logos: Det finns ingen logga för detta föremål.
       no_posters: Det finns inga affischer tillagda för detta föremål.
       no_profiles: Det finns inga profiler tillagda till den här posten.
@@ -3879,7 +3941,7 @@ sv-SE:
         production_information:
           add_production_company: Lägg till produktionsbolag
           no_records: Det finns inga produktionsbolag tillagda.
-          none_found: Inga matchade produktionsbolag hittades. Vill du skapa det?
+          none_found: Inga matchande företag hittades. Vill du skapa ett?
           production_company: Produktionsbolag
         release_information:
           no_records: Det finns inga utgivningsdatum tillagda.
@@ -3899,7 +3961,7 @@ sv-SE:
         alternative_names: Alternativa Namn
         logos: Loggor
         merge:
-          choose_destination: ''
+          choose_destination: 'Välj en målpost...'
           confirm_merge: Bekräfta sammanfogning
           merge: Sammanfoga
           next: Nästa
@@ -3924,23 +3986,23 @@ sv-SE:
       edit:
         alternative_names:
           no_records: Det finns inga alternativa namn tillagda.
-        blank_translated_name: ''
-        confirm_primary_translation: ''
+        blank_translated_name: 'Det går inte att ange primär översättning när <strong>%{name} (%{language})</strong> är tomt.'
+        confirm_primary_translation: 'En primär översättning (%{i18n_tag}) finns redan för denna person.'
         errors:
-          invalid_unicode: ''
-          leading_whitespace: ''
-          locked_name: ''
-          name_required: ''
-          numbers: ''
-          primary_name_migration: ''
+          invalid_unicode: 'Ogiltigt/ogiltiga tecken upptäcktes.'
+          leading_whitespace: 'Inledande blanksteg har upptäckts.'
+          locked_name: '<strong>%{name} (%{language})</strong> är låst.'
+          name_required: 'Det går inte att migrera det tomma %{name} (%{language}) fältet.'
+          numbers: 'Ogiltigt/ogiltiga numeriskt/numeriska tecken har upptäckts.'
+          primary_name_migration: 'Det går inte att migrera <strong>%{name} (%{language})</strong> från den primära översättningen.'
           primary_translation: 'Översättning finns redan.'
-          special_characters: ''
-          trailing_whitespace: ''
-        migration_success: ''
-        move_name: ''
-        move_name_tooltip: ''
+          special_characters: 'Ogiltigt/ogiltiga tecken upptäcktes.'
+          trailing_whitespace: 'Efterföljande blanksteg upptäcktes.'
+        migration_success: 'Namnet har migrerats framgångsrikt.'
+        move_name: 'Flytta namn'
+        move_name_tooltip: 'Flytta <strong>%{name} (%{language})</strong> till det valda språket.'
         primary_translation: 'Primär översättning'
-        translated_name_tooltip: ''
+        translated_name_tooltip: 'Om personens artistnamn på hens modersmål inte är lättläst på %{language}, överväg att lägga till ett översatt namn.'
       gender:
         female: Kvinna
         male: Man
@@ -3991,7 +4053,7 @@ sv-SE:
     social_panel:
       discussions:
         currently_subscribed: Du är just nu anmäld att få ett meddelande när någon skapar det första inlägget.
-        no_discussions: Det finns inga diskussioner för %{item_title}. Logga in för att bli först!
+        no_discussions: Det finns inga diskussioner för %{item_title}. Logga in för att starta en!
         unsubscribe_me: Avanmäl mig
         want_to_be_notified: Vill du bli meddelad när någon gör det första inlägget?
         yes_notify_me: Ja, meddela mig!
@@ -4030,7 +4092,7 @@ sv-SE:
       title: 'Titel'
     tv_episode:
       edit:
-        episode_type_confirm: ''
+        episode_type_confirm: 'Det finns redan ett avsnitt av typen %{episode_type} för den här säsongen. Klicka på ”Ja” för att bekräfta ditt val.'
         episode_type_label: 'Avsnittstyp'
         episode_types:
           finale: 'Säsongsfinal'
@@ -4041,6 +4103,21 @@ sv-SE:
         screened_as_part_of_season: Ja, som en del av säsong
         screened_confirm: Om detta avsnitt har visats på en filmfestival eller på bio, klicka 'Ja' för att fortsätta.
         screened_label: Har det här avsnittet visats på biografer?
+        special_types:
+          unaired: Ej sänt avsnitt (pilotavsnitt, indraget)
+          promo: Trailer eller promo
+          behind_the_scenes: Bakom kulisserna
+          bloopers: Misslyckade tagningar
+          episode: Berättelseavsnitt (special, OVA)
+          interview: Intervju
+          movie: Film
+          deleted_scenes: Bortklippta scener
+          live_event: Liveevenemang eller återträff
+          none: Ej angivet
+          other: Övrigt
+          recap: Sammanfattning
+          short: Kortfilm eller webbisod
+        special_type_label: Speciell typ
       episode_label:
         finale: 'Säsongsfinal'
         mid_season: 'Halvsäsongsfinal'
@@ -4049,12 +4126,27 @@ sv-SE:
         episode: "%{episode_name} (%{season_number}x%{episode_number})"
         next_episode: Nästa avsnitt
         previous_episode: Föregående avsnitt
+      special_type:
+        behind_the_scenes: Bakom kulisserna
+        bloopers: Misslyckade tagningar
+        deleted_scenes: Bortklippta scener
+        episode: Berättelse
+        interview: Intervju
+        live_event: Liveevenemang
+        movie: Film
+        promo: Reklaminslag
+        other: Extra
+        recap: Sammanfattning
+        short: Kort
+        unaired: Osänd
+      canon_status:
+        recap: Sammanfattning
     tv_season:
       edit:
         create_episode: Skapa avsnitt
         episodes:
           no_records: Inga avsnitt har lagts till.
-        runtime_varies_check: 'Speltiden avviker kraftigt från säsongens speltid. Har du angett rätt speltid?'
+        runtime_varies_check: 'Denna speltid skiljer sig avsevärt från säsongens vanliga speltid. Angav du rätt speltid?'
         screened_confirm: Om denna säsong har visats på en filmfestival eller på bio, klicka 'Ja' för att fortsätta.
         screened_label: Har denna säsong visats på bio?
       season_cast: Säsongens skådespelare
@@ -4064,13 +4156,32 @@ sv-SE:
         last_season: Förra Säsongen
         next_season: Nästa säsong
         previous_season: Föregående säsong
+      special_filter:
+        story: Berättelse
+        all: Alla
+        extras: Extramaterial
+        label: Specialavsnitt
+      special_sections:
+        behind_the_scenes: Bakom kulisserna
+        bloopers: Misslyckade tagningar
+        deleted_scenes: Bortklippta scener
+        episode: Berättelsespecialer
+        interview: Intervjuer
+        live_event: Liveevenemang och återträffar
+        movie: Filmer
+        other: Övrigt extramaterial
+        promo: Trailers och reklaminslag
+        recap: Sammanfattningar
+        short: Kortfilmer och webbavsnitt
+        unaired: Ej sända avsnitt
+        uncategorized: Okategoriserat
     tv_show:
       create_season: Skapa säsong
       edit:
         adult:
           adult_show: TV-serie för vuxna?
         alternative_names:
-          no_records: Det finns inga alternativa namn tillagda.
+          no_records: Inga alternativa titlar har lagts till.
         content_ratings:
           no_records: Det finns inga åldersgränser tillagda.
         creator:
@@ -4086,6 +4197,13 @@ sv-SE:
             no_records: Inga avsnitt har lagts till i den här gruppen.
             add_to_group: Lägg till i grupp
             all_episodes: Alla avsnitt
+            combine_with_previous: Slå ihop med föregående
+            filter: Filtrera efter namn
+            hint: Dra avsnitt till gruppen, eller markera dem och välj Lägg till i grupp. Kopplingen mellan två avsnitt slår samman dem till ett.
+            in_group: I den här gruppen
+            no_matches: Inga avsnitt matchar detta namn.
+            none_available: Varje avsnitt finns redan i den här avsnittsgruppen.
+            separate_from_previous: Separat från föregående
           grid:
             episodes: Avsnitt
             groups: Grupper
@@ -4111,11 +4229,24 @@ sv-SE:
             original: Original
             title: Översättningar
             translation: Översättning
+            discard: Ignorera osparade ändringar i den här översättningen?
+            subtitle: Namn och beskrivningar på andra språk
           saving: Sparar…
           unsaved_changes: Osparade ändringar
+          continuous_numbering_help: Avsnittsnumren fortsätter från en grupp till nästa istället för att börja om på 1 i varje grupp – i likhet med den absoluta numreringen som används för anime.
+          default_order: Standardordning
+          default_order_add_only: Detta är seriens standardordning; du kan alltså lägga till grupper och avsnitt, men inte ändra eller ta bort det som redan finns där.
+          default_order_countries: Standardordning i länder
+          default_order_countries_help: Tittare vars streamingregion är ett av dessa länder ser istället denna ordning som standard.
+          default_order_everywhere: Överallt
+          default_order_help: Visas som standard på seriens och säsongernas sidor, där de ursprungliga säsongerna finns bara ett klick bort. Endast moderatorer kan ändra eller ta bort dess grupper och avsnitt.
+          order: Ordning
+          season_details: Visa säsongsdetaljer
+          season_details_help: När alla avsnitt i en grupp kommer från en säsong visar dess kort säsongens affisch och översikt.
+          continuous_numbering: Numrera avsnitten löpande
         networks:
           no_records: Inga tv-bolag har lagts till.
-          none_found: Inga matchande tv-bolag hittades. Vill du skapa det?
+          none_found: Inga matchande tv-bolag hittades. Vill du skapa ett?
         regular_cast:
           no_records: Inga återkommande skådespelare har lagts till.
           no_season: Inga säsonger existerar! En säsong krävs för att kunna lägga till återkommande skådespelare.
@@ -4139,10 +4270,18 @@ sv-SE:
         add_episodes: Lägg till avsnitt
         add_group: Lägg till grupp
         all_types: Alla
+        combined_episode:
+          one: Kombinerat avsnitt, %{count} del
+          other: Kombinerat avsnitt, %{count} delar
+        episode_range:
+          one: Avsnitt %{first}
+          other: Avsnitt %{first}–%{last}
+        season_order: Säsongsordning
+        type_filter: Typ av avsnittsgrupp
       networks:
         one: Tv-bolag
         other: Tv-bolag
-      primary_characters: ''
+      primary_characters: 'Huvudkaraktärer'
       series_cast: Seriens medverkande
       series_crew: Seriens medarbetare
       statuses:
@@ -4160,7 +4299,7 @@ sv-SE:
         Scripted: Skriptad
         Talk Show: Pratshow
         Video: Video
-      user_characters: ''
+      user_characters: 'Användarkaraktärer'
       episode_tile:
         latest_episode: Senaste avsnittet
         next_episode: Nästa avsnitt
@@ -4169,10 +4308,10 @@ sv-SE:
       channel: Kanal
       duration: Längd
       play_behind_the_scenes: Spela bakom kulisserna
-      play_blooper: ''
+      play_blooper: 'Spela Blooper'
       play_clip: Spela Klipp
-      play_featurette: ''
-      play_opening_credits: ''
+      play_featurette: 'Spela inslag'
+      play_opening_credits: 'Spela förtexter'
       play_recap: Spela sammanfattning
       play_teaser: Spela teaser
       play_trailer: Spela trailer
@@ -4181,10 +4320,10 @@ sv-SE:
       restricted_regions: Regionbegränsning
       tags: Taggar
     wizard:
-      award_details: ''
+      award_details: 'Utmärkelsedetaljer'
       getting_started: 'Komma igång'
-      intro_1: ''
-      intro_2: ''
+      intro_1: 'Att lägga till en ny %{media_type} på TMDB är enkelt och smidigt. Om du har frågor om hur vårt redigeringssystem fungerar kan du läsa igenom vår <a href="%{bible_href}">bidragsbibel</a> eller titta in i <a href="%{talk_href}">forumen</a>.'
+      intro_2: 'Det här formuläret vägleder dig genom skapandeprocessen. Klicka på nästa för att komma igång.'
       verify: 'Verifiera och spara'
     more_like_this:
       if_you_liked_this: 'Om du tyckte om <em>%{name}</em>, kommer du också att tycka om...'
@@ -4198,23 +4337,23 @@ sv-SE:
         '28': 'actionfylld'
         '35': 'rolig'
         '36': 'Historiskt'
-        '37': ''
-        '53': 'spännande'
-        '80': ''
+        '37': 'rått'
+        '53': 'spänningsfull'
+        '80': 'hårdkokt'
         '99': 'Provocerande'
-        '878': ''
+        '878': 'inte av denna värld'
         '9648': 'mysterisk'
         '10402': 'Musikal'
         '10749': 'Romantisk'
         '10751': 'Familjevänligt'
         '10752': 'heroisk'
         '10762': 'barnvänlig'
-        '10763': ''
+        '10763': 'aktuellt'
         '10764': 'oskriptat'
         '10759': 'spännande'
         '10765': 'Fantasifullt'
         '10766': 'skandalöst'
-        '10767': ''
+        '10767': 'uppriktigt'
         '10768': 'politiskt laddat'
         '10770': 'skapad-för-TV'
   message_templates:
@@ -4324,7 +4463,7 @@ sv-SE:
   no_person_search_results: Det finns inga personer som stämmer med din sökning.
   no_personal_recommendations:
     movie: 'För att få personliga filmrekommendationer börjar du med att lägga till alla dina favoritfilmer. I det här läget kommer du säkert att märka att många av filmerna vi rekommenderar är sådana du redan har sett. Betygsätt dem för att filtrera bort dem! När du har betygsatt dem filtreras de bort automatiskt.'
-    tv: 'För att få personliga TV-rekommendationer börjar du med att lägga till alla dina favoritfilmer. I det här läget kommer du säkert att märka att många av TV-serierna vi rekommenderar är sådana du redan har sett. Betygsätt dem för att filtrera bort dem! När du har betygsatt dem filtreras de bort automatiskt.'
+    tv: 'För att få personliga TV-rekommendationer börjar du med att lägga till alla dina favoritserier. I det här läget kommer du säkert att märka att många av TV-serierna vi rekommenderar är sådana du redan har sett. Betygsätt dem för att filtrera bort dem! När du har betygsatt dem filtreras de bort automatiskt.'
   no_rated_movies:
     current_user: Du har inte betygsatt några filmer.
     public: "%{username} har inte betygsatt några filmer."
@@ -4513,16 +4652,53 @@ sv-SE:
     watchlist_tv: Sök bevakningslista för tv-serier...
     for_media: 'Sök efter en %{media_type}...'
     softcore: 'Mjukporr'
-  search_text_validation_error: 'Vänligen lägg till en giltig text.'
+  search_text_validation_error: 'Ange en giltig sökterm.'
   search_tip_1: 'Tips: Du kan använda ''y:''-filtret för att begränsa ditt resultat baserat på år. T.ex.: ''star wars y:1977''.'
   season_number_name: Säsong %{season_number}
   season_overview:
     already_aired: Säsong %{season_number} av %{show_name} hade premiär den %{date}.
     to_air: Säsong %{season_number} av %{show_name} kommer ha premiär den %{date}.
+    specials:
+      includes: Inkluderar %{list}.
+      more: '%{count} mer'
+      types:
+        bloopers:
+          one: '%{count} blooper-rulle'
+          other: '%{count} blooper-rullar'
+        deleted_scenes:
+          one: '%{count} samling av bortklippta scener'
+          other: '%{count} samlingar av bortklippta scener'
+        episode:
+          one: '%{count} storyspecial'
+          other: '%{count} storyspecialer'
+        interview:
+          one: '%{count} intervju'
+          other: '%{count} intervjuer'
+        live_event:
+          one: '%{count} liveevenemang'
+          other: '%{count} live-evenemang'
+        movie:
+          one: '%{count} film'
+          other: '%{count} filmer'
+        short:
+          one: '%{count} kort'
+          other: '%{count} korta'
+        promo:
+          one: '%{count} trailer eller reklamfilm'
+          other: '%{count} trailers och reklaminslag'
+        unaired:
+          one: '%{count} osänt avsnitt'
+          other: '%{count} osända avsnitt'
+        untagged:
+          one: '%{count} annan special'
+          other: '%{count} andra specialer'
+        recap:
+          one: '%{count} sammanfattning'
+          other: '%{count} sammanfattningar'
   settings:
     account:
       account_settings: Kontoinställningar
-      auto_detect: ''
+      auto_detect: 'Autodetektera?'
       page_title: Mina inställningar
       resend_verification_email_text: Saknar du ditt e-postmeddelande för aktivering? Skriv in ditt användarnamn nedan för att få det skickat till dig igen.
       reset_password_text: 'Ange den e-postadress du använde när du skapade ditt TMDB-konto så skickar vi instruktioner för att återställa ditt lösenord.'
@@ -4544,9 +4720,9 @@ sv-SE:
         directory: Katalog
         overview: 'Översikt'
         regenerate:
-          confirm_text: ''
-          regenerate_key: ''
-          summary_text: ''
+          confirm_text: 'Detta kommer att <strong>inaktivera</strong> din gamla API-nyckel och skapa en ny. Denna åtgärd går inte att ångra. Du har <strong>30 sekunder</strong> på dig att bekräfta innan du behöver ange ditt lösenord på nytt.'
+          regenerate_key: 'Generera nyckel på nytt'
+          summary_text: 'Du har precis klivit in i <strong>riskzonen</strong>! Om du vill gå vidare och uppdatera din API-nyckel kan du göra det genom att ange ditt lösenord nedan och bekräfta stegen som följer.'
         sessions: Sessioner
         stats: 'Statistik'
       page_title: Mina API-inställningar
@@ -4599,7 +4775,7 @@ sv-SE:
             row_is_invalid: Denna rad är ogiltig.
             updated_date: Uppdatera datum.
           reason: Anledning? (Om tillämpligt)
-          summary: 'Vi kunde importera totalt %{imported_count} av de %{total_count} (%{imported_percentage} %) objekt som vi hittade i din exporterade lista.'
+          summary: 'Vi importerade %{imported_count} av de %{total_count} objekt (%{imported_percentage} %) som fanns i din exporterade lista.'
         currently_running: Din import körs för närvarande. Du kan uppdatera denna sidan för att se om den är klar.
         import_results: Import Resultat
         in_progress:
@@ -4679,8 +4855,8 @@ sv-SE:
         no_apps: Du har inte anslutit några appar till ditt konto.
         page_title: Mina anslutna appar
         revoke:
-          confirm_text: ''
-          confirm_title: ''
+          confirm_text: 'Genom att återkalla denna session kommer du inte längre att kunna använda TMDB via denna applikation. Du kan naturligtvis skapa en ny session när som helst.'
+          confirm_title: 'Återkalla session?'
         table:
           action: Åtgärder
           application_name: Applikationsnamn
@@ -4704,7 +4880,7 @@ sv-SE:
     sharing:
       favorite_list:
         favorite_settings: Favoritlistsinställningar
-        share_on_twitter: Dela nya favoriter på Twitter?
+        share_on_twitter: Dela nya favoriter på X?
         share_publicly: Dela denna lista offentligt?
       page_title: Mina delningsinställningar
       rated_list:
@@ -4724,10 +4900,10 @@ sv-SE:
         info: Info
         reload_text: Ladda om denna sida när du har godkänt ditt konto!
         service: Tjänst
-      favorite_message_hint: När en artikel markeras som favorit och delas på Twitter eller Facebook...
+      favorite_message_hint: När du markerar ett objekt som favorit och delar det på X eller Facebook...
       message_settings: Meddelandeinställningar
       page_title: Mina sociala inställningar
-      sharing_message_hint: När en artikel delas på Twitter eller Facebook...
+      sharing_message_hint: När du delar ett objekt på X eller Facebook...
       social_settings: Sociala inställningar
       supported_template_values: 'Mallvärden som stöds:'
     streaming_services:
@@ -4768,7 +4944,7 @@ sv-SE:
     am: 'eftermiddag'
     formats:
       12hour_minutes: "%l:%M %p"
-      default: ''
+      default: '%a, %d %b %Y %H:%M:%S %Z'
       long: "%B %d, %Y %I:%M %p"
       short: "%d %b %I:%M %p"
     pm: 'förmiddag'
@@ -4781,13 +4957,13 @@ sv-SE:
     one: översättning
     other: översättningar
   upload_backdrop: Ladda upp bakgrundsbild
-  upload_headshot: ''
+  upload_headshot: 'Ladda upp ett porträttfoto'
   upload_poster: Ladda upp affisch
   upload_profile: Ladda upp profil
   upload_title_logo: Ladda upp titel logga
   used_by_developers: TMDB används av över 400,000 utvecklare.<br>Bläddra igenom deras arbete nedan.
   vibes:
-    done: ''
+    done: 'Jag har fått nog'
     login: 'Logga in för att använda TMDB''s nya betygssystem.'
     mood:
       label: 'Humör'
@@ -4823,7 +4999,7 @@ sv-SE:
         movie: 'Denna film var...'
         tv: 'Denna TV-serie var...'
       select: 'Välj en ton...'
-    welcome: ''
+    welcome: 'Välkommen till Vibes, TMDB:s nya betygssystem! För mer information, besök <span class="%{style}"><a href="%{link}">bidragsbibeln</a></span>.'
     whats_new: 'Vad är nytt?'
     whats_your_vibe: 'Vad är din <span class="%{style}">Vibb</span>?'
     your_vibe:
@@ -4844,7 +5020,7 @@ sv-SE:
     official_channel: Officiell kanal
     page_title: "%{name} video kanal"
     popular: Populär
-    refresh_from_youtube: ''
+    refresh_from_youtube: 'Uppdatera från YouTube'
     types:
       Behind the Scenes: Bakom kulisserna
       Blooper: ''
@@ -4853,9 +5029,9 @@ sv-SE:
       Clips: Klipp
       Featurette: Featurette
       Featurettes: Featurettes
-      Opening Credits: ''
-      Recap: Sammanfatta
-      Recaps: Sammanfattning
+      Opening Credits: 'Förtexter'
+      Recap: Sammanfattning
+      Recaps: Sammanfattningar
       Teaser: Teaser
       Teasers: Teasrar
       Trailer: Trailer
@@ -4870,3 +5046,27 @@ sv-SE:
     page_gap: '…'
     previous_label: "←Föregående"
   episode_part_name: '%{name} (Del %{part_number})'
+  popularity:
+    ranges:
+      all: Allt
+      '30': 30 dagar
+      '90': 90 dagar
+      '365': 1 år
+    rank_value: '#%{rank}'
+    title: Popularitetshistorik
+    top_percent: Topp %{percent}
+    unranked: Orankad
+    change_30_days: Förändring på 30 dagar
+    current_rank: Nuvarande ranking
+    days_in_top: Dagar i topp %{rank}
+    events:
+      credit_season_premiere: '%{name}: Säsong %{number} Premiär'
+      died: Avled
+      season_premiere: Säsong %{number} Premiär
+      title: Viktiga datum
+      video_legend: Trailer eller teaser släppt
+    history_start: Historiken över popularitet sträcker sig tillbaka till %{date}.
+    no_history: Vi har följt populariteten dagligen sedan %{date}, och %{name} har ännu inte rankats.
+    of_board: av %{count}
+    page_description: Hur %{name}s popularitet på TMDB har förändrats, dag för dag.
+    peak_rank: Högsta rank
