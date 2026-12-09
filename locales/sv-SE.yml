@@ -2127,6 +2127,9 @@ sv-SE:
     replies:
       page_of: Sida %{current_page} av %{total_pages}
       jump_to_last: Gå till senaste inlägget
+      count:
+        one: '%{number} svar'
+        other: '%{number} svar'
     admin_actions: Administrativa åtgärder
     action_messages:
       closed: Inlägget stängt
@@ -2325,19 +2328,19 @@ sv-SE:
       email_address_not_routable: 'kan inte routas'
       empty: 'får inte vara tom'
       equal_to:
-        one: ''
-        other: ''
+        one: måste vara lika med %{count}
+        other: måste vara lika med %{count}
       even: 'måste vara jämnt'
       exclusion: 'är reserverad'
       greater_than:
-        one: ''
-        other: ''
+        one: måste vara större än %{count}
+        other: måste vara större än %{count}
       greater_than_or_equal_to:
-        one: ''
-        other: ''
+        one: måste vara större än eller lika med %{count}
+        other: måste vara större än eller lika med %{count}
       in:
-        one: ''
-        other: ''
+        one: måste vara i %{count}
+        other: måste vara i %{count}
       inclusion: måste väljas
       invalid: är ogiltig
       invalid_character_name: 'Karaktärsnamnet får inte innehålla specialtecken.'
@@ -2345,33 +2348,33 @@ sv-SE:
       invalid_password: Lösenordet du skrev in är felaktigt.
       invalid_request: 'Kan inte slutföra begäran.'
       less_than:
-        one: ''
-        other: ''
+        one: måste vara mindre än %{count}
+        other: måste vara mindre än %{count}
       less_than_or_equal_to:
-        one: ''
-        other: ''
+        one: måste vara mindre än eller lika med %{count}
+        other: måste vara mindre än eller lika med %{count}
       model_invalid: 'Valideringen misslyckades: %{errors}'
       no_characters_found: Inga karaktärer hittades
       not_a_number: 'Är inte en siffra'
       not_an_integer: 'måste vara ett heltal'
       odd: 'måste vara udda'
       other_than:
-        one: ''
-        other: ''
+        one: måste vara något annat än %{count}
+        other: måste vara något annat än %{count}
       present: 'måste vara tomt'
       required: måste finnas
       series_status_invalid_to_create_season: är markerad som antingen "Avbruten" eller "Avslutad" därför kan inte nya säsonger skapas.
       suspected_tv_series: Verkar vara en befintlig tv-serie eller miniserie. Du kan fortfarande lägga till detta objekt om du är säker, men det kommer att tas bort om det redan finns i vår tv-sektion.
       taken: har redan tagits
       too_long:
-        one: ''
-        other: ''
+        one: är för lång (högst %{count} tecken)
+        other: är för lång (högst %{count} tecken)
       too_short:
-        one: ''
-        other: ''
+        one: är för kort (minst %{count} tecken)
+        other: är för kort (minst %{count} tecken)
       wrong_length:
-        one: ''
-        other: ''
+        one: har fel längd (ska vara %{count} tecken)
+        other: har fel längd (ska vara %{count} tecken)
       blocked_words: 'innehåller blockerade ord'
       duplicate_review: 'Recensionen finns redan'
     movie:
@@ -3495,13 +3498,13 @@ sv-SE:
     view_shortcuts: Visa Kortkommandon
   keywords:
     tone:
-      absurd: ''
+      absurd: 'absurd'
       admiring: 'beundrande'
       adoring: 'tillgiven'
       affectation: 'tillgjordhet'
       aggressive: 'aggressiv'
       ambiguous: 'tvetydig'
-      ambivalent: ''
+      ambivalent: 'ambivalent'
       amused: 'road'
       angry: 'arg'
       antagonistic: 'antagonistisk'
@@ -3510,7 +3513,7 @@ sv-SE:
       apologetic: 'ursäktande'
       appreciative: 'uppskattande'
       approving: 'godkännande'
-      arrogant: ''
+      arrogant: 'arrogant'
       assertive: 'påstridig'
       audacious: ''
       authoritarian: 'auktoritär'
@@ -3518,7 +3521,7 @@ sv-SE:
       baffled: 'snopen'
       bewildered: ''
       biting: 'bitande'
-      bitter: ''
+      bitter: 'bitter'
       blunt: 'trubbig'
       bold: 'djärv'
       brisk: 'rask'
@@ -3636,7 +3639,7 @@ sv-SE:
       objective: 'objektiv'
       ominous: 'ominös'
       optimistic: 'optimistisk'
-      paranoid: ''
+      paranoid: 'paranoid'
       pathetic: 'patetisk'
       pessimistic: 'pessimistisk'
       philosophical: 'filosofisk'
@@ -3656,7 +3659,7 @@ sv-SE:
       satirical: 'satirisk'
       scathing: 'svidande'
       sceptical: 'skeptisk'
-      sentimental: ''
+      sentimental: 'sentimental'
       serene: 'seren'
       serious: 'allvarlig'
       shocking: 'chockerande'
@@ -4695,6 +4698,12 @@ sv-SE:
         recap:
           one: '%{count} sammanfattning'
           other: '%{count} sammanfattningar'
+        behind_the_scenes:
+          one: '%{count} bakom kulisserna-inslag'
+          other: '%{count} bakom kulisserna-inslag'
+        other:
+          one: '%{count} annat extra'
+          other: '%{count} annat extra'
   settings:
     account:
       account_settings: Kontoinställningar
@@ -4917,10 +4926,10 @@ sv-SE:
       contribute: Bidra till, och förbättra informationen i vår databas
       discussions: Delta i diskussioner om film och TV
       find_something_to_watch: 'Hitta något att titta på bland dina streamingtjänster'
-      keep_track: Håll koll på dina favoritfilmer och favorit-tv-serier och få rekommendationer utifrån dem
+      keep_track: Håll koll på dina favoritfilmer och tv-serier och få rekommendationer utifrån dem
       log_movies: Logga filmerna och tv-serierna som du har sett
     by_clicking_agree_to_terms: Genom att klicka på "Skapa konto" nedan, intygar jag att jag läst och godkänner TMDb:s användarvillkor och integritetspolicy.
-    javascript_required: JavaScript krävs för registreringen.
+    javascript_required: JavaScript krävs för att fortsätta.
     sign_up_for_account: Skapa konto
     signup_text: Att skapa ett konto är lätt och kostar inget. Fyll i formuläret nedan för att komma igång.
   success_approved_access_token: Behörighet beviljad!
@@ -5023,8 +5032,8 @@ sv-SE:
     refresh_from_youtube: 'Uppdatera från YouTube'
     types:
       Behind the Scenes: Bakom kulisserna
-      Blooper: ''
-      Bloopers: ''
+      Blooper: 'Blooper'
+      Bloopers: 'Bloopers'
       Clip: Klipp
       Clips: Klipp
       Featurette: Featurette
