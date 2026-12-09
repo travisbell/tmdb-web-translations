@@ -128,7 +128,7 @@ de-DE:
   Currently Airing TV Shows: Momentan ausgestrahlte Serien
   Currently on page: Seite
   DMCA Policy: DMCA-Richtlinie
-  DMCA Takedown Request: Urheberrechtsverletzung
+  DMCA Takedown Request: DMCA Takedown-Anfrage
   Date: Datum
   Date Added: Hinzugefügt am
   Day of Death: Todestag
@@ -2200,6 +2200,61 @@ de-DE:
       fields:
         change_link: die Änderung
         change_url: Link zur Änderung (optional)
+        duplicate_link: die Meldung, die sie wiederholt
+        duplicate_of: Link zur Meldung, die sie wiederholt
+        message: Nachricht hinzufügen (optional)
+        message_required: Was musst du wissen?
+      filters:
+        all_items: Alle Einträge
+        all_languages: Alle Sprachen
+        all_statuses: Alle Status
+        all_types: Alle Typen
+        forum_posts: Forumsbeiträge
+        other_items: Andere
+        reported:
+          1y: Letztes Jahr
+          30d: Letzte 30 Tage
+          90d: Letzte 90 Tage
+          all: Jederzeit
+          label: Gemeldet
+        unanswered: Noch keine Antworten
+      items:
+        oldest: Älteste Meldung
+        reports:
+          one: '%{count} Meldung'
+          other: '%{count} Meldungen'
+      notices:
+        already_fixed: Schon als behoben geschlossen %{by}.
+        duplicate_of: 'Geschlossen als Duplikat von:'
+        fix_proposed: Als behoben markiert. Sofern der Melder nicht widerspricht, wird der Vorgang am %{date} als behoben geschlossen.
+        needs_info: Wartet auf weitere Informationen von seinem Melder.
+        not_an_issue: Geschlossen als kein Problem %{by}.
+        stale: 'Als veraltet geschlossen: Es gab seit %{years} Jahren keine Antwort mehr darauf. Antworte, um das Thema wieder zu öffnen, falls es weiterhin ein Problem darstellt.'
+      resolutions:
+        already_fixed: Schon behoben
+        duplicate: Duplizierte Meldung
+        fixed: Behoben
+        not_an_issue: Kein Problem
+        stale: Veraltet
+      sorts:
+        active: Kürzlich aktiv
+        newest: Neueste zuerst
+        oldest: Älteste zuerst
+      states:
+        fix_proposed: Wartet auf Bestätigung
+        needs_info: Info erforderlich
+      summary:
+        all_newest: Alle anzeigen, neueste zuerst
+        newest: Neueste Meldungen
+        none: Es gibt keine offenen Meldungen.
+        oldest_first: Die Warteschlange abarbeiten, älteste zuerst
+        open: Offen
+        unanswered: Noch keine Antworten
+      types:
+        dmca_takedown_request: DMCA Takedown
+      views:
+        items: Nach Eintrag
+        list: Liste
   dmca_takedown:
     form:
       about_self:
