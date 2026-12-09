@@ -440,7 +440,7 @@ de-DE:
   TV: Fernsehen
   TV Network: Sendergruppe
   TV Recommendations: Serienempfehlungen
-  TV Show: Fernsehserie
+  TV Show: Serie
   TV Show Data: Zur Serie
   TV Show Results: Ergebnisse (Serien)
   TV Show Status: Status
@@ -550,7 +550,7 @@ de-DE:
         public: "%{username}'s letzte Aktivitäten"
       table:
         action: Aktion
-        edit: Änderung
+        edit: Bearbeiten
         key: Art
         language_abbreviation: Sprache
     average_movie_score: Durchschnittliche<br>Filmbewertung
@@ -1898,6 +1898,14 @@ de-DE:
       '6':
         subject: Er wurde versehentlich erstellt oder der Ersteller hat um Löschung gebeten.
     why_deleting: Warum löschst du diesen Eintrag?
+    moderator_note:
+      add: Anmerkung hinzufügen
+      heading: Eine Anmerkung von unseren Moderatoren
+      hint: Wird an %{username} gesendet, zusammen mit der Begründung, bei Bedarf in die jeweilige Sprache übersetzt.
+      label: Anmerkung an den Ersteller (optional)
+      no_creator: Es ist kein Ersteller für diesen Eintrag verzeichnet, daher wird keine Nachricht versendet.
+      not_sent: Dieser Grund sendet dem Ersteller keine Nachricht.
+      original: 'Original:'
   department_credits_count:
     one: '%{department} (%{count} Eintrag)'
     other: '%{department} (%{count} Einträge)'
@@ -2143,6 +2151,31 @@ de-DE:
         other: '%{number} Antworten'
       jump_to_last: Zum letzten Beitrag springen
       page_of: Seite %{current_page} von %{total_pages}
+    content_issues:
+      actions:
+        confirm_fix: Korrektur bestätigen
+        dispute_fix: Noch nicht behoben
+        propose_fix: Als behoben markieren
+        request_info: Weitere Informationen anfordern
+        resolve: Fehlermeldung schließen
+      card:
+        after_fix: Sobald es behoben ist
+        automatically: Automatisch geschlossen
+        by: von %{name}
+        changes: Änderungen
+        closes_on: Wird am %{date} als behoben geschlossen
+        duplicate_of: Duplikat von
+        edit: Bearbeiten
+        episode: Staffel %{season}, Folge %{episode}
+        kinds:
+          award: Preis
+          collection: Sammlung
+          keyword: Schlüsselwort
+          movie: Film
+          person: Person
+          production_company: Firma
+          tv: Serie
+          tv_network: Sender
   dmca_takedown:
     form:
       about_self:
