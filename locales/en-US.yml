@@ -1836,6 +1836,14 @@ en-US:
     other: '%{count} days'
   deleted_content:
     entry_deleted: Entry Deleted
+    moderator_note:
+      add: Add a note
+      heading: A note from our moderators
+      hint: Sent to %{username} below the reason's message, and translated into their language if needed.
+      label: Note to the creator (optional)
+      no_creator: No one is on record as this entry's creator, so no message will be sent.
+      not_sent: This reason doesn't send the creator a message.
+      original: 'Original:'
     reasons:
       '1':
         message: |-
@@ -2060,6 +2068,110 @@ en-US:
       posted_by_with_datetime_and_username: '%{username} posted <time class="timeago" datetime="%{time}">%{time}</time>'
       replied_by_with_datetime_and_username: '%{username} replied <time class="timeago" datetime="%{time}">%{time}</time>'
       replied_by: "%{username} replied"
+    content_issues:
+      actions:
+        confirm_fix: Confirm Fix
+        dispute_fix: Not Fixed Yet
+        propose_fix: Mark as Fixed
+        request_info: Ask for More Info
+        resolve: Close Report
+      card:
+        after_fix: Once it's fixed
+        automatically: Closed automatically
+        by: by %{name}
+        changes: Changes
+        closes_on: Closes as fixed on %{date}
+        duplicate_of: Duplicate of
+        edit: Edit
+        episode: Season %{season}, Episode %{episode}
+        kinds:
+          award: Award
+          collection: Collection
+          keyword: Keyword
+          movie: Movie
+          person: Person
+          production_company: Company
+          tv: TV Show
+          tv_network: Network
+        no_details: The reporter didn't add any details.
+        not_yet: Not yet
+        step_confirmed: Confirmed
+        step_fixed: Fixed
+        step_reported: Reported
+        view: View
+        whats_wrong: What's wrong
+      dialogs:
+        confirm_fix: Close your report as fixed?
+        dispute_fix: Send it back to the editors. Say what's still wrong, if you can.
+        propose_fix: Its reporter, or a moderator, confirms the fix. If nobody answers within %{days} days, it closes as fixed.
+        request_info: Its reporter is notified, and it goes back to the editors when they reply.
+        resolve: Its reporter is notified of why it was closed.
+      errors:
+        action: Unknown action.
+        change_url: Link to the change on TMDB, or leave it out.
+        closed: The content issue is closed.
+        duplicate_of: Link to the content issue it repeats.
+        not_marked_fixed: Nobody has marked it fixed.
+        question: Say what more you need to know.
+        resolution: Choose why it's closed.
+      fields:
+        change_link: the change
+        change_url: Link to the change (optional)
+        duplicate_link: the report it repeats
+        duplicate_of: Link to the report it repeats
+        message: Add a reply (optional)
+        message_required: What do you need to know?
+      filters:
+        all_items: All Items
+        all_languages: All Languages
+        all_statuses: All Statuses
+        all_types: All Types
+        forum_posts: Forum Posts
+        other_items: Other
+        reported:
+          1y: Last Year
+          30d: Last 30 Days
+          90d: Last 90 Days
+          all: Any Time
+          label: Reported
+        unanswered: No Replies Yet
+      items:
+        oldest: Oldest report
+        reports:
+          one: "%{count} report"
+          other: "%{count} reports"
+      notices:
+        already_fixed: Closed as already fixed %{by}.
+        duplicate_of: 'Closed as a duplicate of:'
+        fix_proposed: Marked as fixed. Unless its reporter says it isn't, it closes as fixed on %{date}.
+        needs_info: Waiting for more information from its reporter.
+        not_an_issue: Closed as not an issue %{by}.
+        stale: 'Closed as stale: nobody had replied to it in %{years} years. Reply to reopen it if it''s still a problem.'
+      resolutions:
+        already_fixed: Already Fixed
+        duplicate: Duplicate Report
+        fixed: Fixed
+        not_an_issue: Not an Issue
+        stale: Stale
+      sorts:
+        active: Recently Active
+        newest: Newest First
+        oldest: Oldest First
+      states:
+        fix_proposed: Awaiting Confirmation
+        needs_info: Needs Info
+      summary:
+        all_newest: See all, newest first
+        newest: Newest Reports
+        none: There are no open reports.
+        oldest_first: Work the queue, oldest first
+        open: Open
+        unanswered: No Replies Yet
+      types:
+        dmca_takedown_request: DMCA Takedown
+      views:
+        items: By Item
+        list: List
     discussion_activity: Discussion Activity
     email_notifications:
       email_notifications: Email Notifications
@@ -4654,6 +4766,16 @@ en-US:
     primary_character_name: Primary Character Name
   report:
     details_placeholder: Enter as much detail as possible. Having more data provided in the original report will expedite the request as much as possible.
+    duplicate_of: Link to the entry it duplicates
+    duplicate_placeholder: https://www.themoviedb.org/movie/550
+    errors:
+      duplicate_missing: Link to the entry it duplicates.
+      duplicate_same: That's the entry you're reporting. Link to the one it duplicates.
+      duplicate_unknown: That isn't a link to a movie, TV show, person or other entry on TMDB.
+      item: This can't be reported.
+      language: Choose the language it's about.
+      type: Choose the type of problem.
+    private_note: Only you and the moderators will see this report.
   reset_password_text: Enter your username below to start the password reset process.
   sample:
   search:

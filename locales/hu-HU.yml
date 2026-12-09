@@ -2315,33 +2315,39 @@ hu-HU:
     invalid_password_code:
       message: A jelszó-helyreállító kód érvénytelen.
     invalid_session:
-      message: ''
+      message: 'Nem sikerült ellenőriznünk a bejelentkezési munkamenetét. Frissítse az oldalt, és próbálja meg újra.'
       title: Érvénytelen munkamenet
     logged_out:
       message: Sikeresen kijelentkezett.
       title: Kijelentkezve!
     password_reset:
-      message: ''
+      message: 'A visszaállítási útmutatásokat elküldtük erre az e-mail címre, amennyiben az a TMDB-n regisztrált fiókhoz tartozik.
+
+
+        Kérjük, ellenőrizze mind a beérkező levelek mappáját, mind a spam mappát!'
       title: Jelszó visszaállítás
     password_reset_email_required:
       message: Adj meg egy valós e-mail-címet.
       title: E-mail szükséges
     resend_verification_email:
-      message: ''
+      message: 'Ha ez a cím egy TMDB-n regisztrált fiókhoz tartozik, akkor újabb hitelesítő e-mailt küldtünk erre a címre.
+
+
+        Kérjük, ellenőrizd mind a beérkező levelek mappádat, mind a spam mappádat!'
       title: Hitelesítő e-mail elküldve
     upstream_problem:
-      message: ''
+      message: 'Probléma merült fel a kérelem feldolgozása során. Ez általában átmeneti probléma, amely hamarosan megoldódik.'
       title: Probléma merült fel
   headshots_must_meet: 'A portréfotóknak az alábbi feltételeknek kell megfelelnie:'
   homepage:
     community:
       benefits_list:
         '1': Élvezze a TMDB hirdetésmentes változatát
-        '2': ''
-        '3': ''
-        '4': ''
-        '5': ''
-        '6': ''
+        '2': 'Személyes figyelőlista vezetése'
+        '3': 'Szűrd az eredményeket az előfizetett streaming-szolgáltatások szerint, és keress valami néznivalót'
+        '4': 'Jegyezd fel a már megnézett filmeket és tévéműsorokat'
+        '5': 'Egyéni listák létrehozása'
+        '6': 'Járulj hozzá adatbázisunkhoz, és segíts fejleszteni azt'
     discussions:
       catch_up_now: Kapcsolódj be most
       discussions: Beszélgetések
@@ -2357,7 +2363,7 @@ hu-HU:
         in_theaters: Mozikban
         movies: Filmek
         on_tv: Tévében
-        popular: ''
+        popular: 'Népszerű'
         streaming: Streaming
         this_week: Ezen a héten
         today: Ma
@@ -2373,7 +2379,7 @@ hu-HU:
     taw:
       read_the_2018_recap: Olvassa el a 2018-as összefoglalót
       read_the_2019_recap: Olvassa el a 2019-es összefoglalót
-      thats_a_wrap: ''
+      thats_a_wrap: 'Ennyi volt!'
     tv_shows:
       episode_airs:
         in_days: Új epizód jelenik meg %{number_of_days} nap múlva
@@ -2389,10 +2395,10 @@ hu-HU:
       '5': Maximum felbontás 400x225
       '6': A 16:9 (1.78:1) és a 4:3 képarány támogatott
       '7': Minimum felbontás 1280x720
-      '8': ''
+      '8': '16x9-es képarány (1,78:1)'
       '9': Minimum felbontás 300x450
-      backdrops_must_meet: ''
-      episode_stills_must_meet: ''
+      backdrops_must_meet: 'A háttérképeknek meg kell felelniük a következő követelményeknek:'
+      episode_stills_must_meet: 'Az epizódokból származó állóképeknek meg kell felelniük a következő követelményeknek:'
       headshots_must_meet: 'A portréfotóknak az alábbi feltételeknek kell megfelelnie:'
       posters_must_meet: 'A posztereknek a következő kritériumoknak kell megfelelniük:'
       profile_must_meet: 'A profil képeknek a következő kritériumoknak kell megfelelniük:'
@@ -2400,33 +2406,33 @@ hu-HU:
       tip: Ha a böngésződ támogatja, fogj meg egy képet és ejtsd a lentebbi területre. Ha nem támogatja, a "Fájlok kiválasztása..." gombra kattints, és válaszd ki a képet a gépedről.
     uploader:
       aspect_ratio: ''
-      aspect_ratio_both: ''
+      aspect_ratio_both: '%{ratio_first} vagy %{ratio_second} képarány'
       file_type: 'File típus: %{file_type}'
       max_res: 'Maximális felbontás: %{res}'
       min_res: 'Minimális felbontás: %{res}'
       read_guidelines: Ismerkedj meg a frissített <a href="%{link}" target="_blank" rel="noopener">kép hozzájárulási útmutatónkkal</a>.<br>Felhívjuk a figyelmedet, hogy a rajongói alkotások, valamint a mesterséges intelligenciával létrehozott vagy szerkesztett képek nem megengedettek. A rajongói alkotásokra vonatkozó meghatározásunk <a href="/bible/image/59f7582c9251416e7100005f#6b0f2d8bc3be643abc0b1a53" target="_blank" rel="noopener">itt</a> olvasható.
       tip: Ha a böngésződ támogatja, fogj meg egy képet és ejtsd a lentebbi területre. Ha nem támogatja, a "Fájlok kiválasztása..." gombra kattints, és válaszd ki a képet a gépedről.
       type_backdrops: Háttérképek
-      type_episode_stills: ''
+      type_episode_stills: 'Képek az epizódból'
       type_headshots: Portréfotók
       type_posters: Poszterek
       type_profiles: Profilok
-      validation_header: ''
+      validation_header: 'A %{type}(nak/nek) meg kell felelnie a következő feltételeknek:'
   invalid_aspect_ratio: Érvénytelen képarány.
   item_count:
     one: "%{count} db elem"
     other: "%{count} db elem"
   item_count_more:
-    one: ''
-    other: ''
+    one: további %{count}...
+    other: további %{count}...
   jobs:
-    '"A" Camera Operator': ''
-    '"B" Camera Operator': ''
-    '"C" Camera Operator': ''
-    '"D" Camera Operator': ''
+    '"A" Camera Operator': '„A” operatőr'
+    '"B" Camera Operator': '„B” operatőr'
+    '"C" Camera Operator': '„C” operatőr'
+    '"D" Camera Operator': '„D” operatőr'
     24 Frame Playback: 24 képkockás lejátszás
-    2D Artist: ''
-    2D Sequence Supervisor: ''
+    2D Artist: '2D-grafikus'
+    2D Sequence Supervisor: '2D-animációs sorozatfelelős'
     2D Supervisor: ''
     3D Animator: ''
     3D Artist: ''
