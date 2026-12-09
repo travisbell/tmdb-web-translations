@@ -776,7 +776,7 @@ it-IT:
         message: "<p>Hai negato l'accesso a <strong>%{application_name}</strong>. Se è un errore, o vorresti rieseguire l'autenticazione, ritorna all'applicazione e riesegui l'accesso. </p>"
         name: Autenticazione negata
       invalid_request_token:
-        message: Il token di accesso fornito non è valido. Prova a crearne uno nuovo e assicurati di copiarlo correttamente. Se continui ad avere problemi, contatta lo sviluppatore dell'applicazione che stai usando.
+        message: Il token di richiesta inviato non è valido. Generalmente accade perché il token è scaduto. Si consiglia di generarne uno nuovo, verificando di averlo copiato correttamente. Qualora il problema dovesse persistere, contattare lo sviluppatore dell'applicazione in uso.
         name: Token di richiesta non valido
   attributes:
     biography: Biografia
@@ -840,7 +840,7 @@ it-IT:
       overview: 'Descrizione'
     new_award:
       award_details: 'Dettagli del premio'
-      click_next: 'Questa procedura guidata ti aiuterà a creare un premio in tre passaggi. Per iniziare, fai clic su Avanti.'
+      click_next: 'Questa procedura guidata in tre passaggi ti guiderà durante il processo di creazione. Per iniziare, fai clic su Avanti.'
       getting_started: 'Per iniziare'
       header_1: 'Nuovo premio'
       header_2: 'Aggiungi un nuovo premio'
@@ -873,13 +873,13 @@ it-IT:
       other: Vittorie
     most_awarded_films: 'Film più premiato'
     most_awarded_people: 'Persone più premiate'
-    most_nominated_films: ''
-    most_nominated_people: ''
-    media_page_description: ''
+    most_nominated_films: 'Film con più candidature'
+    most_nominated_people: 'Persone con più candidature'
+    media_page_description: 'Esplora le candidature e i vincitori per %{name} su TMDB. %{name} ha ricevuto %{nominations} e %{wins}.'
   back_options:
-    award: ''
+    award: 'Torna ai premi'
     back: Indietro
-    ceremony: ''
+    ceremony: 'Torna alla cerimonia'
     episode: Torna all'episodio
     episode_groups: Torna ai gruppi episodi
     episode_list: Torna all'elenco degli episodi
@@ -1486,11 +1486,11 @@ it-IT:
     character_search_label: Quale personaggio sta cercando?
     character_search_text: Quale personaggio vorresti trovare?
     character_to_search: Quale personaggio o titolo stai cercando?
-    character_wiki: ''
+    character_wiki: 'Scheda personaggio'
     characters: Personaggi
     check_it_out: Dai un'occhiata
-    check_out_bible: ''
-    choose_a_character: ''
+    check_out_bible: '<p>Consulta la <a target="_blank" href=''%{bible}''>guida ai contributi</a> per ulteriori informazioni su come aggiungere contenuti a The Movie Database.</p>'
+    choose_a_character: 'Scegli Un Personaggio'
     choose_a_character_info: Aggiungere un personaggio significa unire insieme l'apparizione di un attore o un'attrice che interpreta un ruolo specifico. Un esempio potrebbe essere la trilogia del Cavaliere Oscuro nella quale Christian Bale interpreta Bruce Wayne / Batman. Quelle tre apparizioni in quel ruolo equivalgono ad un personaggio.
     choose_backdrop: Scegliere il fondale
     choose_header_images: Scegliere le immagini dell'intestazione
