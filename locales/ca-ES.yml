@@ -487,7 +487,7 @@ ca-ES:
   Username: Nom d'usuari
   Value: 'Valor'
   Video?: Vídeo?
-  View: Mostra
+  View: Visualitza
   View All Backdrops: Mostra totes les imatges de fons
   View All Episode Images: Mostra tots els fotogrames de l'episodi
   View All Episodes: Mostra tots els episodis
@@ -776,7 +776,7 @@ ca-ES:
         message: "<p>Heu denegat l'accés a <strong>%{application_name}</strong>. Si és un error, o desitgeu reiniciar el procés d'autenticació, aneu a l'aplicació i torneu a demanar permís.</p>"
         name: Autenticació denegada
       invalid_request_token:
-        message: El testimoni d'accés que heu enviat no és vàlid. La majoria de les vegades, es deu al fet que el testimoni ha caducat. Proveu de crear-ne un de nou i assegureu-vos que l'heu copiat correctament. Si continueu tenint problemes, contacteu amb el desenvolupador de l'aplicació que esteu utilitzant.
+        message: El testimoni de sol·licitud que heu enviat no és vàlid. La majoria de les vegades, es deu al fet que el testimoni ha caducat. Proveu de crear-ne un de nou i assegureu-vos que l'heu copiat correctament. Si continueu tenint problemes, contacteu amb el desenvolupador de l'aplicació que esteu utilitzant.
         name: Petició de testimoni no vàlida
   attributes:
     biography: Biografia
@@ -932,7 +932,7 @@ ca-ES:
         '1':
           meaning: Per a tots els públics. No exposeu els infants a contingut potencialment nociu.
         '2':
-          meaning: No recomanat per a menors de 10. Contingut violent i llenguatge inapropiat per als infants, encara que sigui de poca intensitat.
+          meaning: No recomanat per a menors de 10. Contingut violent i llenguatge inapropiat per als infants, encara que sigui d'una intensitat menor.
         '3':
           meaning: No recomanat per a menors de 12. Les escenes poden incloure agressions físiques, ús de drogues il·legals i contingut sexual.
         '4':
@@ -1154,7 +1154,7 @@ ca-ES:
           meaning: Prohibida l'exhibició pública. Les pel·lícules qualificades com a X no són adequades per a l'exhibició pública.
       PT:
         '1':
-          meaning: Per a tots els públics (especialment pensat per a menors de 3 anys).
+          meaning: Adequat per a tots els públics (especialment pensat per a menors de 3 anys).
         '2':
           meaning: Adequat per a majors de 3 anys.
         '3':
@@ -1168,7 +1168,7 @@ ca-ES:
         '7':
           meaning: Adequat per a majors de 18 anys.
         '8':
-          meaning: Qualificació especial suplementària a la categoria d'edat M/18 denotant pornografia.
+          meaning: Designació especial que complementa la classificació M/18 i indica contingut pornogràfic.
       RU:
         '1':
           meaning: Per a tots els públics.
@@ -1190,7 +1190,7 @@ ca-ES:
         '3':
           meaning: Els infants majors de 7 anys, que han estat acompanyats per un adult, són admesos a pel·lícules que han estat aprovades per a infants a partir dels 11 anys.
         '4':
-          meaning: Els infants majors de 7 anys, acompanyats per un adult, són admesos en pel·lícules que han estat aprovades per a infants a partir dels 11 anys. Actualitzat a l'1 de març del 2017.
+          meaning: Admissió a partir dels 15 anys. Els menors d'11 anys cap amunt hi poden assistir si van acompanyats d'un adult.
       US:
         '0':
           meaning: Sense classificació.
@@ -1257,7 +1257,7 @@ ca-ES:
         '1':
           meaning: És apropiat per a totes les edats. Ha de contenir molt poca o cap violència ni contingut sexual.
         '2':
-          meaning: És apropiat per a majors de 8. Pot contenir un nivell baix de violència, llenguatge barroer i poques o cap situació sexual.
+          meaning: És apropiat per a majors de 8; pot contenir un nivell baix de violència, llenguatge barroer i poques o cap situació sexual.
         '3':
           meaning: Apropiat - apte per a majors de 13 i pot contenir violència moderada, llenguatge barroer i algunes situacions sexuals.
         '4':
@@ -1385,11 +1385,11 @@ ca-ES:
         '1':
           meaning: Adequat per a tots els públics.
         '2':
-          meaning: Supervisió parental (pot no ser apte per a menors de 10 anys, es recomana supervisió parental).
+          meaning: Adreçat a espectadors a partir de 10 anys. Es recomana la supervisió dels pares per a espectadors més joves.
         '3':
-          meaning: Supervisió parental (pot no ser apte per a menors de 12 anys, es recomana supervisió parental).
+          meaning: Adreçat a espectadors a partir de 12 anys. Es recomana la supervisió dels pares per a espectadors més joves.
         '4':
-          meaning: No apte per a menors de 16 anys, l'accés a aquests programes està blocat per una contrasenya personal.
+          meaning: Adreçat a espectadors de 16 anys o més. El contingut pot afectar negativament el desenvolupament de nens i adolescents.
         '5':
           meaning: No apte per a menors de 18.
       RU:
@@ -1509,7 +1509,7 @@ ca-ES:
     correct_errors_in_forms: Corregiu els errors en els camps del formulari.
     create_overview: Creeu una sinopsi
     create_overview_bio_help: Escriviu una biografia d'aquesta versió específica. El personatge té moltes encarnacions.
-    create_overview_help: Ajudeu-nos a completar la biografia d'aquest personatge al llarg de les pel·lícules i sèries que n'han fet.
+    create_overview_help: Ajudeu-nos a elaborar la biografia d'aquest personatge a partir de les seves aparicions en pel·lícules i sèries de televisió.
     create_overview_name_help: Canvieu només el nom del personatge si hi ha un motiu específic o per un nom comú pel qual sigui conegut.
     create_overview_note: L'actor i la seva foto de perfil no poden ser editats aquí.
     default_language_results_text: Els resultats estan predeterminats en "en-US" perquè no s'ha trobat el text cercat en la llengua seleccionada.
@@ -1651,7 +1651,7 @@ ca-ES:
     switch_mode_translate: Canvia a mode %{available_language} per a traduir.
     switch_to_edit_mode: Canvia a mode d'edició
     switch_translate_mode: Canvia a mode de traducció
-    text_for_character_card: Ara admetem personatges, cosa que permet a la comunitat de fer un seguiment de les aparicions a través de franquícies així com de sèries i pel·lícules.
+    text_for_character_card: Ara admetem personatges, cosa que permet a la comunitat de fer un seguiment de les aparicions a través de franquícies en sèries de televisió així com en pel·lícules.
     title_drag_info: Qualsevol títol que desitgeu afegir pot ser arrossegat a la barra lateral de l'esquerra.
     total_Results: Resultats totals
     total_appearance: Aparició total
@@ -1668,7 +1668,7 @@ ca-ES:
     upload_backdrop_title: Seleccioneu l'artista a qui associar aquesta imatge.
     user_added_backdrop_info: Aquestes són les fotos de fons que vau afegir al personatge. Seleccioneu les fotos amb les quals continuar.
     user_added_backdrop_label: Fotos de fons afegides per l'usuari
-    user_variant_description: Aquí hi ha algunes fotos que hem extret del personatge. Seleccioneu o afegiu una alternativa que s'hi adapti millor.
+    user_variant_description: Aquí teniu algunes fotos suggerides per al personatge. Seleccioneu-ne una o afegiu-n'hi una altra que representi millor el personatge.
     user_variant_intro: Trobeu el vostre personatge preferit de pel·lícules, sèries i més...
     validation_charactername: Cal el nom principal del personatge.
     validation_group_synopsis: Entreu una sinopsi vàlida del grup.
@@ -1910,6 +1910,14 @@ ca-ES:
       '6':
         subject: S'ha creat per error o el creador n'ha demanat l'eliminació
     why_deleting: Per què esteu eliminant aquesta entrada?
+    moderator_note:
+      add: Afegiu-hi una nota
+      heading: Una nota dels nostres moderadors
+      hint: Enviat a %{username} juntament amb el missatge que explica el motiu, traduït al seu idioma si cal.
+      label: Nota al creador (opcional)
+      no_creator: No consta cap autor per a aquesta entrada, per la qual cosa no s'enviarà cap missatge.
+      not_sent: Aquest motiu no envia cap missatge al creador.
+      original: 'Original:'
   department_credits_count:
     one: '%{department} (%{count} crèdit)'
     many: '%{department} (%{count} crèdits)'
@@ -2118,7 +2126,7 @@ ca-ES:
       reply_by: Resposta per %{username}
       reply_on_datetime: el %{date} a les %{time}
       report: Reporta
-      unhide: Mostra
+      unhide: Fes visible
       add_reply: Afegiu-hi una resposta
       hidden_reply: S'ha amagat una resposta de %{username} .
     report_violation: Reporta violació
@@ -2159,6 +2167,111 @@ ca-ES:
         other: '%{number} Respostes'
       jump_to_last: Ves al darrer missatge
       page_of: Pàgina %{current_page} de %{total_pages}
+    content_issues:
+      card:
+        by: per %{name}
+        whats_wrong: Quin problema hi ha
+        changes: Canvis
+        closes_on: Es tanca com a resolt el %{date}
+        duplicate_of: Duplicat de
+        edit: Edita
+        episode: Temporada %{season}, Episodi %{episode}
+        kinds:
+          award: Premi
+          collection: Col·lecció
+          keyword: Paraula clau
+          movie: Pel·lícula
+          person: Artista
+          production_company: Empresa
+          tv: Sèrie
+          tv_network: Cadena
+        after_fix: Un cop estigui arreglat
+        step_fixed: Resolt
+        no_details: L'informador no ha afegit cap detall.
+        not_yet: Encara no
+        step_confirmed: Confirmat
+        step_reported: Informat
+        automatically: Tancat automàticament
+        view: Visualitza
+      filters:
+        all_statuses: Tots els estats
+        all_types: Tots els tipus
+        forum_posts: Missatges al fòrum
+        other_items: D'altres
+        reported:
+          1y: El darrer any
+          30d: Els darrers 30 dies
+          90d: Els darrers 90 dies
+          all: En qualsevol moment
+          label: Notificat
+        unanswered: Encara no hi ha respostes
+        all_items: Tots els elements
+        all_languages: Totes les llengües
+      notices:
+        not_an_issue: Tancat per no ser una incidència %{by}.
+        stale: 'Tancat per inactivitat: ningú no hi ha respost des de fa %{years} anys. Responeu-hi per reobrir-lo si el problema encara persisteix.'
+        already_fixed: Tancat perquè ja s'ha resolt %{by}.
+        duplicate_of: 'Tancat com a duplicat de:'
+        fix_proposed: Marcat com a resolt. Tret que qui n'ha informat digui el contrari, es tancarà com a resolt el %{date}.
+        needs_info: S'espera més informació del seu informador.
+      summary:
+        all_newest: Mostra'ls tots, els més nous primer
+        newest: Informes més nous
+        none: No hi ha informes oberts.
+        oldest_first: Gestió de la cua, els més antics primer
+        open: Obert
+        unanswered: Encara no hi ha respostes
+      views:
+        items: Per element
+        list: Llistat
+      dialogs:
+        confirm_fix: Desitgeu tancar el vostre informe com a resolt?
+        dispute_fix: Torneu-ho a enviar als editors. Digueu què és el que encara no està bé, si podeu.
+        propose_fix: Qui ha informat del problema, o un moderador, confirma la correcció. Si ningú no respon en el termini de %{days} dies, es tanca com a resolt.
+        request_info: L'informador és notificat, i torna als editors quan responen.
+        resolve: L'informador es notificat sobre per què s'ha tancat.
+      resolutions:
+        already_fixed: Ja s'ha resolt
+        duplicate: Informe duplicat
+        fixed: Resolt
+        not_an_issue: No és una incidència
+        stale: Inactiu
+      errors:
+        action: Acció desconeguda.
+        change_url: Enllaceu el canvi a TMDB, o bé ometeu-lo.
+        closed: La incidència de contingut està tancada.
+        duplicate_of: Enllaç a la incidència de contingut que es repeteix.
+        not_marked_fixed: Ningú ho ha marcat com a resolt.
+        question: Digueu què més us cal saber.
+        resolution: Trieu per què no està resolt.
+      actions:
+        propose_fix: Marca com a corregit
+        confirm_fix: Confirmeu que s'ha resolt
+        dispute_fix: Encara no s'ha corregit
+        request_info: Demaneu-ne més informació
+        resolve: Tanca l'informe
+      fields:
+        change_link: el canvi
+        change_url: Enllaç al canvi (opcional)
+        duplicate_link: l'informe es repeteix
+        duplicate_of: Enllaç a l'informe que es repeteix
+        message: Afegiu-hi una resposta (opcional)
+        message_required: Què us cal saber?
+      items:
+        oldest: Informe més antic
+        reports:
+          one: '%{count} informe'
+          many: '%{count} informes'
+          other: '%{count} informes'
+      sorts:
+        active: Actiu recentment
+        newest: Els més nous primer
+        oldest: Els més vells primer
+      states:
+        fix_proposed: S'està esperant la confirmació
+        needs_info: Cal informació
+      types:
+        dmca_takedown_request: Retirada per la DMCA
   dmca_takedown:
     form:
       about_self:
@@ -3957,7 +4070,7 @@ ca-ES:
         confirm_collection: |-
           <p>Les col·leccions són una manera còmoda d'agrupar seqüeles a TMDB. Malgrat que sovint pugui ser controvertit, les col·leccions no es proposen ser una manera d'agrupar totes les pel·lícules d'un mateix "univers". Per a aquesta fita <a href="%{list_link}" target="_blank" rel="noopener">creeu, si us plau, una llista</a>. Per a més informació sobre llistes podeu visitar la <a href="%{docs_link}" target="_blank" rel="noopener">nostra documentació</a>.</p>
 
-          <p>Procediu, si us plau, si la col·lecció que esteu a punt de crear compleix amb aquest criteri.</p>
+          <p>Procediu, si us plau, si la col·lecció que esteu a punt de crear compleix amb aquests criteris.</p>
         confirm_video: |-
           <p>Etiquetar una pel·lícula com a vídeo ens ajuda a diferenciar tipus de contingut que no són realment pel·lícules.</p>
 
@@ -4195,7 +4308,7 @@ ca-ES:
         create_episode: Crea episodi
         episodes:
           no_records: No s'hi han afegit episodis.
-        runtime_varies_check: El valor de la durada és molt diferent de la durada de la temporada. Heu introduït la durada correcta?
+        runtime_varies_check: Aquesta durada difereix significativament de la durada habitual de la temporada. Heu introduït la durada correcta?
         screened_confirm: Si aquesta temporada ha estat exhibida en un cinema o festival de cinema, cliqueu "Sí" per a continuar.
         screened_label: Aquesta temporada s'ha exhibit al cinema?
       season_cast: Repartiment de la temporada
@@ -4549,7 +4662,7 @@ ca-ES:
     mark_all_as_read: Marca-ho tot com a llegit
     refresh: Refresca
     unread_notifications: Notificacions sense llegir
-    view: Mostra
+    view: Visualitza
     view_all: Mostra-ho tot
   number:
     currency:
@@ -4687,7 +4800,17 @@ ca-ES:
   placeholder:
     primary_character_name: Nom del personatge principal
   report:
-    details_placeholder: Entreu-hi tant com sigui possible. Proporcionar més dades a l'informe original accelerarà la sol·licitud dintre del que sigui possible.
+    details_placeholder: Entreu-hi tants detalls com sigui possible. Proporcionar més dades a l'informe original accelerarà la sol·licitud tant com es pugui.
+    duplicate_of: Enllaç a l'entrada duplicada
+    errors:
+      duplicate_same: Aquesta és l'entrada de la que en feu l'informe. Heu d'enllaçar la duplicada.
+      item: Això no es pot notificar.
+      duplicate_missing: Enllaç a l'entrada duplicada.
+      duplicate_unknown: Això no és cap enllaç a una pel·lícula, sèrie, artista o qualsevol altre entrada a TMDB.
+      language: Trieu l'idioma de què es tracta.
+      type: Trieu la mena de problema.
+    duplicate_placeholder: https://www.themoviedb.org/movie/550
+    private_note: Només vós veureu aquest informe, juntament amb els moderadors.
   reset_password_text: Introduïu el nom d'usuari per a iniciar el procediment de restabliment de contrasenya.
   sample:
   search:

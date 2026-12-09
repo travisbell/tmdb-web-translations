@@ -205,7 +205,7 @@ it-IT:
   Footnotes: Note a piè di pagina
   Formatting Help: Aiuto per la formattazione
   Forum: Forum
-  Forums: Forums
+  Forums: Forum
   Full Cast & Crew: Cast e troupe al completo
   Full Character List: 'Lista di tutti i personaggi'
   Full Leaderboard: Classifica completa
@@ -776,7 +776,7 @@ it-IT:
         message: "<p>Hai negato l'accesso a <strong>%{application_name}</strong>. Se è un errore, o vorresti rieseguire l'autenticazione, ritorna all'applicazione e riesegui l'accesso. </p>"
         name: Autenticazione negata
       invalid_request_token:
-        message: Il token di accesso fornito non è valido. Prova a crearne uno nuovo e assicurati di copiarlo correttamente. Se continui ad avere problemi, contatta lo sviluppatore dell'applicazione che stai usando.
+        message: Il token di richiesta inviato non è valido. Generalmente accade perché il token è scaduto. Si consiglia di generarne uno nuovo, verificando di averlo copiato correttamente. Qualora il problema dovesse persistere, contattare lo sviluppatore dell'applicazione in uso.
         name: Token di richiesta non valido
   attributes:
     biography: Biografia
@@ -840,7 +840,7 @@ it-IT:
       overview: 'Descrizione'
     new_award:
       award_details: 'Dettagli del premio'
-      click_next: 'Questa procedura guidata ti aiuterà a creare un premio in tre passaggi. Per iniziare, fai clic su Avanti.'
+      click_next: 'Questa procedura guidata in tre passaggi ti guiderà durante il processo di creazione. Per iniziare, fai clic su Avanti.'
       getting_started: 'Per iniziare'
       header_1: 'Nuovo premio'
       header_2: 'Aggiungi un nuovo premio'
@@ -873,13 +873,13 @@ it-IT:
       other: Vittorie
     most_awarded_films: 'Film più premiato'
     most_awarded_people: 'Persone più premiate'
-    most_nominated_films: ''
-    most_nominated_people: ''
-    media_page_description: ''
+    most_nominated_films: 'Film con più candidature'
+    most_nominated_people: 'Persone con più candidature'
+    media_page_description: 'Esplora le candidature e i vincitori per %{name} su TMDB. %{name} ha ricevuto %{nominations} e %{wins}.'
   back_options:
-    award: ''
+    award: 'Torna ai premi'
     back: Indietro
-    ceremony: ''
+    ceremony: 'Torna alla cerimonia'
     episode: Torna all'episodio
     episode_groups: Torna ai gruppi episodi
     episode_list: Torna all'elenco degli episodi
@@ -1486,24 +1486,24 @@ it-IT:
     character_search_label: Quale personaggio sta cercando?
     character_search_text: Quale personaggio vorresti trovare?
     character_to_search: Quale personaggio o titolo stai cercando?
-    character_wiki: ''
+    character_wiki: 'Scheda personaggio'
     characters: Personaggi
     check_it_out: Dai un'occhiata
-    check_out_bible: ''
-    choose_a_character: ''
+    check_out_bible: '<p>Consulta la <a target="_blank" href=''%{bible}''>guida ai contributi</a> per ulteriori informazioni su come aggiungere contenuti a The Movie Database.</p>'
+    choose_a_character: 'Scegli un personaggio'
     choose_a_character_info: Aggiungere un personaggio significa unire insieme l'apparizione di un attore o un'attrice che interpreta un ruolo specifico. Un esempio potrebbe essere la trilogia del Cavaliere Oscuro nella quale Christian Bale interpreta Bruce Wayne / Batman. Quelle tre apparizioni in quel ruolo equivalgono ad un personaggio.
     choose_backdrop: Scegliere il fondale
     choose_header_images: Scegliere le immagini dell'intestazione
     choose_reason: Devi scegliere una motivazione.
-    community: ''
-    confirm_buffer_time: ''
-    confirmation: ''
+    community: 'COMMUNITY'
+    confirm_buffer_time: 'Conferma se hai bisogno di altro tempo per continuare a modificare.'
+    confirmation: 'Conferma'
     continue: Continua
     contribute: Contribuisci al nostro database
-    correct_errors_in_forms: ''
+    correct_errors_in_forms: 'Correggi gli errori nei campi del modulo.'
     create_overview: Creare una panoramica
-    create_overview_bio_help: ''
-    create_overview_help: ''
+    create_overview_bio_help: 'Scrivi una biografia per questa versione specifica del personaggio, poiché ne esistono diverse incarnazioni.'
+    create_overview_help: 'Aiutaci a scrivere la biografia di questo personaggio in base alle sue apparizioni in film e serie TV.'
     create_overview_name_help: Per favore cambia il nome del personaggio solo se presente una specifica ragione oppure con un nome comune con cui son conosciuti.
     create_overview_note: Gli attori e le loro foto in primo piano non possono essere modificati qui.
     default_language_results_text: I risultati sono impostati su "en-US" poiché non è stata trovata alcuna corrispondenza per il testo ricercato nella lingua selezionata!
@@ -1513,65 +1513,65 @@ it-IT:
     delete_group_check: Sei sicuro di voler eliminare questo gruppo
     do_you_want_continue: Vuoi continuare?
     done_editing: Hai terminato le modifiche?
-    drag_title: ''
+    drag_title: 'Trascina il titolo per un nuovo gruppo'
     edit_groups: Modifica Gruppi
-    edit_groups_description: ''
+    edit_groups_description: 'Qui sotto trovi il modello per le pagine dei personaggi. Compilalo aggiungendo i nomi dei gruppi, la sinossi e le immagini per completare la pagina.'
     edit_header_images: Modifica delle immagini dell'intestazione
     edit_label: modifica
     edit_mode: Sei in modalità Modifica
     edit_translate: Editing e traduzione
-    edit_translating: ''
-    editing_character_name_uv: ''
-    enter: ''
-    enter_character_name: ''
-    enter_character_synopsis: ''
-    enter_group_synopsis: ''
-    enter_text_search: ''
-    enter_valid_translation: ''
-    era: ''
-    error_while_submitting: ''
-    failed_draft: ''
-    filter_subscribed_services: ''
-    find_character: ''
-    find_character_note: ''
-    finished_selections: ''
+    edit_translating: 'Modifica e Traduzione'
+    editing_character_name_uv: '<h3>Ciao <strong>%{user}</strong>!</h3> Sembra che tu stia creando un personaggio con un nome suggerito. Vuoi continuare?'
+    enter: 'Inserisci'
+    enter_character_name: 'Inserisci il nome del personaggio'
+    enter_character_synopsis: 'Inserisci la sinossi del personaggio'
+    enter_group_synopsis: 'Inserisci la sinossi del gruppo'
+    enter_text_search: 'Inserisci un termine di ricerca.'
+    enter_valid_translation: 'Inserisci una traduzione valida.'
+    era: 'Era'
+    error_while_submitting: 'Errore durante l''invio'
+    failed_draft: 'Impossibile recuperare la bozza.'
+    filter_subscribed_services: 'Filtra per i tuoi servizi in abbonamento.'
+    find_character: 'Quali personaggi o titoli vorresti trovare?'
+    find_character_note: 'Trova i tuoi personaggi preferiti, i titoli e molto altro'
+    finished_selections: 'Hai terminato le tue scelte?'
     found_everything: Hai trovato tutto?
-    frequent_translations: ''
+    frequent_translations: 'Traduzioni frequenti'
     group_name: Nome del gruppo
-    group_name_already_exists: ''
-    group_name_required: ''
-    groups_minimum_appearance_msg: ''
+    group_name_already_exists: 'Esiste già un gruppo con questi elementi. Vuoi creare un altro gruppo?'
+    group_name_required: 'È richiesto un nome per il gruppo.'
+    groups_minimum_appearance_msg: 'Un gruppo deve avere almeno un''apparizione. Aggiungi un''apparizione.'
     groups_not_present: Non sono presenti gruppi per il personaggio.
     headshot: Foto in primo piano
     headshot_window_title: Cambia la foto in primo piano del personaggio
     help_our_mods: Aiuta i nostri moderatori
-    help_our_mods_info: ''
+    help_our_mods_info: 'Parlaci del personaggio! Questo è uno spazio riservato, visibile solo a te e al team di moderazione. Tutte le informazioni che fornirai sul personaggio e sulle motivazioni che ti hanno spinto a crearlo saranno utili durante la revisione della tua pagina.'
     icon: Icona
-    image_change_1: ''
-    image_media_association: ''
+    image_change_1: 'Questa immagine è associata a una scheda multimediale del gruppo selezionato. Se procedi, cambieranno anche le associazioni alle persone dei contenuti multimediali collegati.'
+    image_media_association: 'Questa immagine è associata a una scheda multimediale. Se procedi, cambieranno anche le associazioni alle persone dei contenuti multimediali collegati.'
     in_translate_mode: Sei in modalità Traduzione
     inline_edit_original_name: Nome originale
     join_community_tmdb: Unisciti alla nostra community per contribuire a The Movie DB.
     launch_label: avvia
     lock_existing_appearances: Blocca le apparizioni esistenti
     log_tv_movies_watch: Registra le serie TV ed i film che guardi
-    master_group_limit_error: ''
-    media: ''
-    media_association: ''
-    media_character_id: ''
-    media_type: ''
+    master_group_limit_error: 'Spiacenti, hai raggiunto il limite massimo di gruppi supportati.'
+    media: 'Media'
+    media_association: 'Questo contenuto multimediale è associato a una scheda immagine del gruppo selezionato. Se procedi, cambieranno anche le associazioni alle persone dell''immagine collegata.'
+    media_character_id: 'ID Media Personaggio'
+    media_type: 'Tipo di media'
     media_types:
-      character: ''
-      movie_character_name: ''
-      tv_character_name: ''
+      character: 'Personaggio'
+      movie_character_name: 'Nomi dei personaggi del film'
+      tv_character_name: 'Nomi di personaggi televisivi'
       tv_show: Serie TV
     movie_titles: Titoli film
     name: Nome
-    navigate_to_dashboard: ''
-    navigate_to_master: ''
+    navigate_to_dashboard: 'Vai alla mia dashboard'
+    navigate_to_master: 'Vai alla pagina principale'
     need_help: Hai bisogno di aiuto?
-    new_to_tmdb: ''
-    next: ''
+    new_to_tmdb: 'Nuovo su TMDB'
+    next: 'Avanti'
     next_edit_groups: 'Successivo: modifica gruppi'
     next_launch_page: 'Successivo: pubblica la pagina'
     next_nav_label: Successivo

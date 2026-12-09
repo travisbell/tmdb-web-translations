@@ -128,7 +128,7 @@ de-DE:
   Currently Airing TV Shows: Momentan ausgestrahlte Serien
   Currently on page: Seite
   DMCA Policy: DMCA-Richtlinie
-  DMCA Takedown Request: Urheberrechtsverletzung
+  DMCA Takedown Request: DMCA Takedown-Anfrage
   Date: Datum
   Date Added: Hinzugefügt am
   Day of Death: Todestag
@@ -440,7 +440,7 @@ de-DE:
   TV: Fernsehen
   TV Network: Sendergruppe
   TV Recommendations: Serienempfehlungen
-  TV Show: Fernsehserie
+  TV Show: Serie
   TV Show Data: Zur Serie
   TV Show Results: Ergebnisse (Serien)
   TV Show Status: Status
@@ -550,7 +550,7 @@ de-DE:
         public: "%{username}'s letzte Aktivitäten"
       table:
         action: Aktion
-        edit: Änderung
+        edit: Bearbeiten
         key: Art
         language_abbreviation: Sprache
     average_movie_score: Durchschnittliche<br>Filmbewertung
@@ -1898,6 +1898,14 @@ de-DE:
       '6':
         subject: Er wurde versehentlich erstellt oder der Ersteller hat um Löschung gebeten.
     why_deleting: Warum löschst du diesen Eintrag?
+    moderator_note:
+      add: Anmerkung hinzufügen
+      heading: Eine Anmerkung von unseren Moderatoren
+      hint: Wird an %{username} gesendet, zusammen mit der Begründung, bei Bedarf in die jeweilige Sprache übersetzt.
+      label: Anmerkung an den Ersteller (optional)
+      no_creator: Es ist kein Ersteller für diesen Eintrag verzeichnet, daher wird keine Nachricht versendet.
+      not_sent: Dieser Grund sendet dem Ersteller keine Nachricht.
+      original: 'Original:'
   department_credits_count:
     one: '%{department} (%{count} Eintrag)'
     other: '%{department} (%{count} Einträge)'
@@ -2029,7 +2037,7 @@ de-DE:
     categories:
       categories: Kategorien
       discuss:
-        content_issues: Inhaltsfehler
+        content_issues: Inhaltsprobleme
         discuss: Diskussionen
         general: Allgemein
         website_support: Support
@@ -2037,7 +2045,7 @@ de-DE:
         api_requests: API-Anfragen
         api_requests_(professional): API-Anfragen (Fortgeschrittene)
         api_support: API-Support
-        content_issues: Inhaltsfehler
+        content_issues: Inhaltsprobleme
         general: Allgemein
         general_chat: Allgemeine Themen
         moderator_talk: Moderatorenbereich
@@ -2143,6 +2151,110 @@ de-DE:
         other: '%{number} Antworten'
       jump_to_last: Zum letzten Beitrag springen
       page_of: Seite %{current_page} von %{total_pages}
+    content_issues:
+      actions:
+        confirm_fix: Korrektur bestätigen
+        dispute_fix: Noch nicht behoben
+        propose_fix: Als behoben markieren
+        request_info: Weitere Informationen anfordern
+        resolve: Fehlermeldung schließen
+      card:
+        after_fix: Sobald es behoben ist
+        automatically: Automatisch geschlossen
+        by: von %{name}
+        changes: Änderungen
+        closes_on: Wird am %{date} als behoben geschlossen
+        duplicate_of: Duplikat von
+        edit: Bearbeiten
+        episode: Staffel %{season}, Folge %{episode}
+        kinds:
+          award: Preis
+          collection: Sammlung
+          keyword: Schlüsselwort
+          movie: Film
+          person: Person
+          production_company: Firma
+          tv: Serie
+          tv_network: Sender
+        no_details: Der Melder hat keine Details hinzugefügt.
+        not_yet: Noch nicht
+        step_confirmed: Bestätigt
+        step_fixed: Behoben
+        step_reported: Gemeldet
+        view: Ansehen
+        whats_wrong: Was ist falsch
+      dialogs:
+        confirm_fix: Deine Meldung als behoben schließen?
+        dispute_fix: Schicke es an die Bearbeiter zurück. Sag, falls möglich, was noch nicht stimmt.
+        propose_fix: Der Melder oder ein Moderator bestätigt die Behebung. Wenn innerhalb von %{days} Tagen niemand antwortet, wird die Meldung als behoben geschlossen.
+        request_info: Der zuständige Melder wird benachrichtigt und sobald er antwort, geht es zurück an die Bearbeiter.
+        resolve: Der Melder wird benachricht warum es geschlossen wurde.
+      errors:
+        action: Unbekannte Aktion.
+        change_url: Link zur Änderung auf TMDB angeben oder weglassen.
+        closed: Das Inhaltsproblem ist geschlossen.
+        duplicate_of: Link zum Inhaltsproblem, das es wiederholt.
+        not_marked_fixed: Niemand hat es als behoben markiert.
+        question: Sag, was du noch wissen musst.
+        resolution: Wähle aus, warum es geschlossen ist.
+      fields:
+        change_link: die Änderung
+        change_url: Link zur Änderung (optional)
+        duplicate_link: die Meldung, die sie wiederholt
+        duplicate_of: Link zur Meldung, die sie wiederholt
+        message: Nachricht hinzufügen (optional)
+        message_required: Was musst du wissen?
+      filters:
+        all_items: Alle Einträge
+        all_languages: Alle Sprachen
+        all_statuses: Alle Status
+        all_types: Alle Typen
+        forum_posts: Forumsbeiträge
+        other_items: Andere
+        reported:
+          1y: Letztes Jahr
+          30d: Letzte 30 Tage
+          90d: Letzte 90 Tage
+          all: Jederzeit
+          label: Gemeldet
+        unanswered: Noch keine Antworten
+      items:
+        oldest: Älteste Meldung
+        reports:
+          one: '%{count} Meldung'
+          other: '%{count} Meldungen'
+      notices:
+        already_fixed: Schon als behoben geschlossen %{by}.
+        duplicate_of: 'Geschlossen als Duplikat von:'
+        fix_proposed: Als behoben markiert. Sofern der Melder nicht widerspricht, wird der Vorgang am %{date} als behoben geschlossen.
+        needs_info: Wartet auf weitere Informationen von seinem Melder.
+        not_an_issue: Geschlossen als kein Problem %{by}.
+        stale: 'Als veraltet geschlossen: Es gab seit %{years} Jahren keine Antwort mehr darauf. Antworte, um das Thema wieder zu öffnen, falls es weiterhin ein Problem darstellt.'
+      resolutions:
+        already_fixed: Schon behoben
+        duplicate: Duplizierte Meldung
+        fixed: Behoben
+        not_an_issue: Kein Problem
+        stale: Veraltet
+      sorts:
+        active: Kürzlich aktiv
+        newest: Neueste zuerst
+        oldest: Älteste zuerst
+      states:
+        fix_proposed: Wartet auf Bestätigung
+        needs_info: Info erforderlich
+      summary:
+        all_newest: Alle anzeigen, neueste zuerst
+        newest: Neueste Meldungen
+        none: Es gibt keine offenen Meldungen.
+        oldest_first: Die Warteschlange abarbeiten, älteste zuerst
+        open: Offen
+        unanswered: Noch keine Antworten
+      types:
+        dmca_takedown_request: DMCA Takedown
+      views:
+        items: Nach Eintrag
+        list: Liste
   dmca_takedown:
     form:
       about_self:
