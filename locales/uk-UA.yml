@@ -1670,7 +1670,7 @@ uk-UA:
     user_added_backdrop_info: Ось фонові світлини, додані вами для персонажа. Будь ласка, виберіть світлини, з якими ви хочете продовжити роботу.
     user_added_backdrop_label: Користувач додав фонові світлини
     user_variant_description: Ось кілька запропонованих фото для персонажа. Виберіть одне або додайте інше, яке краще представляє персонажа.
-    user_variant_intro: Знаходьте своїх улюблених персонажів із фільмів, серіалів тощо
+    user_variant_intro: Знайдіть свого улюбленого персонажа серед фільмів, телешоу та іншого ...
     validation_charactername: Основне ім'я персонажа обов'язкове.
     validation_group_synopsis: Введіть коректний короткий опис групи.
     validation_grpname: Будь ласка, введіть коректну назву групи.
@@ -2129,6 +2129,7 @@ uk-UA:
       report: Поскаржитися
       unhide: Показати приховані
       add_reply: Додати відповідь
+      hidden_reply: Відповідь користувача %{username} приховано.
     report_violation: Повідомити про порушення
     search:
       advanced_search: Розширений пошук
@@ -2155,6 +2156,123 @@ uk-UA:
       stopped_watching: Ви більше не стежите за обговоренням
       subscribed: Ви підписалися на обговорення
       unsubscribed: Ви відписалися від обговорення
+      watching: Стежить
+    content_issues:
+      actions:
+        confirm_fix: Підтвердити виправлення
+        propose_fix: Позначити як виправлене
+        request_info: Запитати додаткову інформацію
+        dispute_fix: Ще не виправлено
+        resolve: Закрити звіт
+      card:
+        after_fix: Коли буде виправлено
+        by: від %{name}
+        changes: Зміни
+        duplicate_of: Дублікат
+        episode: Сезон %{season}, серія %{episode}
+        kinds:
+          award: Нагорода
+          keyword: Ключове слово
+          person: Особа
+          production_company: Компанія
+          collection: Колекція
+          movie: Фільм
+          tv: Серіал
+          tv_network: Мережа
+        no_details: Автор звіту не додав жодних деталей.
+        step_confirmed: Підтверджено
+        whats_wrong: Що не так
+        automatically: Закрито автоматично
+        closes_on: Буде закрито як виправлене %{date}
+        edit: Редагувати
+        not_yet: Ще ні
+        step_fixed: Виправлено
+        step_reported: Повідомлено
+        view: Переглянути
+      notices:
+        fix_proposed: Позначено як виправлене. Якщо автор звіту не скаже, що це не так, звіт закриється як виправлений %{date}.
+        not_an_issue: Закрито як не проблему %{by}.
+        stale: 'Закрито як застаріле: ніхто не відповідав на цей звіт протягом %{years} років. Відповідайте, щоб відкрити його знову, якщо проблема досі актуальна.'
+        duplicate_of: 'Закрито як дублікат:'
+        needs_info: Очікується додаткова інформація від автора звіту.
+        already_fixed: Закрито як уже виправлене %{by}.
+      resolutions:
+        duplicate: Дублікат звіту
+        fixed: Виправлено
+        already_fixed: Вже виправлено
+        not_an_issue: Не проблема
+        stale: Застаріле
+      sorts:
+        newest: Спочатку найновіші
+        active: Нещодавно активні
+        oldest: Спочатку найдавніші
+      states:
+        fix_proposed: Очікує підтвердження
+        needs_info: Потрібна інформація
+      summary:
+        none: Відкритих звітів немає.
+        open: Відкриті
+        all_newest: Дивитися всі, спочатку найновіші
+        newest: Найновіші звіти
+        oldest_first: Опрацьовуйте чергу, спочатку найдавніші
+        unanswered: Відповідей ще немає
+      views:
+        items: За елементом
+        list: Список
+      types:
+        dmca_takedown_request: Видалення за DMCA
+      dialogs:
+        confirm_fix: Закрити ваш звіт як виправлений?
+        dispute_fix: Поверніть це редакторам. Якщо можете, вкажіть, що досі не так.
+        request_info: Автора звіту буде сповіщено, і звіт повернеться редакторам, щойно він відповість.
+        propose_fix: Виправлення підтверджує автор звіту або модератор. Якщо ніхто не відповість протягом %{days} днів, звіт закриється як виправлений.
+        resolve: Автора звіту буде сповіщено про причину закриття.
+      errors:
+        action: Невідома дія.
+        closed: Проблему з вмістом закрито.
+        duplicate_of: Посилання на проблему з вмістом, яку ця повторює.
+        question: Вкажіть, що ще вам потрібно знати.
+        change_url: Посилання на зміну на TMDB або залиште поле порожнім.
+        not_marked_fixed: Ніхто не позначив це як виправлене.
+        resolution: Виберіть причину закриття.
+      fields:
+        change_link: зміну
+        duplicate_link: звіт, який вона повторює
+        message_required: Що вам потрібно знати?
+        change_url: Посилання на зміну (необов'язково)
+        duplicate_of: Посилання на звіт, який вона повторює
+        message: Додати відповідь (необов'язково)
+      filters:
+        all_languages: Усі мови
+        all_types: Усі типи
+        forum_posts: Дописи форуму
+        reported:
+          1y: Минулий рік
+          90d: Останні 90 днів
+          30d: Останні 30 днів
+          all: Будь-коли
+          label: Повідомлено
+        unanswered: Відповідей ще немає
+        all_items: Усі елементи
+        all_statuses: Усі статуси
+        other_items: Інше
+      items:
+        oldest: Найдавніший звіт
+        reports:
+          one: '%{count} звіт'
+          few: '%{count} звіти'
+          many: '%{count} звітів'
+    admin_actions: Дії адміністратора
+    remove_user:
+      title: Вилучити користувача
+      confirm: Вилучити <strong>%{username}</strong> з цього обговорення? Користувача буде відписано, і він більше не отримуватиме сповіщень.
+    replies:
+      page_of: Сторінка %{current_page} з %{total_pages}
+      count:
+        one: '%{number} відповідь'
+        few: '%{number} відповіді'
+        many: '%{number} відповідей'
+      jump_to_last: Перейти до останнього допису
   dmca_takedown:
     form:
       about_self:
@@ -2213,7 +2331,13 @@ uk-UA:
     choose_image: Вибрати зображення
     delete_list: Видалити список
     edit_list: Редагувати список
-    contributor_notes: ''
+    contributor_notes: 'Ви можете запрошувати інші акаунти як до публічних, так і до приватних списків.
+
+      Співавтори можуть лише додавати й видаляти елементи та оновлювати коментарі.
+
+      Щоб запросити нового співавтора, надішліть посилання-запрошення електронною поштою або в месенджері.
+
+      Щоб прийняти запрошення, співавтори повинні мати акаунт на TMDB.'
     contributors: 'Співавтори'
     create_invite_link: 'Створити посилання-запрошення'
     edit_invite_link: 'Редагувати посилання-запрошення'
@@ -2375,13 +2499,13 @@ uk-UA:
       not_an_integer: має бути ціле число
       odd: має бути непарним
       other_than:
-        one: ''
-        few: ''
-        many: ''
+        one: має бути іншим, ніж %{count}
+        few: має бути іншим, ніж %{count}
+        many: має бути іншим, ніж %{count}
       present: має бути пустим
       required: повинен існувати
-      series_status_invalid_to_create_season: новий сезон не може бути додано, бо шоу має статус «Скасовано» або «Завершено».
-      suspected_tv_series: підозрюється, що цей серіал або мінісеріал уже є. Якщо ви переконані, що немає, то можете додавати дані, але якщо це не так, їх буде видалено
+      series_status_invalid_to_create_season: має статус «Скасовано» або «Завершено», тому нові сезони створювати не можна.
+      suspected_tv_series: Схоже, це наявний серіал або мінісеріал. Ви все одно можете додати цей елемент, якщо впевнені, але його буде видалено, якщо він уже є в нашому розділі серіалів.
       taken: вже прийнято
       too_long:
         one: занадто довге (максимум %{count} символ)
@@ -2399,7 +2523,7 @@ uk-UA:
       duplicate_review: 'Рецензія вже існує'
     movie:
       duplicate_cast: Ця персона вже додана як член акторського складу.
-    nesting: ''
+    nesting: 'має неприпустиме вкладення'
     tv:
       create_season_locked: 'Додавання нового сезону для цього серіалу заблоковано.'
       duplicate_created_by: Ця персона вже додана як творець.
@@ -2412,7 +2536,7 @@ uk-UA:
       duplicate_season_episode_crew_member: Ця персона вже додана як %{job_name} до одного з епізодів цього сезону. Титри знімальної групи потрібно додавати або до сезону, або до епізоду, але не до обох.
       missing_credit: Титр, який ви намагалися відредагувати, не існує.
       missing_person: Введену персону не вдалося знайти.
-    wrong_count: ''
+    wrong_count: 'має неправильну довжину (має містити %{count} елементів)'
   failed_email: 'Не вдалося надіслати ваш лист.'
   failed_generic: 'Виникла проблема.'
   failed_report: 'Виникла проблема з поданням скарги.'
@@ -2431,7 +2555,7 @@ uk-UA:
     min: Фільтрувати за датою виходу (мін.)
   flash:
     email_verified:
-      message: Ваша електронна пошта успішно перевірена. Ви можете продовжити реєстрацію.
+      message: Вашу електронну пошту успішно підтверджено. Тепер ви можете увійти.
       title: Електронна пошта підтверджена
     invalid_password_code:
       message: Код скидання пароля недійсний.
@@ -2831,15 +2955,15 @@ uk-UA:
     Creature Effects Technical Director: Технічний директор Creature Effects
     Creature Technical Director: Технічний директор створінь
     Crowd Assistant Director: Асистент режисера з питань натовпу
-    Cyber Scanning Supervisor: ''
-    Dailies Manager: ''
-    Dailies Operator: ''
-    Dailies Technician: ''
+    Cyber Scanning Supervisor: 'Керівник кіберсканування'
+    Dailies Manager: 'Менеджер щоденного матеріалу'
+    Dailies Operator: 'Оператор щоденного матеріалу'
+    Dailies Technician: 'Технік щоденного матеріалу'
     Daily Electrics: Щоденний електрик
     Daily Grip: Щоденний механік
     Daily Makeup & Hair: Щоденні грим і зачіски
     Daily Wardrobe: Щоденний гардероб
-    Data Management Technician: ''
+    Data Management Technician: 'Технік з керування даними'
     Data Wrangler: Зберігач даних
     Decorator: Художник-декоратор
     Delegated Producer: Делегований продюсер
@@ -2850,15 +2974,15 @@ uk-UA:
     Dialogue: Діалог
     Dialogue Coach: Тренер діалогів
     Dialogue Editor: Монтажер діалогів
-    Digital Color Timer: ''
+    Digital Color Timer: 'Цифровий колорист'
     Digital Colorist: Цифровий колорист
     Digital Compositor: Структурувальник оцифровки
-    Digital Conform Editor: ''
+    Digital Conform Editor: 'Монтажер цифрового конформу'
     Digital Effects Producer: Продюсер цифрових ефектів
     Digital Effects Supervisor: Відповідальний за цифрові ефекти
     Digital Film Recording: Оцифрування плівки
     Digital Foley Artist: Звукоімітатор оцифровки
-    Digital Imaging Technician: ''
+    Digital Imaging Technician: 'Технік цифрових зображень'
     Digital Intermediate: Проміжна оцифровка
     Digital Intermediate Assistant: Помічник із проміжної оцифровки
     Digital Intermediate Colorist: Колорист проміжної оцифровки
@@ -2880,7 +3004,7 @@ uk-UA:
     Dramaturgy: Драматургія
     Draughtsman: Кресляр
     Dresser: Одягальник
-    Dressing Prop: ''
+    Dressing Prop: 'Декораційний реквізит'
     Driver: Водій
     Drone Cinematographer: Кінооператор дрона
     Drone Operator: Оператор дрона
@@ -2915,10 +3039,10 @@ uk-UA:
     Extras Dresser: Одягальник масовки
     Extras Makeup Artist: Гример масовки
     Facial Setup Artist: Художник з корегування облич
-    Feature Finishing Producer: ''
+    Feature Finishing Producer: 'Продюсер фінальної обробки фільму'
     Field Director: Польовий режисер
     Fight Choreographer: Постановник боїв
-    File Footage: ''
+    File Footage: 'Архівні кадри'
     Film Processor: Обробник плівки
     Finance: Фінанси
     Finishing Producer: Кінцевий продюсер
@@ -2930,7 +3054,7 @@ uk-UA:
     First Assistant Art Direction: Перший помічник художнього керівника
     First Assistant Camera: Перший асистент камери
     First Assistant Director: Перший помічник режисера
-    First Assistant Director (Prep): ''
+    First Assistant Director (Prep): 'Перший помічник режисера (підготовка)'
     First Assistant Director Trainee: Перший помічник режисера-стажиста
     First Assistant Editor: Перший помічник монтажера
     First Assistant Hairstylist: Перший помічник стиліста зачісок
@@ -2939,9 +3063,9 @@ uk-UA:
     First Assistant Production Coordinator: Перший помічник координатора виробництва
     First Assistant Property Master: Перший помічник майстра реквізиту
     First Assistant Sound Editor: Перший помічник звукомонтажера
-    First Company Grip: ''
+    First Company Grip: 'Старший грип знімальної групи'
     Fix Animator: Аніматор кінцевої обробки
-    Floor Runner: ''
+    Floor Runner: 'Асистент на знімальному майданчику'
     Focus Puller: Фокусувальник
     Foley: Шумові ефекти
     Foley Artist: Звукоімітатор
@@ -2960,7 +3084,7 @@ uk-UA:
     Graphic Novel Illustrator: Ілюстратор графічного роману
     Greensman: Ґрінсмен
     Grip: Механік
-    Grip Production Assistant: ''
+    Grip Production Assistant: 'Асистент виробництва (грип)'
     Gun Wrangler: Доглядач вогнепальної зброї
     Hair Assistant: Помічник перукаря
     Hair Department Head: Голова відділу зачісок
@@ -2987,36 +3111,36 @@ uk-UA:
     I/O Manager: Менеджер з увімкнення/вимкнення
     I/O Supervisor: Відповідальний за ввімкнення/вимкнення
     Idea: Ідея
-    Imaging Science: ''
+    Imaging Science: 'Наука про зображення'
     In Memory Of: У пам’ять про
     Information Systems Manager: Менеджер з інформаційних систем
-    Insert Unit Director: ''
-    Insert Unit First Assistant Director: ''
-    Insert Unit Location Manager: ''
+    Insert Unit Director: 'Режисер дозйомок'
+    Insert Unit First Assistant Director: 'Перший помічник режисера дозйомок'
+    Insert Unit Location Manager: 'Менеджер локацій дозйомок'
     Interactive Manager: Інтерактивний менеджер
     Interior Designer: Дизайнер інтер’єру
     Intern: Практикант
     Jimmy Jib Operator: Оператор крана-стріли
-    Joint ADR Mixer: ''
+    Joint ADR Mixer: 'Звукооператор ADR'
     Junior Story Editor: 'Молодший редактор історії'
     Key Accountant: Старший бухгалтер
     Key Animation: Ключовий аніматор
-    Key Art Production Assistant: ''
+    Key Art Production Assistant: 'Асистент виробництва ключового арту'
     Key Carpenter: Старший тесляр
     Key Construction Grip: Старший механік конструкцій
     Key Costumer: Ключовий костюмер
     Key Dresser: Ключовий одягальник
     Key Grip: Старший механік
-    Key Grip Production Assistant: ''
+    Key Grip Production Assistant: 'Асистент виробництва (головний грип)'
     Key Hair Stylist: Ключовий стиліст зачісок
     Key Hairdresser: Ключовий перукар
     Key Makeup Artist: Ключовий гример
     Key Production Assistant: Ключовий помічник з виробництва
-    Key Rigging Grip: ''
+    Key Rigging Grip: 'Старший грип з оснащення'
     Key Scenic Artist: Ключовий сценограф
     Key Set Costumer: Ключовий костюмер на зйомках
     Key Set Painter: Ключовий художник декорацій
-    Key Set Production Assistant: ''
+    Key Set Production Assistant: 'Головний асистент виробництва на майданчику'
     Key Special Effects: Ключовий фахівець зі спецефектів
     Keyboard Programmer: Програміст синтезатора
     Layout: Компонування
@@ -3030,7 +3154,7 @@ uk-UA:
     Lead Set Dresser: Провідний декоратор
     Leadman: Ведучий
     Legal Services: Юридичні послуги
-    Libra Head Technician: ''
+    Libra Head Technician: 'Технік голівки Libra'
     Lighting Artist: Художник з освітлення
     Lighting Camera: Освітлювальна апаратура
     Lighting Coordinator: Координатор освітлення
@@ -3045,17 +3169,17 @@ uk-UA:
     Loader: Вантажник
     Local Casting: Місцевий підбір акторів
     Locale Casting Director: Місцевий директор кастингу
-    Location Assistant: ''
+    Location Assistant: 'Асистент з локацій'
     Location Casting: Підбір локацій
     Location Coordinator: Координатор локацій
     Location Manager: Менеджер з локацій
-    Location Production Assistant: ''
+    Location Production Assistant: 'Асистент виробництва на локації'
     Location Scout: Розвідник локацій
-    Location Sound Assistant: ''
-    Location Sound Mixer: ''
-    Location Sound Recordist: ''
+    Location Sound Assistant: 'Асистент звукооператора на локації'
+    Location Sound Mixer: 'Звукооператор на локації'
+    Location Sound Recordist: 'Звукозаписувач на локації'
     Logistics Coordinator: 'Координатор логістики'
-    Loop Group Coordinator: ''
+    Loop Group Coordinator: 'Координатор групи озвучення'
     Lyricist: Автор текстів пісень
     Machinist: Машиніст
     Main Title Designer: Дизайнер заголовних титрів
@@ -3074,9 +3198,9 @@ uk-UA:
     Marine Pilot: Морський лоцман
     Martial Arts Choreographer: Хореограф бойових мистецтв
     Master Lighting Artist: Майстер з освітлення
-    Master at Arms: ''
-    Matchmove Supervisor: ''
-    Matte Painter: ''
+    Master at Arms: 'Головний зброяр'
+    Matchmove Supervisor: 'Керівник матчмуву'
+    Matte Painter: 'Художник фонів'
     Mechanical & Creature Designer: Дизайнер механізмів і створінь
     Mechanical Designer: Дизайнер механізмів
     Medical Consultant: Медичний консультант
@@ -3096,8 +3220,8 @@ uk-UA:
     Music Editor: Монтажер музики
     Music Producer: Музичний продюсер
     Music Programmer: Музичний програміст
-    Music Score Producer: ''
-    Music Sound Design and Processing: ''
+    Music Score Producer: 'Продюсер музичного супроводу'
+    Music Sound Design and Processing: 'Звуковий дизайн і обробка музики'
     Music Supervision Assistant: Помічник відповідального за музику
     Music Supervisor: Відповідальний за музику
     Musical: Мюзикл
@@ -3105,8 +3229,8 @@ uk-UA:
     Musician: Музикант
     Negative Cutter: Монтажер негативів
     Novel: Роман
-    "O.B. Lighting": ''
-    "O.B. Sound": ''
+    "O.B. Lighting": 'Освітлення (виїзна зйомка)'
+    "O.B. Sound": 'Звук (виїзна зйомка)'
     On Set Computer Graphics: Комп’ютерна графіка на зйомках
     On Set Dresser: Одягальник на зйомках
     On Set Key Props: Ключовий реквізит на зйомках
@@ -3121,20 +3245,20 @@ uk-UA:
     Original Film Writer: Сценарист оригінального фільму
     Original Music Composer: Композитор
     Original Series Creator: 'Творець оригінального серіалу'
-    Original Series Design: ''
+    Original Series Design: 'Дизайн оригінального серіалу'
     Original Story: Оригінальна історія
     Other: Інше
-    Paint Coordinator: ''
+    Paint Coordinator: 'Координатор малярних робіт'
     Painter: Художник
     Payroll Accountant: Бухгалтер із зарплатні
     Petty Cash Buyer: Закупник дрібʼязку
     Phantom Operator: Оператор дрона Phantom
     Photo Retouching: Ретушер
-    Photoscience Manager: ''
+    Photoscience Manager: 'Менеджер фотонауки'
     Picture Car Coordinator: Координатор автівок у кадрі
     Pilot: Пілот
-    Pipeline Technical Director: ''
-    Playback Coordinator: ''
+    Pipeline Technical Director: 'Технічний директор пайплайна'
+    Playback Coordinator: 'Координатор відтворення'
     Playback Singer: Закадровий виконавець
     Poem: Поема
     Police Consultant: Поліцейський-консультант
@@ -3156,7 +3280,7 @@ uk-UA:
     Producer: Продюсер
     Producer's Assistant: Помічник продюсера
     Production Accountant: Бухгалтер виробництва
-    Production Artist: ''
+    Production Artist: 'Художник виробництва'
     Production Assistant: Помічник з виробництва
     Production Consultant: Консультант на виробництві
     Production Controller: Контролер виробництва
@@ -3165,13 +3289,13 @@ uk-UA:
     Production Designer: Художник-постановник
     Production Director: Відеорежисер
     Production Driver: Водій на виробництві
-    Production Executive: ''
+    Production Executive: 'Виконавчий керівник виробництва'
     Production Illustrator: Виробничий ілюстратор
     Production Intern: Практикант на виробництві
     Production Manager: Менеджер з виробництва
-    Production Office Assistant: ''
-    Production Office Coordinator: ''
-    Production Runner: ''
+    Production Office Assistant: 'Асистент виробничого офісу'
+    Production Office Coordinator: 'Координатор виробничого офісу'
+    Production Runner: 'Виробничий раннер'
     Production Secretary: Секретар на виробництві
     Production Sound Mixer: Виробничий звукооператор
     Production Supervisor: Відповідальний за виробництво
@@ -3179,12 +3303,12 @@ uk-UA:
     Project Manager: Менеджер проєкту
     Projection: Проєктування
     Prop Designer: Дизайнер реквізиту
-    Prop Maker: ''
-    Property Builder: ''
+    Prop Maker: 'Виготовлювач реквізиту'
+    Property Builder: 'Будівельник реквізиту'
     Property Buyer: Закупник реквізиту
     Property Graphic Designer: Графічний дизайнер реквізиту
     Property Master: Майстер реквізиту
-    Propmaker: ''
+    Propmaker: 'Реквізитор'
     Props: Реквізит
     Prosthetic Designer: Дизайнер протезів
     Prosthetic Makeup Artist: Пластичний гример
@@ -3200,22 +3324,22 @@ uk-UA:
     Radio Play: Радіовистава
     Receptionist: Секретар
     Recording Supervision: Відповідальний за запис
-    Red Technician: ''
+    Red Technician: 'Технік камер RED'
     Research Assistant: Помічник з досліджень
     Researcher: Дослідник
     Rigging Gaffer: Майстер зі світлотехніки
-    Rigging Grip: ''
+    Rigging Grip: 'Грип з оснащення'
     Rigging Supervisor: Відповідальний такелажник
     Roto Supervisor: Відповідальний за ротоскопіювання
     Rotoscoping Artist: Художник ротоскопіювання
-    Runner Art Department: ''
+    Runner Art Department: 'Раннер художнього відділу'
     Russian Arm Operator: Кранмейстер
     Scenario Writer: Короткий сценарій
     Scenic Artist: Сценічний художник
     Schedule Coordinator: Координатор розкладу
     Scientific Consultant: Науковий консультант
-    Score Engineer: ''
-    Scoring Mixer: ''
+    Score Engineer: 'Звукоінженер музичного супроводу'
+    Scoring Mixer: 'Мікшер музичного супроводу'
     Screenplay: Сценарій
     Screenstory: Сценарій
     Script: Постановний сценарій
@@ -3238,9 +3362,9 @@ uk-UA:
     Second Assistant Production Coordinator: Другий помічник координатора виробництва
     Second Assistant Sound: Другий помічник зі звуком
     Second Assistant Unit Manager: Другий помічник менеджера підвідділу
-    Second Company Grip: ''
+    Second Company Grip: 'Другий грип знімальної групи'
     Second Film Editor: Другий монтажер плівки
-    Second Second Assistant Director: ''
+    Second Second Assistant Director: 'Другий другий помічник режисера'
     Second Unit: Другий підвідділ
     Second Unit Cinematographer: Кінематографіст другого підвідділу
     Second Unit Director: Режисер другого підвідділу
@@ -3251,20 +3375,20 @@ uk-UA:
     Security Coordinator: Координатор охорони
     Senior Animator: Старший аніматор
     Senior Colorist: Старший колорист
-    Senior Digital Intermediate Colorist: ''
+    Senior Digital Intermediate Colorist: 'Старший колорист цифрової проміжної обробки'
     Senior Executive Consultant: Старший виконавчий консультант
     Senior Generalist: Старший спеціаліст загального профілю
     Senior Modeller: Старший модельєр
     Senior Story Editor: 'Старший редактор історії'
     Senior Visual Effects Supervisor: Старший наглядач за візуальними ефектами
-    Sequence Artist: ''
-    Sequence Lead: ''
+    Sequence Artist: 'Художник сцен'
+    Sequence Lead: 'Керівник сцен'
     Sequence Supervisor: Відповідальний за послідовність
     Series Composition: Структурувальник серіалу
     Series Director: 'Режисер серіалу'
     Series Publicist: Серіальний публіцист
     Series Writer: Сценарист серіалу
-    Set Buyer: ''
+    Set Buyer: 'Закупівельник декорацій'
     Set Costumer: Костюмер на зйомках
     Set Decorating Coordinator: Координатор оформлення декорацій
     Set Decoration: 'Оформлення декорацій'
@@ -3273,28 +3397,28 @@ uk-UA:
     Set Dresser: Декоратор
     Set Dressing Artist: Художник-декоратор
     Set Dressing Buyer: Закупник декору
-    Set Dressing Manager: ''
-    Set Dressing Production Assistant: ''
+    Set Dressing Manager: 'Менеджер оформлення декорацій'
+    Set Dressing Production Assistant: 'Асистент виробництва з оформлення декорацій'
     Set Dressing Supervisor: Відповідальний за декор
     Set Medic: Медик на зйомках
     Set Painter: Художник декорацій
     Set Photographer: Фотограф на зйомках
-    Set Production Assistant: ''
-    Set Production Intern: ''
+    Set Production Assistant: 'Асистент виробництва на майданчику'
+    Set Production Intern: 'Стажер виробництва на майданчику'
     Set Propsman: Реквізитор декорацій
-    Set Runner: ''
+    Set Runner: 'Раннер на майданчику'
     Set Supervisor: Наглядач на зйомках
     Sets & Props Artist: Художник декорацій і реквізиту
     Sets & Props Supervisor: Відповідальний за декорації та реквізит
     Settings: Налаштування
     Shading: Затінення
     Shoe Design: Дизайн взуття
-    Shop Electric: ''
+    Shop Electric: 'Цеховий електрик'
     Short Story: Оповідання
-    Sign Painter: ''
-    Simulation & Effects Artist: ''
-    Simulation & Effects Production Assistant: ''
-    Smoke Artist: ''
+    Sign Painter: 'Художник вивісок'
+    Simulation & Effects Artist: 'Художник симуляцій та ефектів'
+    Simulation & Effects Production Assistant: 'Асистент виробництва симуляцій та ефектів'
+    Smoke Artist: 'Художник ефектів диму'
     Software Engineer: Розробник програмного забезпечення
     Software Team Lead: Керівник команди програмістів
     Songs: Пісні
@@ -3310,9 +3434,9 @@ uk-UA:
     Sound Engineer: Звукооператор
     Sound Mix Technician: Фахівець зі змішування звуку
     Sound Mixer: Звукооператор
-    Sound Montage Associate: ''
+    Sound Montage Associate: 'Асистент монтажу звуку'
     Sound Post Production Coordinator: Координатор поствиробництва звуку
-    Sound Post Supervisor: ''
+    Sound Post Supervisor: 'Керівник постпродакшну звуку'
     Sound Re-Recording Assistant: Помічник з перезапису звуку
     Sound Re-Recording Mixer: Звукооператор перезапису
     Sound Recordist: Звукозаписувач
@@ -3336,14 +3460,14 @@ uk-UA:
     Sponsorship Director: Директор зі спонсорства
     Staff Writer: Штатний автор
     Stage Director: Режисер-постановник
-    Stand In: ''
+    Stand In: 'Дублер'
     Standby Art Director: Резервний художній керівник
     Standby Carpenter: Резервний тесляр
     Standby Painter: Резервний художник
     Standby Property Master: Резервний майстер реквізиту
     Standby Rigger: Резервний такелажник
     Steadicam Operator: Оператор стабілізованої камери
-    Steadycam: Стабілізована камера
+    Steadycam: Оператор Steadicam
     Stereoscopic Coordinator: Координатор стереоскопії
     Stereoscopic Editor: Монтажер стереоскопії
     Stereoscopic Supervisor: Відповідальний за стереоскопію
@@ -3391,11 +3515,11 @@ uk-UA:
     Technical Advisor: Технічний консультант
     Technical Supervisor: Технічний наглядач
     Techno Crane Operator: Оператор крана-стріли
-    Telecine Colorist: ''
+    Telecine Colorist: 'Колорист телекіно'
     Teleplay: Телепʼєса
     Temp Music Editor: Монтажер тимчасової музики
     Temp Sound Editor: Монтажер тимчасових звуків
-    Textile Artist: ''
+    Textile Artist: 'Художник із текстилю'
     Thanks: Подяка
     Theatre Play: Пʼєса
     Theme Song Performance: Виконання музичної теми
@@ -3406,19 +3530,19 @@ uk-UA:
     Third Assistant Camera: Третій асистент камери
     Third Assistant Director: 'Третій помічник режисера'
     Title Designer: Дизайнер титрів
-    Title Graphics: ''
+    Title Graphics: 'Графіка титрів'
     Title Illustration: Ілюстратор титрів
     Trainee Production Coordinator: Виробничий координатор стажистів
     Transcriptions: Транскрибація
     Translator: Перекладач
-    Transportation Captain: ''
-    Transportation Co-Captain: ''
+    Transportation Captain: 'Капітан транспортного відділу'
+    Transportation Co-Captain: 'Співкапітан транспортного відділу'
     Transportation Coordinator: Координатор перевезень
     Travel Coordinator: Координатор подорожей
     Treatment: Обробка
-    Truck Costumer: ''
-    Truck Production Assistant: ''
-    Truck Supervisor: ''
+    Truck Costumer: 'Костюмер фургона'
+    Truck Production Assistant: 'Асистент виробництва (фургон)'
+    Truck Supervisor: 'Керівник фургонів'
     Ultimate Arm Operator: Кранмейстер
     Underwater Camera: Підводна камера
     Underwater Director of Photography: Підводний оператор
@@ -3430,8 +3554,8 @@ uk-UA:
     Unit Production Manager: Менеджер з виробництва в підвідділі
     Unit Publicist: Публіцист підвідділу
     Unit Swing: Оформлювач у підвідділі
-    Utility Sound: ''
-    Utility Stunts: ''
+    Utility Sound: 'Допоміжний звукооператор'
+    Utility Stunts: 'Допоміжний каскадер'
     VFX Artist: Художник візуальних ефектів
     VFX Director of Photography: 'Оператор візуальних ефектів'
     VFX Editor: Монтажер візуальних ефектів
@@ -3455,7 +3579,7 @@ uk-UA:
     Visual Effects Designer: Дизайнер візуальних ефектів
     Visual Effects Director: Режисер візуальних ефектів
     Visual Effects Editor: Монтажер візуальних ефектів
-    Visual Effects Lineup: ''
+    Visual Effects Lineup: 'Підбір візуальних ефектів'
     Visual Effects Producer: Продюсер візуальних ефектів
     Visual Effects Production Assistant: Помічник з виробництва візуальних ефектів
     Visual Effects Production Manager: Менеджер зі створення візуальних ефектів
@@ -3469,7 +3593,7 @@ uk-UA:
     Wardrobe Designer: Дизайнер гардероба
     Wardrobe Intern: Практикант гардероба
     Wardrobe Master: Майстер гардероба
-    Wardrobe Specialized Technician: ''
+    Wardrobe Specialized Technician: 'Спеціалізований технік гардероба'
     Wardrobe Supervisor: Відповідальний за гардероб
     Weapons Master: 'Майстер зброї'
     Weapons Wrangler: Доглядач зброї
@@ -3478,7 +3602,7 @@ uk-UA:
     Wigmaker: Постижер
     Writer: Сценарист
     Writers' Assistant: Помічник сценариста
-    Writers' Production: ''
+    Writers' Production: 'Сценарне виробництво'
   joined: приєднався
   keyboard_shortcuts:
     actions:
@@ -3715,7 +3839,7 @@ uk-UA:
       zealous: завзятий
   list_info:
     average_rating: Усереднений рейтинг
-    collaborate: ''
+    collaborate: 'Співпраця'
     hide_comments: Приховати коментарі
     image_selected: Вибрано
     items_not_seen: Непереглянуте
@@ -3771,14 +3895,14 @@ uk-UA:
     award:
       edit:
         adult:
-          adult_award: ''
-        title_logos: ''
+          adult_award: 'Нагорода для дорослих'
+        title_logos: 'Логотипи назв'
       header:
-        latest_ceremony: ''
-        upcoming_ceremony: ''
+        latest_ceremony: 'Перегляньте останню церемонію'
+        upcoming_ceremony: 'Перегляньте майбутню церемонію'
     cast_credits:
-      cast_credits: ''
-      select: ''
+      cast_credits: 'Титри акторського складу'
+      select: 'Виберіть титри акторів...'
     changes:
       filters:
         clear: Очистити
@@ -3846,8 +3970,8 @@ uk-UA:
         '8': Долийте! Чогось бракує.
         '9': Майже як треба…
     crew_credits:
-      crew_credits: ''
-      select: ''
+      crew_credits: 'Титри знімальної групи'
+      select: 'Виберіть титри знімальної групи...'
     edit:
       alternative_title:
         lock_existing: Заблокувати наявні назви
@@ -3898,7 +4022,7 @@ uk-UA:
         overview: Створюючи опис, намагайтеся писати коротко, стисло та без спойлерів.
         social_links: Посилання на соціальні мережі передбачені лише для офіційних (перевірених) сторінок. Не дозволяються посилання на сторінки фанатських спільнот.
         softcore: 'Цей варіант використовується для позначення контенту, який має переважно еротичний характер, але не обов''язково є порнографією. Дивіться більше прикладів у <a href="/bible/movie#69b97071cfe788db108e926e" target="_blank">біблії зі сприяння</a>.'
-        video: ''
+        video: 'Ця опція зазвичай стосується компіляційних відео, професійних концертів, театральних вистав наживо та подій PPV. Більше прикладів дивіться в <a href="/bible/movie#59f73b759251416e71000005" target="_blank">біблії внесків</a>.'
       translation_already_exists: Переклад мовою %{language} вже існує.
       translation_not_found: Переклад мовою %{language} ще не створено.
       unlock_all_appearances: Натисканням «Так» ви розблокуєте всі наявні записи.
@@ -4029,7 +4153,7 @@ uk-UA:
           trailing_whitespace: Виявлено кінцевий пробіл.
         migration_success: Ім'я успішно перенесено.
         move_name: Перенести імʼя
-        move_name_tooltip: Перенести <strong> %{name} (%{language})</strong> до вибраної мови.
+        move_name_tooltip: Перенести <strong>%{name} (%{language})</strong> до вибраної мови.
         primary_translation: Основний переклад
         translated_name_tooltip: Якщо сценічне імʼя персони її рідною мовою нелегко читається вашою мовою (%{language}), подумайте про додавання перекладеного імені.
       gender:
@@ -4060,7 +4184,7 @@ uk-UA:
       success: Оцінку успішно збережено.
     shortcut_bar:
       alternative_titles: Альтернативні назви
-      back_to_series: ''
+      back_to_series: 'Назад до серіалу'
       backdrops: Світлини
       cast_crew: Актори та знімальна група
       changes: Зміни
@@ -4101,10 +4225,10 @@ uk-UA:
           logged_in: Написати рецензію
           public: Увійдіть, щоб написати рецензію
         written_on: 'Написано %{date}'
-        like_button_logged_out: ''
-        their_rating: ''
-        your_rating: ''
-        edit_review: ''
+        like_button_logged_out: 'Увійдіть або зареєструйтесь, щоб уподобати цей відгук'
+        their_rating: '(їхня оцінка)'
+        your_rating: '(ваша оцінка)'
+        edit_review: 'Редагувати відгук'
         no_featured_review:
           logged_in: Поки що немає видатних рецензій на «%{title}». Бажаєте <a href="%{url}">написати</a>?
           public: Поки що немає видатних рецензій на «%{title}».
@@ -4134,6 +4258,27 @@ uk-UA:
         screened_as_part_of_season: Так, як частина сезону
         screened_confirm: Якщо цю серію показували на кінофестивалі чи в кінотеатрі, натисніть «Так» для продовження.
         screened_label: Цю серію показували в кінотеатрі?
+        special_types:
+          unaired: Непоказана серія (пілот, знята з ефіру)
+          deleted_scenes: Видалені сцени
+          interview: Інтерв'ю
+          movie: Фільм
+          other: Інший додатковий матеріал
+          recap: Рекап
+          behind_the_scenes: За лаштунками
+          bloopers: Невдалі дублі
+          episode: Сюжетна серія (спецвипуск, OVA)
+          live_event: Подія наживо або возз'єднання
+          none: Не встановлено
+          promo: Трейлер або промо
+          short: Короткометражка або вебсерія
+        canon_statuses:
+          filler: Філер
+          mixed: Змішаний канон/філер
+          canon: Канон
+          recap: Рекап
+        special_type_label: Особливий тип
+        canon_status_label: Канон
       episode_label:
         finale: Фінал сезону
         mid_season: Фінал середини сезону
@@ -4142,6 +4287,23 @@ uk-UA:
         episode: "%{episode_name} (%{season_number}x%{episode_number})"
         next_episode: Наступна серія
         previous_episode: Попередня серія
+      special_type:
+        short: Короткометражка
+        unaired: Непоказана
+        bloopers: Невдалі дублі
+        episode: Сюжет
+        live_event: Подія наживо
+        movie: Фільм
+        promo: Промо
+        behind_the_scenes: За лаштунками
+        deleted_scenes: Видалені сцени
+        interview: Інтерв'ю
+        other: Додатковий матеріал
+        recap: Рекап
+      canon_status:
+        filler: Філер
+        recap: Рекап
+        mixed: Змішаний канон
     tv_season:
       edit:
         create_episode: Додати серію
@@ -4157,6 +4319,25 @@ uk-UA:
         last_season: Останній сезон
         next_season: Наступний сезон
         previous_season: Попередній сезон
+      special_filter:
+        extras: Додаткові матеріали
+        story: Сюжетні
+        all: Усі
+        label: Показувати спецвипуски
+      special_sections:
+        behind_the_scenes: За лаштунками
+        bloopers: Невдалі дублі
+        episode: Сюжетні спецвипуски
+        interview: Інтерв'ю
+        movie: Фільми
+        promo: Трейлери та промо
+        recap: Рекапи
+        short: Короткометражки та вебсерії
+        deleted_scenes: Видалені сцени
+        live_event: Події наживо та возз'єднання
+        other: Інші додаткові матеріали
+        uncategorized: Без категорії
+        unaired: Непоказані серії
     tv_show:
       create_season: Додати сезон
       edit:
@@ -4181,6 +4362,11 @@ uk-UA:
             all_episodes: Усі серії
             filter: Фільтрувати за назвою
             in_group: У цій групі
+            combine_with_previous: Об'єднати з попередньою
+            no_matches: Жодна серія не відповідає цій назві.
+            hint: Перетягніть серії до групи або виберіть їх і натисніть «Додати до групи». Посилання між двома серіями об'єднує їх в одну.
+            none_available: Усі серії вже є в цій групі серій.
+            separate_from_previous: Відокремити від попередньої
           grid:
             episodes: Серії
             groups: Групи
@@ -4207,7 +4393,21 @@ uk-UA:
             language: Мова
             title: Переклади
             translation: Переклад
+            original: Оригінал
+            subtitle: Назви й описи іншими мовами
+            discard: Відкинути незбережені зміни до цього перекладу?
           unsaved_changes: Незбережені зміни
+          continuous_numbering: Нумерувати серії наскрізно
+          season_details: Показувати деталі сезону
+          saving: Збереження…
+          default_order: Порядок за замовчуванням
+          default_order_countries: Порядок за замовчуванням у країнах
+          default_order_countries_help: Глядачі, чий стримінговий регіон — одна з цих країн, натомість бачать цей порядок за замовчуванням.
+          continuous_numbering_help: Номери серій продовжуються від однієї групи до наступної, а не починаються з 1 у кожній, як в абсолютній нумерації аніме.
+          season_details_help: Коли всі серії групи належать до одного сезону, її картка показує постер і опис цього сезону.
+          default_order_add_only: Це порядок серіалу за замовчуванням, тож ви можете додавати до нього групи й серії, але не можете змінювати чи видаляти те, що вже є.
+          default_order_everywhere: Скрізь
+          default_order_help: Показується за замовчуванням на сторінці серіалу та сторінці сезонів, а оригінальні сезони — за один клік. Лише модератори можуть змінювати чи видаляти його групи й серії.
         networks:
           no_records: Не додано жодної мережі.
           none_found: Немає результатів із такою мережею. Хочете додати її?
@@ -4232,6 +4432,20 @@ uk-UA:
         add_group: Додати групу
         next_group: Наступна група
         previous_group: Попередня група
+        season_order: Порядок сезонів
+        type_filter: Тип групи серій
+        aired_order: Оригінальні сезони
+        all_types: Усі
+        combined_episode:
+          one: Об'єднана серія, %{count} частина
+          few: Об'єднана серія, %{count} частини
+          many: Об'єднана серія, %{count} частин
+        episode_range:
+          one: Серія %{first}
+          few: Серії %{first}–%{last}
+          many: Серії %{first}–%{last}
+        more_groups: ще +%{count}
+        view_groups: Переглянути групи
       networks:
         one: Мережа
         few: Мережі
@@ -4275,11 +4489,11 @@ uk-UA:
       restricted_regions: Заборонені регіони
       tags: Теги
     wizard:
-      award_details: ''
-      getting_started: ''
-      intro_1: ''
-      intro_2: ''
-      verify: ''
+      award_details: 'Деталі нагороди'
+      getting_started: 'Початок роботи'
+      intro_1: 'Додати новий %{media_type} на TMDB просто й легко. Якщо у вас є запитання про те, як працює наша система редагування, обов''язково прочитайте нашу <a href="%{bible_href}">біблію внесків</a> або завітайте на <a href="%{talk_href}">форуми</a>.'
+      intro_2: 'Ця форма проведе вас через процес створення. Щоб почати, натисніть «Далі».'
+      verify: 'Перевірити й зберегти'
     more_like_this:
       if_you_liked_this: 'Якщо ви вподобали «<em>%{name}</em>», вам також може сподобатися...'
       or_something_more: 'Або, можливо, щось трохи більш...'
@@ -4313,7 +4527,16 @@ uk-UA:
         '10770': 'телевізійне'
   message_templates:
     help_translate:
-      message: ''
+      message: 'Привіт! Дякуємо, що користуєтеся TMDB!
+
+
+        Я помітив, що ви переглядаєте TMDB мовою, яка не належить до наших завершених мов. Якщо вам цікаво допомогти нам завершити ці дані, ви можете зробити це, відвідавши наш [проєкт Weblate](https://weblate.themoviedb.org).
+
+
+        Якщо вам це не цікаво, не переймайтеся. Я просто вирішив запитати.
+
+
+        Дякую і бережіть себе!'
       subject: Допоможіть перекласти наш вебсайт
   messages:
     compose:
@@ -4362,7 +4585,7 @@ uk-UA:
           attributes:
             external_id:
               format: "%{message}"
-              blocked_words: ''
+              blocked_words: 'зовнішній ID містить заборонені слова'
   month:
     one: '%{count} місяць'
     few: '%{count} місяці'
@@ -4455,7 +4678,7 @@ uk-UA:
         strip_insignificant_zeros: 'False'
         unit: "₴"
     format:
-      delimiter: ''
+      delimiter: ' '
       precision: '3'
       separator: ","
       significant: 'False'
@@ -4480,7 +4703,7 @@ uk-UA:
           quadrillion: квадрлн
           thousand: 'тис.'
           trillion: трлн
-          unit: ''
+          unit: '­'
     percentage:
       format:
         delimiter:
@@ -4520,7 +4743,7 @@ uk-UA:
       flatrate: 'Зараз на стримінгу'
       rent_or_buy: Доступно для прокату чи купівлі
       summary_sentence: "%{available_snippet} на %{service_name}"
-    description: ''
+    description: 'JustWatch допомагає легко дізнатися, де можна легально дивитися ваші улюблені фільми й серіали онлайн. Відвідайте {justwatch_link}, щоб дізнатися більше.'
     filters:
       4k: 4K
       best_price: Найкраща ціна
@@ -4581,6 +4804,16 @@ uk-UA:
     primary_character_name: Ім’я головного персонажа
   report:
     details_placeholder: Вкажіть якомога більше деталей. Якщо скарга міститиме повнішу інформацію, виконання запиту буде максимально пришвидшеним.
+    duplicate_of: Посилання на запис, який вона дублює
+    errors:
+      duplicate_missing: Посилання на запис, який вона дублює.
+      duplicate_unknown: Це не посилання на фільм, серіал, особу чи інший запис на TMDB.
+      language: Виберіть мову, якої це стосується.
+      type: Виберіть тип проблеми.
+      duplicate_same: Це той запис, на який ви скаржитеся. Дайте посилання на той, який він дублює.
+      item: На це не можна поскаржитися.
+    duplicate_placeholder: https://www.themoviedb.org/movie/550
+    private_note: Цей звіт бачитимете лише ви й модератори.
   reset_password_text: Введіть своє ім’я користувача нижче, щоб почати процес скидання пароля.
   sample:
   search:
@@ -4614,6 +4847,62 @@ uk-UA:
   season_overview:
     already_aired: Сезон %{season_number} серіалу «%{show_name}», прем’єра якого відбулася %{date} року.
     to_air: Сезон %{season_number} серіалу «%{show_name}», прем’єра якого запланована на %{date}.
+    specials:
+      types:
+        behind_the_scenes:
+          one: '%{count} матеріал про зйомки'
+          few: '%{count} матеріали про зйомки'
+          many: '%{count} матеріалів про зйомки'
+        deleted_scenes:
+          one: '%{count} набір видалених сцен'
+          few: '%{count} набори видалених сцен'
+          many: '%{count} наборів видалених сцен'
+        movie:
+          one: '%{count} фільм'
+          few: '%{count} фільми'
+          many: '%{count} фільмів'
+        other:
+          one: '%{count} інший додатковий матеріал'
+          few: '%{count} інші додаткові матеріали'
+          many: '%{count} інших додаткових матеріалів'
+        recap:
+          one: '%{count} рекап'
+          few: '%{count} рекапи'
+          many: '%{count} рекапів'
+        unaired:
+          one: '%{count} непоказана серія'
+          few: '%{count} непоказані серії'
+          many: '%{count} непоказаних серій'
+        bloopers:
+          one: '%{count} добірка невдалих дублів'
+          few: '%{count} добірки невдалих дублів'
+          many: '%{count} добірок невдалих дублів'
+        episode:
+          one: '%{count} сюжетний спецвипуск'
+          few: '%{count} сюжетні спецвипуски'
+          many: '%{count} сюжетних спецвипусків'
+        live_event:
+          one: '%{count} подія наживо'
+          few: '%{count} події наживо'
+          many: '%{count} подій наживо'
+        promo:
+          one: '%{count} трейлер або промо'
+          few: '%{count} трейлери й промо'
+          many: '%{count} трейлерів і промо'
+        short:
+          one: '%{count} короткометражка'
+          few: '%{count} короткометражки'
+          many: '%{count} короткометражок'
+        untagged:
+          one: '%{count} інший спецвипуск'
+          few: '%{count} інші спецвипуски'
+          many: '%{count} інших спецвипусків'
+        interview:
+          one: "%{count} інтерв'ю"
+          few: "%{count} інтерв'ю"
+          many: "%{count} інтерв'ю"
+      includes: Включає %{list}.
+      more: ще %{count}
   settings:
     account:
       account_settings: Налаштування профілю
@@ -4624,8 +4913,8 @@ uk-UA:
       adult_content:
         show_adult_content: 'Відображати контент для дорослих?'
         confirm_popup:
-          title: ''
-          message: ''
+          title: 'ВАЖЛИВО — Це налаштування для дорослих'
+          message: 'Увімкнувши це налаштування, під час перегляду TMDB можуть показуватися матеріали з віковими обмеженнями, зокрема оголеність і відверті зображення сексуальної активності. Погоджуючись увімкнути це налаштування, ви підтверджуєте, що вам виповнилося щонайменше 18 років або ви досягли віку повноліття в юрисдикції, з якої ви заходите на сайт, і ви погоджуєтеся переглядати відверто сексуальний вміст.'
           confirm_button: 'Так, мені є 18 років'
           cancel_button: 'Скасувати, мені немає 18'
     api:
@@ -4640,7 +4929,7 @@ uk-UA:
         overview: Огляд
         regenerate:
           confirm_text: Це призведе до <strong>вимкнення</strong> вашого старого ключа API та створення нового. Цю дію не можна скасувати. Ви маєте <strong>30 секунд</strong> для підтвердження перед повторним уведенням пароля.
-          regenerate_key: ''
+          regenerate_key: 'Перегенерувати ключ'
           summary_text: Ви щойно увійшли в <strong>небезпечну зону</strong>! Якщо ви хочете продовжити й оновити свій ключ API, ви можете зробити це, ввівши свій пароль нижче та підтвердивши запити.
         sessions: Сесії
         stats: Статистика
@@ -4774,12 +5063,12 @@ uk-UA:
         no_apps: Ви ще не приєднували застосунків до свого акаунту.
         page_title: Мої приєднанні застосунки
         revoke:
-          confirm_text: ''
-          confirm_title: ''
+          confirm_text: 'Відкликавши цю сесію, ви не зможете й далі користуватися TMDB через цей застосунок. Звісно, ви можете будь-коли створити нову сесію.'
+          confirm_title: 'Відкликати сесію?'
         table:
           action: Дії
           application_name: Назва застосунку
-          date_authorised: Дата дозволу
+          date_authorised: Дата авторизації
       navigation:
         api: API
         web: Веб
@@ -4794,7 +5083,7 @@ uk-UA:
         table:
           date: Дата
           device: Пристрій
-          expires: ''
+          expires: 'Спливає'
           ip: IP-адреса
     sharing:
       favorite_list:
@@ -4819,12 +5108,12 @@ uk-UA:
         info: Інформація
         reload_text: Перезавантажте цю сторінку після авторизації облікового запису!
         service: Обслуговування
-      favorite_message_hint: Коли позначаю елемент як улюблений і публікую у Twitter або Facebook…
+      favorite_message_hint: Коли ви позначаєте елемент як улюблений і ділитеся ним в X або Facebook…
       message_settings: Налаштування повідомлень
       page_title: Мої налаштування соцмереж
-      sharing_message_hint: Коли елемент публікується у Twitter або Facebook…
+      sharing_message_hint: Коли ви ділитеся елементом в X або Facebook…
       social_settings: Налаштування соцмереж
-      supported_template_values: ''
+      supported_template_values: 'Підтримувані значення шаблону:'
     streaming_services:
       page_title: Мої потокові сервіси
       streaming_services: Потокові сервіси
@@ -4858,7 +5147,7 @@ uk-UA:
       last_word_connector: '_та '
       two_words_connector: ' та '
       words_connector: ", "
-  the: ''
+  the: 'the'
   time:
     am: ночі/ранку
     formats:
@@ -4919,7 +5208,7 @@ uk-UA:
         movie: Цей фільм був…
         tv: Цей серіал був…
       select: Виберіть тон…
-    welcome: Вітаємо у «Враженнях» — новій рейтинговій системі TMDB! Для додаткової інформації відвідайте <span class="%{style}"><a href="%{link}"> Біблію зі сприяння</a></span>.
+    welcome: Вітаємо у Vibes — новій рейтинговій системі TMDB! Більше інформації дивіться в <span class="%{style}"><a href="%{link}">біблії внесків</a></span>.
     whats_new: Що нового?
     whats_your_vibe: Яке ваше <span class="%{style}">враження</span>?
     your_vibe:
@@ -4940,7 +5229,7 @@ uk-UA:
       few: '%{count} відео'
       many: '%{count} відео'
     official_channel: Офіційний канал
-    page_title: ''
+    page_title: 'Відеоканал %{name}'
     popular: Популярні
     refresh_from_youtube: Оновити з YouTube
     types:
@@ -4972,4 +5261,23 @@ uk-UA:
       '30': 30 днів
       '90': 90 днів
       '365': 1 рік
+      all: Усе
     title: Історія популярності
+    change_30_days: Зміна за 30 днів
+    days_in_top: Днів у топі %{rank}
+    events:
+      died: Помер
+      title: Ключові дати
+      video_legend: Вийшов трейлер або тизер
+      credit_season_premiere: "%{name}: прем'єра %{number} сезону"
+      season_premiere: Прем'єра %{number} сезону
+    no_history: Ми щодня відстежуємо популярність із %{date}, а %{name} ще не був у рейтингу.
+    page_description: Як популярність %{name} на TMDB змінювалася день у день.
+    top_percent: Топ %{percent}
+    current_rank: Поточна позиція
+    history_start: Історія популярності сягає %{date}.
+    of_board: з %{count}
+    peak_rank: Найвища позиція
+    rank_value: '#%{rank}'
+    unranked: Без рейтингу
+  episode_part_name: '%{name} (частина %{part_number})'
