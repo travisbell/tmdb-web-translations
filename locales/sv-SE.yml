@@ -161,7 +161,7 @@ sv-SE:
   Edit App: Redigera App
   Edit Data: Redigera Data
   Edit Data & Content: 'Redigera Data & Innehåll'
-  Edit Page: Ändra sida
+  Edit Page: redigera sida
   Editing Content: Ändrar innehåll
   Editing in: Redigerar på %{language}
   Education: Utbildning
@@ -1204,11 +1204,11 @@ sv-SE:
         '5':
           meaning: 'Rekommenderas för en vuxen publik; innehåll med M-klassificering får endast sändas mellan 20.30 och 05.00 alla dagar, samt dessutom mellan 12.00 och 15.00 på skoldagar.'
         '6':
-          meaning: ''
+          meaning: 'Ej lämpligt för barn och ungdomar under 15 år; program med åldersgränsen MA15+ får endast sändas mellan kl. 21.00 och 05.00. Det är obligatoriskt att ange information om innehållet (så kallad ”consumer advice”). Vissa filmer som på DVD/Blu-ray har åldersgränsen R18+ klipps ofta om för visning i marksänd TV eller kabel-TV för att kunna klassas som MA15+, vilket anses vara en mer ”lämplig” nivå. Vissa filmer som på DVD hade åldersgränsen R18 har senare visats i australisk TV med åldersgränsen MA15+.'
         '7':
-          meaning: ''
+          meaning: 'Ej lämpligt för barn och ungdomar under 15 år; detta motsvarar åldersgränsen MA15+, med den skillnaden att ”AV” står för ”Adult Violence” (våld för vuxna). Det innebär att allt innehåll som klassificeras som ”MA15+” med tillhörande innehållsvarning om ”frekvent våld” eller ”kraftigt våld” automatiskt klassas som AV15+ (med samma innehållsvarning). AV-klassificeringen tillåter ett mer omfattande våldsinslag än vad som ryms inom MA15+. Innehåll med klassificeringen AV15+ får endast sändas mellan kl. 21.30 och 05.00. Innehållsvarning är obligatorisk.'
         '8':
-          meaning: ''
+          meaning: 'Ej för personer under 18 år; detta gäller specifikt ”Pay Per View”-innehåll för vuxna (VC 196 och 197). Innehållet kan innefatta grovt våld, sexuella situationer, grovt språk och tydlig droganvändning.'
       BR:
         '0':
           meaning: Innehållet är lämpligt för alla tittare.
@@ -1224,11 +1224,11 @@ sv-SE:
           meaning: 'Innehåll lämpligt för tittare över 18 år.'
       CA:
         '0':
-          meaning: ''
+          meaning: 'Program som är undantagna från åldersmärkning (såsom nyheter och sport) kommer inte att visa någon märkning på skärmen överhuvudtaget.'
         '1':
           meaning: 'Programinnehåll anpassat för barn i åldern 2–7 år. Inget grovt språk eller sexuellt innehåll av något slag är tillåtet. Innehåller en liten mängd våld.'
         '2':
-          meaning: ''
+          meaning: 'Lämplig för barn från 8 år. Låg nivå av våld och fantasy-skräck är tillåtet. Inga svordomar är tillåtna, men enstaka användning av "socialt stötande och diskriminerande" språk är tillåtet om det är i berättelsens kontext. Inget sexuellt innehåll, oavsett nivå, är tillåtet.'
         '3':
           meaning: 'Lämpligt för en bred publik. Programinnehåll som passar hela familjen, med inslag av milt våld samt milt svordomsbruk och/eller censurerat språk.'
         '4':
@@ -1312,7 +1312,7 @@ sv-SE:
         '1':
           meaning: Inga åldersrestriktioner.
         '2':
-          meaning: ''
+          meaning: 'Program som rekommenderas för barn. Detta är en frivillig klassificering, tv-bolag är inte skyldiga att ange den.'
         '3':
           meaning: 'Program som inte rekommenderas för barn under 6 år får inte innehålla våld eller sexuellt innehåll. För denna åldersmärkning används en gul cirkel med siffran 6 inuti.'
         '4':
@@ -4118,9 +4118,15 @@ sv-SE:
           live_event: Liveevenemang eller återträff
           none: Ej angivet
           other: Övrigt
-          recap: Sammanfattning
+          recap: Sammandrag
           short: Kortfilm eller webbisod
         special_type_label: Speciell typ
+        canon_status_label: Kanon
+        canon_statuses:
+          canon: Kanon
+          filler: Utfyllnad
+          mixed: Blandad Kanon/Utfyllnad
+          recap: Sammandrag
       episode_label:
         finale: 'Säsongsfinal'
         mid_season: 'Halvsäsongsfinal'
@@ -4139,11 +4145,13 @@ sv-SE:
         movie: Film
         promo: Reklaminslag
         other: Extra
-        recap: Sammanfattning
+        recap: Sammandrag
         short: Kort
         unaired: Osänd
       canon_status:
-        recap: Sammanfattning
+        recap: Sammandrag
+        filler: Utfyllnad
+        mixed: Blandad kanon
     tv_season:
       edit:
         create_episode: Skapa avsnitt
@@ -4174,7 +4182,7 @@ sv-SE:
         movie: Filmer
         other: Övrigt extramaterial
         promo: Trailers och reklaminslag
-        recap: Sammanfattningar
+        recap: Sammandrag
         short: Kortfilmer och webbavsnitt
         unaired: Ej sända avsnitt
         uncategorized: Okategoriserat
@@ -4281,6 +4289,7 @@ sv-SE:
           other: Avsnitt %{first}–%{last}
         season_order: Säsongsordning
         type_filter: Typ av avsnittsgrupp
+        aired_order: Originalsäsonger
       networks:
         one: Tv-bolag
         other: Tv-bolag
@@ -4315,7 +4324,7 @@ sv-SE:
       play_clip: Spela Klipp
       play_featurette: 'Spela inslag'
       play_opening_credits: 'Spela förtexter'
-      play_recap: Spela sammanfattning
+      play_recap: Spela sammandrag
       play_teaser: Spela teaser
       play_trailer: Spela trailer
       published: Publicerad
@@ -4628,6 +4637,16 @@ sv-SE:
     primary_character_name: 'Huvudsakligt karaktärsnamn'
   report:
     details_placeholder: 'Ange så många detaljer som möjligt. Ju mer information som finns med i den ursprungliga rapporten, desto snabbare kan vi hantera ärendet.'
+    duplicate_placeholder: https://www.themoviedb.org/movie/550
+    duplicate_of: Länk till posten som den är en dubblett av
+    errors:
+      duplicate_missing: Länk till posten som den är en dubblett av.
+      duplicate_same: Det är den posten du rapporterar. Länka till den post som den är en dubblett av.
+      duplicate_unknown: Detta är inte en länk till en film, tv-serie, person eller annan post på TMDB.
+      item: Detta går inte att rapportera.
+      language: Välj vilket språk det gäller.
+      type: Välj typ av problem.
+    private_note: Endast du och moderatorerna kommer att se denna rapport.
   reset_password_text: Ange ditt användarnamn nedan för att starta återställningen av lösenordet.
   sample:
   search:
@@ -4696,8 +4715,8 @@ sv-SE:
           one: '%{count} annan special'
           other: '%{count} andra specialer'
         recap:
-          one: '%{count} sammanfattning'
-          other: '%{count} sammanfattningar'
+          one: '%{count} sammandrag'
+          other: '%{count} sammandrag'
         behind_the_scenes:
           one: '%{count} bakom kulisserna-inslag'
           other: '%{count} bakom kulisserna-inslag'
@@ -5010,11 +5029,11 @@ sv-SE:
       select: 'Välj en ton...'
     welcome: 'Välkommen till Vibes, TMDB:s nya betygssystem! För mer information, besök <span class="%{style}"><a href="%{link}">bidragsbibeln</a></span>.'
     whats_new: 'Vad är nytt?'
-    whats_your_vibe: 'Vad är din <span class="%{style}">Vibb</span>?'
+    whats_your_vibe: 'Vad är din <span class="%{style}">Vibe</span>?'
     your_vibe:
-      one: Din vibb
-      other: Dina vibbar
-    your_vibes: 'Dina vibbar'
+      one: Din vibe
+      other: Dina vibes
+    your_vibes: 'Dina vibes'
   videos:
     filters:
       language: Språk
@@ -5039,8 +5058,8 @@ sv-SE:
       Featurette: Featurette
       Featurettes: Featurettes
       Opening Credits: 'Förtexter'
-      Recap: Sammanfattning
-      Recaps: Sammanfattningar
+      Recap: Sammandrag
+      Recaps: Sammandrag
       Teaser: Teaser
       Teasers: Teasrar
       Trailer: Trailer
