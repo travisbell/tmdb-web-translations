@@ -823,8 +823,8 @@ pt-BR:
       media_type: 'Tipo de mídia'
       name: 'Nome'
       title: Categorias
-      ended_on: ''
-      started_on: ''
+      ended_on: 'Encerrado em %{date}'
+      started_on: 'Iniciado em %{date}'
     category_empty: Não há indicações para esta categoria.
     ceremonies:
       add_ceremony: 'Adicionar cerimônia'
@@ -836,33 +836,33 @@ pt-BR:
       locked: 'Um moderador desabilitou e bloqueou a adição de novas cerimônias.'
       number: Número
       release_date_max: Estréia
-      release_date_min: ''
+      release_date_min: 'Estréia (Min)'
       title: Cerimônias
     field:
-      homepage: ''
+      homepage: 'Página inicial'
       name: 'Nome'
       overview: 'Visão geral'
     new_award:
-      award_details: ''
-      click_next: ''
-      getting_started: ''
-      header_1: ''
-      header_2: ''
-      note: ''
-      verify: ''
+      award_details: 'Detalhes da Premiação'
+      click_next: 'Este auxiliar de três passos irá guiá-lo pelo processo de criação. Para iniciar, clique em Próximo.'
+      getting_started: 'Começando'
+      header_1: 'Nova Premiação'
+      header_2: 'Adicionar Premiação'
+      note: 'Adicionar uma nova premiação ao TMDB é simples e fácil. Se você tiver qualquer dúvida sobre como nosso sistema de edição funciona, tenha certeza que leu nosso <a href="%{bible_href}">guia de contribuição</a> na íntegra, ou dê uma olhada em nossos <a href="%{talk_href}">forums</a>.'
+      verify: 'Verificar e Salvar'
     nominations:
-      add_nomination: ''
-      locked: ''
-      movie: ''
-      nomination: ''
+      add_nomination: 'Adicionar Nomeação'
+      locked: 'A adição de novas nomeação foi desativada e bloqueada por um moderador.'
+      movie: 'Filme'
+      nomination: 'Nomeação'
       number:
         one: ''
         many: ''
         other: ''
       one: Uma indicação
       other: "%{count} Indicações"
-      title: ''
-      shared_with: ''
+      title: 'Nomeações'
+      shared_with: 'Compartilhado com...'
       many: "%{count} Indicações"
     nominee: Indicado
     show_info:
@@ -880,15 +880,15 @@ pt-BR:
       one: 1 Vitória
       many: '%{count} Vitórias'
       other: '%{count} Vitórias'
-    most_awarded_films: ''
-    most_awarded_people: ''
-    most_nominated_films: ''
-    most_nominated_people: ''
-    media_page_description: ''
+    most_awarded_films: 'Filmes Mais Premiados'
+    most_awarded_people: 'Pessoas Mais Premiadas'
+    most_nominated_films: 'Filmes Mais Nomeados'
+    most_nominated_people: 'Pessoas Mais Nomeadas'
+    media_page_description: 'Navegar pelas nomeações e vitórias de %{name} no TMDB.%{name} recebeu %{nominations} e %{wins}.'
   back_options:
-    award: ''
+    award: 'Voltar para premiação'
     back: Voltar
-    ceremony: ''
+    ceremony: 'Voltar para cerimônia'
     episode: Voltar à lista de episódios
     episode_groups: Voltar aos grupos de episódios
     episode_list: Voltar à lista de episódios
@@ -920,7 +920,7 @@ pt-BR:
         '7':
           meaning: Restrito a públicos de 18 anos ou mais. Somente adultos. Conteúdo pornográfico.
         '8':
-          meaning: Classificação negada. Comercialização e locação banidas em território australiano. Conteúdo de extremo impacto.
+          meaning: Classificação negada. Comercialização e locação banidas em território australiano. Aplica-se, também, à importação(em caso de inspeção por ou suspeita da alfândega).Consumo particular pela internet não é obrigatório e tentativas de censura legal do conteúdo resultaram em controvérsia. Os filmes possuem classificação RC se seu conteúdo exceder as diretrizes.Conteúdo de extremo impacto.
       BG:
         '1':
           meaning: Recomendado para crianças.
@@ -1008,9 +1008,9 @@ pt-BR:
         '1':
           meaning: Para todas as idades.
         '2':
-          meaning: Maiores de 7 anos.
+          meaning: Para 7 anos de idade ou mais
         '3':
-          meaning: Maiores de 12 anos.
+          meaning: Para 12 anos de idade ou mais.
         '4':
           meaning: Maiores de 16 anos.
         '5':
@@ -1021,7 +1021,7 @@ pt-BR:
         '1':
           meaning: Válido para todas as audiências.
         '2':
-          meaning: '(Déconseillé aux moins de 10 ans) Impróprio para menores de 10 Anos (esta classificação é usada apenas para TV); equivalente em teatros: "avertissement" (aviso), algumas cenas podem ser perturbadoras para crianças pequenas e pessoas sensíveis; equivalente em vídeo: "accord parental" (orientação parental).'
+          meaning: '(Déconseillé aux moins de 10 ans) Impróprio para menores de 10 Anos (esta classificação é usada apenas para TV); equivalente em cinemas: "avertissement" (aviso), algumas cenas podem ser perturbadoras para crianças pequenas e pessoas sensíveis; equivalente em vídeo: "accord parental" (orientação parental).'
         '3':
           meaning: "(Proibido para menores de 12 anos) – inadequado para crianças com menos de 12 anos ou proibido, nos cinemas, para menores de 12 anos."
         '4':
@@ -1159,21 +1159,21 @@ pt-BR:
           meaning: Exibição pública proibida. Os filmes com classificação X não são adequados para exibição pública.
       PT:
         '1':
-          meaning: Para todos os públicos (especialmente concebido para crianças menores de 3 anos).
+          meaning: Para todos os públicos (especialmente concebido para crianças de 3 anos ou menos de idade).
         '2':
-          meaning: Exibido para públicos de 3 anos ou mais.
+          meaning: Apropriado para públicos de 3 anos de idade ou mais.
         '3':
-          meaning: Exibido para públicos de 6 anos ou mais.
+          meaning: Apropriado para públicos de 6 anos ou mais de idade.
         '4':
-          meaning: Exibido para públicos de 12 anos ou mais.
+          meaning: Apropriado para públicos de 12 anos ou mais de idade.
         '5':
-          meaning: Exibido para públicos de 14 anos ou mais.
+          meaning: Apropriado para públicos de 14 anos ou mais de idade.
         '6':
-          meaning: Exibido para públicos de 16 anos ou mais.
+          meaning: Apropriado para públicos de 16 anos ou mais de idade.
         '7':
-          meaning: Exibido para públicos de 18 anos ou mais.
+          meaning: Apropriado para públicos de 18 anos ou mais de idade.
         '8':
-          meaning: Classificação indicativa especial suplementar ao M/18, denotando pornografia.
+          meaning: Classificação indicativa especial suplementar ao M/18, denotando conteúdo pornográfico.
       RU:
         '1':
           meaning: |-
