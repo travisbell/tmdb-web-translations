@@ -31,7 +31,7 @@ sv-SE:
   Add Item: Lägg till objekt
   Add Missing Cast & Crew: Lägg till saknade skådespelare & medarbetare
   Add Network: Lägg till tv-bolag
-  Add New Award: 'Lägg till ny pris'
+  Add New Award: 'Lägg till ny utmärkelse'
   Add New Episode: Lägg till nytt avsnitt
   Add New Movie: Lägg till en film
   Add New Release: Lägg till utgåva
@@ -53,7 +53,7 @@ sv-SE:
   Add to your watchlist: Lägg till i din bevakningslista
   Added By: Tillagd av
   Added to Watchlist: Tillagd i bevakningslista
-  Adding & Editing Content: Lägga till och ändra innehåll
+  Adding & Editing Content: Lägga till och redigera innehåll
   Address 1: Adress 1
   Address 2: Adress 2
   Admin Tools: Administrationsverktyg
@@ -157,12 +157,12 @@ sv-SE:
   Discussions: Diskussioner
   Documentation: Dokumentation
   Duplicate: Dubblett
-  Edit: Ändra
+  Edit: Redigera
   Edit App: Redigera App
   Edit Data: Redigera Data
   Edit Data & Content: 'Redigera Data & Innehåll'
   Edit Page: redigera sida
-  Editing Content: Ändrar innehåll
+  Editing Content: Innehållsredigering
   Editing in: Redigerar på %{language}
   Education: Utbildning
   Email: E-post
@@ -180,7 +180,7 @@ sv-SE:
   Expand: Expandera
   External IDs: Externa id:n
   External Links: Externa Länkar
-  Extra Details: Extra Information
+  Extra Details: Ytterligare detaljer
   Extras: Extra material
   FAQ: Frågor & svar
   Facts: Fakta
@@ -257,7 +257,7 @@ sv-SE:
   Login to Add a Backdrop: Logga in för att lägga till en bakgrund
   Login to Add a Poster: 'Logga in för att lägga till en affisch'
   Login to Add a Video: Logga in för att lägga till en video
-  Login to Edit Cast & Crew: Logga in för att ändra skådespelare och medarbetare
+  Login to Edit Cast & Crew: Logga in för att redigera skådespelare och medarbetare
   Login to add this TV show to your favorite list: Logga in för att lägga till denna tv-serie i din favoriter-lista
   Login to add this TV show to your watchlist: Logga in för att lägga till denna tv-serie i din bevakningslista
   Login to add this movie to your favorite list: Logga in för att lägga till denna film i din favoriter-lista
@@ -413,7 +413,7 @@ sv-SE:
   Social: Socialt
   Sort: Sortera
   Sort By: Sortera på
-  Sort Cast: Sortera skådespelarbesättning
+  Sort Cast: Sortera rollista
   Sort Regular Cast: Sortera återkommande skådespelare
   Source Key: Källnyckel
   Specials: 'Specialer'
@@ -789,16 +789,16 @@ sv-SE:
   awards:
     add_nomination: 'Lägg till nominering'
     admin:
-      delete: 'Ta bort pris'
+      delete: 'Ta bort utmärkelse'
     air_date:
       future: 'Sänds %{date}'
       past: 'Sändes %{date}'
     alternative_names: 'Alternativa namn'
-    award: 'Pris'
+    award: 'Utmärkelse'
     broadcast_episode: 'Sändningsavsnitt'
     broadcast_episode_tooltip: 'Länkning till ett tv-avsnitt kommer att visa produktionsinformation.'
     broadcast_series: 'Tv-serie'
-    broadcast_series_tooltip: 'Länkning av en tv-serie möjliggör visning av produktionsinformation för varje ceremoni.'
+    broadcast_series_tooltip: 'Länkning av en tv-serie möjliggör visning av produktionsinformation för varje gala.'
     categories:
       add_category: 'Lägg till kategori'
       categories: 'Kategorier'
@@ -814,19 +814,19 @@ sv-SE:
       title: Kategorier
       ended_on: 'Avslutades %{date}'
       started_on: 'Startade %{date}'
-    category_empty: Inga nomineringar i denna kategori.
+    category_empty: Inga nomineringar för denna kategori.
     ceremonies:
-      add_ceremony: 'Lägg till ceremoni'
-      ceremonies: 'Ceremonier'
-      ceremony: 'Ceremoni'
+      add_ceremony: 'Lägg till gala'
+      ceremonies: 'Galor'
+      ceremony: 'Gala'
       date: 'Datum'
       limits: 'Begränsningar'
       location: 'Plats'
-      locked: 'Tillägg av nya ceremonier har inaktiverats och låsts av en moderator.'
+      locked: 'Lägga till nya galor har inaktiverats och låsts av en moderator.'
       number: Nummer
       release_date_max: 'Utgivningsdatum Max'
       release_date_min: 'Utgivningsdatum Min'
-      title: 'Ceremonier'
+      title: 'Galor'
     field:
       homepage: 'Hemsida'
       name: 'Namn'
@@ -835,43 +835,43 @@ sv-SE:
       award_details: 'Utmärkelsedetaljer'
       click_next: 'Den här 3-stegs guiden kommer att hjälpa dig genom skapandeprocessen. Tryck på nästa för att starta.'
       getting_started: 'Kom igång'
-      header_1: 'Ny pris'
-      header_2: 'Lägg till ny pris'
-      note: 'Att lägga till en ny pris på TMDB är enkelt och lätt. Om du har några frågor kring hur vårt redigeringssystem fungerar, se till att läsa igenom vår <a href="%{bible_href}">bidragsbibel</a> eller besök <a href="%{talk_href}">forumen</a>.'
+      header_1: 'Ny utmärkelse'
+      header_2: 'Lägg till en ny utmärkelse'
+      note: 'Att lägga till en ny utmärkelse på TMDB är enkelt och lätt. Om du har några frågor kring hur vårt redigeringssystem fungerar, se till att läsa igenom vår <a href="%{bible_href}">bidragsbibel</a> eller besök <a href="%{talk_href}">forumen</a>.'
       verify: 'Verifiera och spara'
     nominations:
       shared_with: 'Delad med…'
       add_nomination: 'Lägg till nominering'
-      locked: 'Tillägg av nya nominering har inaktiverats och låsts av en moderator.'
+      locked: 'Lägga till nya nomineringar har inaktiverats och låsts av en moderator.'
       movie: 'Film'
       nomination: 'Nominering'
       one: '1 nominering'
-      other: '%{count} nomineringar'
+      other: '%{count} Nomineringar'
       title: 'Nomineringar'
     nominee: 'Nominerad'
     show_info:
       directed_by: Regisserad Av
-      hosted_by: 'Programlett av'
+      hosted_by: 'Programledd av'
       location: 'Plats'
       network: 'Tv-bolag'
       preshow_hosts: 'Programledare för försnacket'
-      produced_by: 'Producerat av'
+      produced_by: 'Producerad av'
       runtime: 'Speltid'
       title: 'Programinformation'
     title: 'Utmärkelser'
     winner: Vinnare
     wins:
-      one: 1 vinst
-      other: '%{count} vinster'
-    most_awarded_films: 'Mest prisbelönta filmerna'
+      one: 1 Vinst
+      other: '%{count} Vinster'
+    most_awarded_films: 'Filmerna som vunnit flest priser'
     most_awarded_people: 'Personer som fått flest utmärkelser'
     most_nominated_films: 'Filmer med flest nomineringar'
     most_nominated_people: 'Personer med flest nomineringar'
     media_page_description: 'Bläddra bland nomineringar och vinster för %{name} på TMDB. %{name} har fått %{nominations} och %{wins}.'
   back_options:
-    award: 'Tillbaka till pris'
+    award: 'Tillbaka till utmärkelse'
     back: Tillbaka
-    ceremony: 'Tillbaka till ceremoni'
+    ceremony: 'Tillbaka till gala'
     episode: Tillbaka till avsnitt
     episode_groups: Tillbaka till avsnittsgrupper
     episode_list: Tillbaka till avsnittslistan
@@ -1975,14 +1975,14 @@ sv-SE:
       years:
         years: År
       ceremony_date:
-        ceremony_date: 'Datum för ceremonin'
-        search_all_ceremonies: 'Sök bland alla ceremonier'
-        search_latest_ceremony: 'Sök efter senaste ceremonin'
-        latest_ceremony: 'Senaste ceremonin'
+        ceremony_date: 'Datum för gala'
+        search_all_ceremonies: 'Sök alla galor'
+        search_latest_ceremony: 'Sök senaste gala'
+        latest_ceremony: 'Senaste gala'
       last_ceremony:
-        latest_ceremony: 'Senaste ceremonin'
+        latest_ceremony: 'Senaste gala'
         search_all_countries: 'Sök i alla länder'
-        search_latest_ceremony: 'Sök utifrån senaste ceremonin'
+        search_latest_ceremony: 'Sök efter senaste gala'
       adult_content: 'Innehåll för vuxna'
       exclude_adult: 'Exkludera vuxeninnehåll'
       include_adult: 'Inkludera vuxeninnehåll'
@@ -2007,8 +2007,8 @@ sv-SE:
       release_date_desc: Utgivningsdatum fallande
       title_a_z: Titel (A-Ö)
       title_z_a: Titel (Ö-A)
-      latest_ceremony_asc: 'Senaste ceremonin, stigande'
-      latest_ceremony_desc: 'Senaste ceremonin, fallande'
+      latest_ceremony_asc: 'Senaste gala stigande'
+      latest_ceremony_desc: 'Senaste gala fallande'
     tooltips:
       not_member: Inte medlem?
       options: 'Visa alternativ för objekt'
@@ -2155,7 +2155,7 @@ sv-SE:
           production_company: Företag
           tv: Tv-serie
           tv_network: Tv-bolag
-          award: Pris
+          award: Utmärkelse
           collection: Samling
           keyword: Nyckelord
           person: Person
@@ -2200,7 +2200,7 @@ sv-SE:
         oldest_first: Beta av kön, äldst först
         open: Öppna
         unanswered: Inga svar ännu
-        all_newest: Visa alla, nyast först
+        all_newest: Se alla, nyast först
         newest: Nyaste rapporterna
         none: Det finns inga öppna rapporter.
       items:
@@ -3192,7 +3192,7 @@ sv-SE:
     Music Supervisor: ''
     Musical: Musikal
     Musical Casting: ''
-    Musician: ''
+    Musician: 'Musiker'
     Negative Cutter: ''
     Novel: Roman
     "O.B. Lighting": ''
@@ -3593,7 +3593,7 @@ sv-SE:
       save_form: skicka förmulär
       submit_message: skicka ditt meddelande
       toggle_close: växla stäng/öppna
-      toggle_private: växla offentligt/privat
+      toggle_private: växla offentlig/privat
       toggle_watching: växla sedd-status
     enable: 'Aktivera kortkommandon'
     groups:
@@ -3607,7 +3607,7 @@ sv-SE:
     keyboard_shortcuts: Kortkommandon
     login_to_change_preferences: 'Du kan inaktivera kortkommandon genom att logga in på ditt konto.'
     view_keyboard_shorcuts: Visa Kortkommandon
-    view_shortcuts: Visa Kortkommandon
+    view_shortcuts: Visa genvägar
   keywords:
     tone:
       absurd: 'absurd'
@@ -3833,15 +3833,15 @@ sv-SE:
     image_saved: Bild sparad!
     item_added: Objekt tillagt!
     item_already_added: Detta objekt finns redan på listan.
-    item_removed: 'Föremål borttaget.'
+    item_removed: 'Objekt borttaget.'
   list_sort:
     original_order: Ursprunglig ordning
     rating: Betyg
     release_date: Releasedatum
     title: Titel
   list_steps:
-    step_1: 'Steg 1: Listans detaljer'
-    step_2: 'Steg 2: Lägg till föremål'
+    step_1: 'Steg 1: Listdetaljer'
+    step_2: 'Steg 2: Lägg till objekt'
     step_3: 'Steg 3: Välj bild'
     step_4: 'Steg 4: Dela'
   login:
@@ -3860,11 +3860,11 @@ sv-SE:
     award:
       edit:
         adult:
-          adult_award: 'Erotikpris'
+          adult_award: 'Erotikutmärkelse'
         title_logos: 'Titellogotyper'
       header:
-        latest_ceremony: 'Kolla in den senaste ceremonin'
-        upcoming_ceremony: 'Kolla in den kommande ceremonin'
+        latest_ceremony: 'Kolla in den senaste galan'
+        upcoming_ceremony: 'Kolla in den kommande galan'
     cast_credits:
       cast_credits: 'Medverkande'
       select: 'Välj rollbesättningsposter...'
@@ -4460,12 +4460,12 @@ sv-SE:
         '27': 'läskigt'
         '28': 'actionfyllt'
         '35': 'roligt'
-        '36': 'Historiskt'
+        '36': 'historiskt'
         '37': 'rått'
         '53': 'spänningsfullt'
         '80': 'hårdkokt'
-        '99': 'Provocerande'
-        '878': 'bortom denna värld'
+        '99': 'provocerande'
+        '878': 'utomjordiskt'
         '9648': 'mystiskt'
         '10402': 'musikaliskt'
         '10749': 'romantiskt'
@@ -4479,7 +4479,7 @@ sv-SE:
         '10766': 'skandalöst'
         '10767': 'uppriktigt'
         '10768': 'politiskt laddat'
-        '10770': 'skapat-för-TV'
+        '10770': 'gjort-för-TV'
   message_templates:
     help_translate:
       message: |-
@@ -4595,8 +4595,8 @@ sv-SE:
     current_user: Du har inte betygsatt några tv-serier.
     public: "%{username} har inte betygsatt några tv-serier."
   no_recommendations:
-    movie: Vi har inte nog med data för att föreslå någon film baserat på %{title}. Du kan hjälpa till genom att betygsätta filmer du sett.
-    tv_show: Vi har inte tillräckligt med data för att föreslå någon tv-serie baserad på %{title}. Du kan hjälpa till genom att betygsätta tv-serier du sett.
+    movie: Vi har inte nog med data för att föreslå någon film baserat på %{title}. Du kan hjälpa till genom att betygsätta filmer du har sett.
+    tv_show: Vi har inte tillräckligt med data för att föreslå någon tv-serie baserad på %{title}. Du kan hjälpa till genom att betygsätta tv-serier du har sett.
   no_records: Inget nytt har lagts till.
   no_tv_search_results: Det finns inga tv-serier som stämmer med din sökning.
   no_watchlist_movies:
@@ -5150,8 +5150,8 @@ sv-SE:
     filters:
       language: Språk
       sort:
-        published_at_asc: Publicerad vid (Äldsta först)
-        published_at_desc: Publicerad vid (Nyaste först)
+        published_at_asc: Publicerad den (Äldst först)
+        published_at_desc: Publicerad den (Nyast först)
         sort: Sortera
       type: Typ
     number_of_videos:
