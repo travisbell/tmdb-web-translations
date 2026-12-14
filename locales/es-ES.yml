@@ -1911,6 +1911,14 @@ es-ES:
       '6':
         subject: Se creó por error o su creador pidió que se eliminara
     why_deleting: "¿Por qué quieres borrar esta entrada?"
+    moderator_note:
+      add: Añadir una nota
+      heading: Una nota de nuestros moderadores
+      hint: Enviado a %{username} junto con el mensaje que explica el motivo; si es necesario, traducido a su idioma.
+      label: Nota para el creador (opcional)
+      no_creator: No consta quién creó esta entrada, por lo que no se enviará ningún mensaje.
+      not_sent: Este motivo no es suficiente para envíar un mensaje al creador.
+      original: 'Original:'
   department_credits_count:
     one: '%{department} (%{count} crédito)'
     many: '%{department} (%{count} créditos)'
@@ -2160,6 +2168,111 @@ es-ES:
         other: '%{number} respuestas'
       jump_to_last: Saltar al último tema
       page_of: Página %{current_page} de %{total_pages}
+    content_issues:
+      errors:
+        action: Acción desconocida.
+        change_url: Incluye un enlace al cambio en TMDB, o bien omítelo.
+        closed: El asunto del contenido está cerrado.
+        duplicate_of: Enlace al problema de contenido que se repite.
+        not_marked_fixed: Nadie lo ha marcado arreglado.
+        question: Di qué más necesitas saber.
+        resolution: Elige el motivo por el que se cierra.
+      fields:
+        change_link: cambio
+        change_url: Enlace al cambio (opcional)
+        duplicate_link: el informe se repite
+        duplicate_of: Enlace al informe repetido
+        message: Añadir una respuesta (opcional)
+        message_required: ¿Qué necesitas saber?
+      filters:
+        all_items: Todos los elementos
+        all_languages: Todos los idiomas
+        all_statuses: Todos los estados
+        all_types: Todos los tipos
+        forum_posts: Publicaciones en el foro
+        other_items: Otro
+        reported:
+          1y: Ultimo año
+          30d: Ultimos 30 días
+          90d: Ultimos 90 días
+          all: En cualquier momento
+          label: Reportado
+        unanswered: Aún no hay respuestas
+      actions:
+        confirm_fix: Confirmar corrección
+        propose_fix: Marcado como solucionado
+        request_info: Solicitar más información
+        resolve: Cerrar informe
+        dispute_fix: Aún no está arreglado
+      card:
+        after_fix: Una vez que esté arreglado
+        automatically: Cerrado automáticamente
+        by: por %{name}
+        changes: Cambios
+        closes_on: Se cierra como resuelto el %{date}
+        duplicate_of: Duplicado de
+        edit: Editar
+        episode: Temporada %{season}, Episodio %{episode}
+        kinds:
+          award: Otorgar
+          collection: Recopilación
+          keyword: Palabra clave
+          movie: Película
+          person: Persona
+          production_company: Compañía
+          tv: Programa de televisión
+          tv_network: Red
+        no_details: El reportero no añadió ningún detalle.
+        not_yet: Todavía no
+        step_confirmed: Confirmado
+        step_fixed: Fijado
+        step_reported: Notificado
+        view: Vista
+        whats_wrong: Qué ocurre
+      items:
+        oldest: Informe más antiguo
+        reports:
+          one: '%{count} informe'
+          many: '%{count} informes'
+          other: '%{count} informes'
+      notices:
+        already_fixed: Cerrado como ya corregido por %{by}.
+        duplicate_of: 'Cerrado por ser un duplicado de:'
+        fix_proposed: Marcado como corregido. A menos que quien lo reportó indique lo contrario, se cerrará como corregido el %{date}.
+        needs_info: A la espera de más información por parte de su reportero.
+        not_an_issue: Cerrado por no ser un problema %{by}.
+        stale: 'Cerrado por inactividad: nadie ha respondido en %{years} años. Responde para reabrirlo si el problema persiste.'
+      dialogs:
+        confirm_fix: ¿Cerrar tu informe como resuelto?
+        dispute_fix: Devuélveselo a los editores. Si puedes, indica qué es lo que todavía está mal.
+        propose_fix: Quien lo reportó o un moderador confirma la corrección. Si nadie responde en un plazo de %{days} días, se cierra como corregido.
+        request_info: Se notifica al reportero, y el asunto vuelve a los editores cuando estos responden.
+        resolve: A quien presentó el informe se le notifica el motivo por el cual se cerró.
+      resolutions:
+        already_fixed: Ya está arreglado
+        duplicate: Informe duplicado
+        fixed: Arreglado
+        not_an_issue: No es un problema
+        stale: Duro
+      sorts:
+        active: Recientemente activo
+        newest: Los más recientes primero
+        oldest: Primero los más antiguos
+      states:
+        fix_proposed: A la espera de confirmación
+        needs_info: Requiere información
+      summary:
+        all_newest: Ver todo, empezando por lo más reciente
+        newest: Informes más recientes
+        none: No hay informes abiertos.
+        oldest_first: Procesa la cola, empezando por los elementos más antiguos
+        open: Abierto
+        unanswered: Aún no hay respuestas
+      types:
+        dmca_takedown_request: Retirada por DMCA
+      views:
+        items: Por artículo
+        list: Lista
   dmca_takedown:
     form:
       about_self:
@@ -2380,7 +2493,7 @@ es-ES:
         one: debe ser menor o igual a %{count}
         many: deben ser menores o iguales a %{count}
         other: deben ser menores o iguales a %{count}
-      model_invalid: "'La validación falló: %{errors}'"
+      model_invalid: "La validación falló: %{errors}"
       no_characters_found: No se encontraron personajes
       not_a_number: no es un número
       not_an_integer: debe ser un entero
@@ -4689,6 +4802,16 @@ es-ES:
     primary_character_name: Nombre del personaje principal
   report:
     details_placeholder: Introduce la mayor cantidad de detalles posible. Si se proporcionan más datos en el informe original, se agilizará la solicitud lo máximo posible.
+    private_note: Solo tú y los moderadores verán este informe.
+    errors:
+      item: Esto no se puede denunciar.
+      language: Elige el idioma al que se refiere.
+      type: Elige el tipo de problema.
+      duplicate_missing: Enlace a la entrada duplicada.
+      duplicate_same: Esa es la entrada que estás reportando. Incluye un enlace a la entrada duplicada.
+      duplicate_unknown: Eso no es un enlace a una película, serie de televisión, persona u otra entrada en TMDB.
+    duplicate_of: Enlace a la entrada duplicada
+    duplicate_placeholder: https://www.themoviedb.org/movie/550
   reset_password_text: Escribe tu nombre de usuario debajo para iniciar el proceso de restablecimiento de contraseña.
   sample:
   search:
@@ -5083,7 +5206,7 @@ es-ES:
         movie: Esta película ha sido...
         tv: Esta serie ha sido...
       select: Selecciona un tono...
-    welcome: ¡Bienvenido a Vibes, el nuevo sistema de puntuación de TMDB! Para obtener más información, visita el <span class="%{style}"><a href="%{link}"> manual de aportaciones</a></span>.
+    welcome: ¡Te damos la bienvenida a Vibes, el nuevo sistema de calificación de TMDB! Para obtener más información, visita la <span class="%{style}"><a href="%{link}">guía de contribución</a></span>.
     whats_new: "¿Qué hay de nuevo?"
     whats_your_vibe: ¿Cuál es tu <span class="%{style}">vibra</span>?
     your_vibe:
