@@ -772,7 +772,7 @@ sr-RS:
         message: '<p>Онемогућили сте приступ апликацији <strong>%{application_name}</strong>. Ако је то била грешка или желите поново да покренете процес аутентификације, једноставно се вратите у апликацију и поново затражите дозволу.</p>'
         name: Аутентификација је одбијена
       invalid_request_token:
-        message: Приступни токен који сте послали није важећи. Већином је то зато што је токен истекао. Покушајте да креирате нови и проверите да ли сте га исправно копирали. Ако и даље имате проблема, обратите се програмеру апликације коју користите.
+        message: Токен захтева који сте проследили није исправан. Најчешћи разлог за то јесте истек важности токена. Покушајте да креирате нови и уверите се да сте га исправно копирали. Ако проблеми и даље трају, обратите се програмеру апликације коју користите.
         name: 'Неважећи токен захтева'
   attributes:
     biography: Биографија
@@ -1445,7 +1445,7 @@ sr-RS:
     add_appearances: Додајте појављивања
     add_backdrop: Додајте позадину
     add_backdrop_grp: Додајте позадину за ову групу
-    add_character_backdrop: ''
+    add_character_backdrop: 'Додај позадинску фотографију лика'
     add_completely_free: Уживајте у потпуности без огласа
     add_missing_character: Додајте лик који недостаје
     add_new_appearance: Додајте ново појављивање
@@ -1458,7 +1458,7 @@ sr-RS:
     adding_easy: Додавање у TMDB је једноставно и лако.
     all_done: Све готово?
     all_languages: Сви језици
-    all_record_exists_in_group: ''
+    all_record_exists_in_group: 'Сви записи већ постоје у тренутној групи.'
     already_added: Већ је додато
     alter_popularity: Измените популарност
     are_you_sure: Да ли сте сигурни да желите да наставите?
@@ -1466,7 +1466,7 @@ sr-RS:
     association_already_exists: 'Повезивање већ постоји'
     association_updated: 'Повезивање ажурирано!'
     association_warning: 'Упозорење о промени повезивања!'
-    available_backdrop_images: ''
+    available_backdrop_images: 'Доступне позадинске слике'
     back: Назад
     backdrop: Позадина
     backdrop_image_message: 'Ево неколико позадинских слика које смо одабрали за заглавље. Молимо вас да изаберете једну до три слике како бисте га ажурирали.'
@@ -1476,7 +1476,7 @@ sr-RS:
     cancel_edits: Откажи измене
     character_backdrop_photo: Позадинска слика карактера
     character_bio: Биографија карактера
-    character_header_images: ''
+    character_header_images: 'Слике заглавља ликова'
     character_login_signup_text: 'Морате бити пријављени да бисте наставили. Кликните <a href="%{login}">овде</a> да бисте се пријавили или <a href="%{signup}">овде</a> да бисте се регистровали.'
     character_name: Имена ликова
     character_search_label: Који карактер тражите?
@@ -1484,15 +1484,15 @@ sr-RS:
     character_to_search: Који лик или наслов тражите?
     character_wiki: Wiki карактер
     characters: Ликови
-    check_it_out: ''
+    check_it_out: 'Погледајте'
     check_out_bible: '<p>Погледајте <a target="_blank" href=''%{bible}''>приручник за доприносе</a> за више информација о додавању садржаја у The Movie Database.</p>'
     choose_a_character: Изаберите карактер
     choose_a_character_info: Додавање лика значи повезивање изгледа глумца или глумице која игра одређену улогу. Пример би могла бити Трилогија мрачног витеза (три филма) у којој Кристијан Бејл глуми Бруса Вејна / Бетмена. Та три појављивања у тој улози једнака су једном карактеру.
     choose_backdrop: Изаберите позадину
-    choose_header_images: ''
-    choose_reason: ''
-    community: ''
-    confirm_buffer_time: ''
+    choose_header_images: 'Изаберите слике заглавља'
+    choose_reason: 'Морате да изаберете разлог.'
+    community: 'ЗАЈЕДНИЦА'
+    confirm_buffer_time: 'Потврдите да ли је потребно додатно време за наставак уређивања.'
     confirmation: Потврда
     continue: Настави
     contribute: Допринесите нашој бази
@@ -1502,93 +1502,93 @@ sr-RS:
     create_overview_help: Помозите нам да попунимо биографију за овог лика током низа филмова / ТВ емисија које су направили.
     create_overview_name_help: Молимо промените име карактера само ако постоји одређени разлог или уобичајено име под којим су познати.
     create_overview_note: Глумац и његова фотографија главе не могу се овде уређивати.
-    default_language_results_text: ''
-    delete_backdrop: ''
-    delete_character: ''
-    delete_group: ''
-    delete_group_check: ''
-    do_you_want_continue: ''
-    done_editing: ''
-    drag_title: ''
-    edit_groups: ''
-    edit_groups_description: ''
-    edit_header_images: ''
+    default_language_results_text: 'Резултати су приказани за „en-US” јер за задати текст претраге нису пронађена подударања на изабраном језику.'
+    delete_backdrop: 'Избриши позадину'
+    delete_character: 'Обриши лик'
+    delete_group: 'Обриши групу'
+    delete_group_check: 'Да ли сте сигурни да желите да обришете ову групу?'
+    do_you_want_continue: 'Да ли желите да наставите?'
+    done_editing: 'Завршили сте са уређивањем?'
+    drag_title: 'Превуците наслов за нову групу'
+    edit_groups: 'Уреди групе'
+    edit_groups_description: 'У наставку се налази шаблон за странице ликова. Молимо вас да га попуните тако што ћете унети називе група, <br> кратак садржај и слике, како бисте довршили страницу.'
+    edit_header_images: 'Измени слике заглавља'
     edit_label: измени
-    edit_mode: ''
-    edit_translate: ''
-    edit_translating: ''
-    editing_character_name_uv: ''
-    enter: ''
-    enter_character_name: ''
-    enter_character_synopsis: ''
-    enter_group_synopsis: ''
+    edit_mode: 'Налазите се у режиму уређивања'
+    edit_translate: 'Уреди и преведи'
+    edit_translating: 'Уређивање и превођење'
+    editing_character_name_uv: '<h3>Здраво, <strong>%{user}</strong>!</h3> Изгледа да креираш лика са предложеним именом. Желиш ли да наставиш?'
+    enter: 'Унеси'
+    enter_character_name: 'Унесите име лика'
+    enter_character_synopsis: 'Унесите синопсис лика'
+    enter_group_synopsis: 'Унесите синопсис групе'
     enter_text_search: Молимо унесите појам за претрагу.
     enter_valid_translation: ''
     era: Ера
-    error_while_submitting: ''
-    failed_draft: ''
-    filter_subscribed_services: ''
-    find_character: ''
-    find_character_note: ''
-    finished_selections: ''
-    found_everything: ''
-    frequent_translations: ''
-    group_name: ''
-    group_name_already_exists: ''
-    group_name_required: ''
-    groups_minimum_appearance_msg: ''
-    groups_not_present: ''
-    headshot: ''
-    headshot_window_title: ''
+    error_while_submitting: 'Грешка при слању'
+    failed_draft: 'Није успело преузимање нацрта одговора.'
+    filter_subscribed_services: 'Филтрирај према услугама на које си претплаћен.'
+    find_character: 'Које ликове или наслове бисте желели да пронађете?'
+    find_character_note: 'Пронађите своје омиљене ликове, наслове и још много тога'
+    finished_selections: 'Јесте ли завршили са одабиром?'
+    found_everything: 'Јесте ли пронашли све?'
+    frequent_translations: 'Чести преводи'
+    group_name: 'Назив групе'
+    group_name_already_exists: 'Група са овим ставкама већ постоји. Да ли желите да креирате још једну групу?'
+    group_name_required: 'Потребно је име групе.'
+    groups_minimum_appearance_msg: 'Група мора имати најмање једно појављивање. Молимо вас, додајте појављивање.'
+    groups_not_present: 'За овог лика није додата ниједна група.'
+    headshot: 'Портрет'
+    headshot_window_title: 'Промени портрет лика'
     help_our_mods: Помозите нашим модераторима
     help_our_mods_info: Реците нам нешто о лику! Ово је приватно поље између вас и модераторског тима. Све информације које наведете о лику и зашто га стварате помоћи ће им приликом прегледа ваше странице.
-    icon: ''
-    image_change_1: ''
-    image_media_association: ''
-    in_translate_mode: ''
-    inline_edit_original_name: ''
-    join_community_tmdb: ''
-    launch_label: ''
-    lock_existing_appearances: ''
-    log_tv_movies_watch: ''
-    master_group_limit_error: ''
-    media: ''
-    media_association: ''
-    media_character_id: ''
-    media_type: ''
+    icon: 'Иконица'
+    image_change_1: 'Ова слика је повезана са медијским записом из изабране групе. Ако наставите, промениће се и повезаности особа са тим медијем.'
+    image_media_association: 'Ова слика је повезана са медијским записом. Ако наставите, промениће се и повезаности особа са тим медијем.'
+    in_translate_mode: 'Налазите се у режиму превођења'
+    inline_edit_original_name: 'Оригинални назив'
+    join_community_tmdb: 'Придружите се нашој заједници и допринесите бази података о филмовима (The Movie Database).'
+    launch_label: 'покрени'
+    lock_existing_appearances: 'Закључај постојеће изгледе'
+    log_tv_movies_watch: 'Забележи серије и филмове које гледаш'
+    master_group_limit_error: 'Жао нам је, достигли сте максималан дозвољени број група.'
+    media: 'Медији'
+    media_association: 'Овај медијски садржај је повезан са записом слике из изабране групе. Уколико наставите, промениће се и повезаности особа на тој слици.'
+    media_character_id: 'Идентификатор лика у медијима'
+    media_type: 'Тип медија'
     media_types:
       character: Карактер
-      movie_character_name: ''
-      tv_character_name: ''
+      movie_character_name: 'Имена филмских ликова'
+      tv_character_name: 'Имена ликова из ТВ серија'
       tv_show: Серије
-    movie_titles: ''
+    movie_titles: 'Наслови филмова'
     name: Име
-    navigate_to_dashboard: ''
-    navigate_to_master: ''
+    navigate_to_dashboard: 'Иди на Моју контролну таблу'
+    navigate_to_master: 'Иди на главну страницу'
     need_help: Потребна вам је помоћ?
-    new_to_tmdb: ''
+    new_to_tmdb: 'Нови на TMDB-у'
     next: Даље
-    next_edit_groups: ''
-    next_launch_page: ''
+    next_edit_groups: 'Следеће: Уређивање група'
+    next_launch_page: 'Следеће: Страница за покретање'
     next_nav_label: Даље
-    next_review_page: ''
-    no_appearance_text: ''
-    no_appearance_text_1: ''
-    no_appearance_text_2: ''
-    no_backdrop_in_group: ''
-    no_cast_credits: ''
-    no_records_found: ''
+    next_review_page: 'Следеће: Преглед странице'
+    no_appearance_text: 'Није пронађена ниједна група!'
+    no_appearance_text_1: 'Нису пронађена појављивања! Молимо вас, <a href="/character/%{page_url}/edit/add_appearances?character_name=%{obj_name}">кликните овде</a> да бисте додали нова појављивања!'
+    no_appearance_text_2: 'Није пронађена ниједна група! Молимо вас, <a href="/character/%{page_url}/edit/">кликните овде</a> да бисте додали нову групу!'
+    no_backdrop_in_group: 'Ниједна нова позадина за ликове није додата ниједној групи.'
+    no_cast_credits: 'Нису пронађени подаци о глумачкој постави. Молимо вас, покушајте са другим насловом.'
+    no_records_found: 'Нису пронађени записи. Молимо вас, покушајте са другим насловом.'
     note: Напомена
     note_info: Да бисте наставили, одаберите особу са падајућег менија у наставку.
     note_mods: Напомена за модераторе
     okay: У реду
     optional: опционо
-    page_is_live: ''
+    page_is_live: 'Страница је сада активна!'
     person: Особа
-    person_image_association: ''
+    person_image_association: 'Молимо изаберите нову повезаност са особом за ову слику'
     placeholder_synopsis: ''
     played_by: Игра је
-    please_select_a_person: ''
+    please_select_a_person: 'Молимо изаберите особу'
     popularity_weight: 'Тежина популарности'
     popularity_weight_multiplier: 'Мултипликатор тежине популарности'
     previous: Претходно
@@ -1742,6 +1742,8 @@ sr-RS:
       tv_bible: ТВ библија
     welcome_1: Доброошли на
     welcome_2: Библију доприноса
+    ask:
+      example_1: Могу ли да додам верзију коју су уредили фанови или редитељску верзију?
   contribution_type:
     character_appearance: ''
     movie: ''
@@ -2243,7 +2245,10 @@ sr-RS:
         public: ''
       title: ''
     out_of_login_attempts:
-      description: ''
+      description: 'Искористили сте свих 10 покушаја пријављивања. Моћи ћете поново да покушате за 30 минута. У међувремену, можете покушати и да <a href="%{reset_password_link}">ресетујете лозинку</a>.
+
+
+        Такође можете <a href="%{about_us_link}">да нас контактирате</a> ради подршке.'
       title: ''
     private:
       description:
@@ -2534,7 +2539,7 @@ sr-RS:
     Accounting Supervisor: ''
     Accounting Trainee: ''
     Acting Double: ''
-    Action Director: ''
+    Action Director: 'Редитељ акционих сцена'
     Actor: Глумац
     Actor's Assistant: Асистент глумца
     Adaptation: Адаптација
@@ -2544,7 +2549,7 @@ sr-RS:
     Additional Construction: ''
     Additional Construction Grip: ''
     Additional Dialogue: Додатни дијалози
-    Additional Director of Photography: ''
+    Additional Director of Photography: 'Додатни директор фотографије'
     Additional Editing: Додатна монтажа
     Additional Editor: ''
     Additional Editorial Assistant: ''
@@ -2564,7 +2569,7 @@ sr-RS:
     Additional Production Sound Mixer: ''
     Additional Script Supervisor: ''
     Additional Second Assistant Camera: ''
-    Additional Second Assistant Director: ''
+    Additional Second Assistant Director: 'Додатни други помоћник редитеља'
     Additional Set Dresser: ''
     Additional Set Photographer: ''
     Additional Sound Re-Recording Mixer: ''
@@ -2572,7 +2577,7 @@ sr-RS:
     Additional Soundtrack: ''
     Additional Still Photographer: ''
     Additional Storyboarding: ''
-    Additional Third Assistant Director: ''
+    Additional Third Assistant Director: 'Додатни трећи помоћник редитеља'
     Additional Underwater Photography: ''
     Additional Visual Effects: ''
     Additional Wardrobe Assistant: ''
@@ -2582,19 +2587,19 @@ sr-RS:
     Aerial Camera: ''
     Aerial Camera Technician: ''
     Aerial Coordinator: ''
-    Aerial Director of Photography: ''
+    Aerial Director of Photography: 'Директор фотографије за снимање из ваздуха'
     Ager/Dyer: ''
     Animal Coordinator: ''
     Animal Wrangler: ''
     Animation: Анимација
     Animation Coordinator: ''
     Animation Department Coordinator: ''
-    Animation Director: Анимациони режисер
+    Animation Director: Редитељ анимације
     Animation Fix Coordinator: ''
     Animation Manager: Менаџер анимације
     Animation Production Assistant: ''
     Animation Supervisor: Супервизор анимације
-    Animation Technical Director: ''
+    Animation Technical Director: 'Технички директор за анимацију'
     Animatronic and Prosthetic Effects: ''
     Animatronics Designer: ''
     Animatronics Supervisor: ''
@@ -2620,9 +2625,9 @@ sr-RS:
     Assistant Craft Service: ''
     Assistant Decorator: ''
     Assistant Dialogue Editor: ''
-    Assistant Director: Асистент режисера
-    Assistant Director Trainee: ''
-    Assistant Director of Photography: ''
+    Assistant Director: Асистент режије
+    Assistant Director Trainee: 'Приправник асистента режије'
+    Assistant Director of Photography: 'Асистент директора фотографије'
     Assistant Editor: Асистент монтаже
     Assistant Electrician: ''
     Assistant Extras Casting: ''
@@ -2663,7 +2668,7 @@ sr-RS:
     BTS Videographer: ''
     Back-up Set Production Assistant: ''
     Back-up Truck Production Assistant: ''
-    Background Casting Director: ''
+    Background Casting Director: 'Директор кастинга статиста'
     Background Designer: ''
     Base Camp Operator: ''
     Battle Motion Coordinator: ''
@@ -2680,7 +2685,7 @@ sr-RS:
     CG Engineer: ''
     CG Painter: ''
     CG Supervisor: ''
-    CGI Director: ''
+    CGI Director: 'Редитељ CGI ефеката'
     CGI Supervisor: ''
     Cableman: ''
     Cameo: ''
@@ -2703,7 +2708,7 @@ sr-RS:
     Casting Associate: ''
     Casting Consultant: ''
     Casting Coordinator: ''
-    Casting Director: ''
+    Casting Director: 'Директор кастинга'
     Casting Producer: ''
     Casting Researcher: ''
     Catering: ''
@@ -2725,9 +2730,9 @@ sr-RS:
     Clearances Consultant: ''
     Clearances Coordinator: ''
     Cloth Setup: ''
-    Co-Art Director: ''
+    Co-Art Director: 'Уметнички кодиректор'
     Co-Costume Designer: ''
-    Co-Director: ''
+    Co-Director: 'Кодиректор'
     Co-Editor: ''
     Co-Executive Producer: ''
     Co-Producer: ''
@@ -2775,7 +2780,7 @@ sr-RS:
     Costumer: ''
     Craft Service: ''
     Creative Consultant: ''
-    Creative Director: ''
+    Creative Director: 'Креативни директор'
     Creative Producer: ''
     Creator: Аутор
     Creature Design: ''
@@ -2820,8 +2825,8 @@ sr-RS:
     Digital Storyboarding: ''
     Digital Supervisor: ''
     Directing Lighting Artist: ''
-    Director: Режисер
-    Director of Communications: ''
+    Director: Редитељ
+    Director of Communications: 'Директор комуникација'
     Director of Operations: ''
     Director of Photography: Директор фотографије
     Director of Previsualization: ''
@@ -3043,7 +3048,7 @@ sr-RS:
     Music Co-Supervisor: ''
     Music Consultant: ''
     Music Coordinator: ''
-    Music Director: Музички режисер
+    Music Director: Музички директор
     Music Editor: ''
     Music Producer: ''
     Music Programmer: ''
@@ -3343,7 +3348,7 @@ sr-RS:
     Technical Supervisor: ''
     Techno Crane Operator: ''
     Telecine Colorist: ''
-    Teleplay: ТВ драма
+    Teleplay: Телевизијски сценарио
     Temp Music Editor: ''
     Temp Sound Editor: ''
     Textile Artist: ''
@@ -4334,7 +4339,7 @@ sr-RS:
   no_created_lists: Нисте направили ниједну листу.
   no_crew: За овај %{media_type} нема додатих чланова екипе. Можете помоћи тако што ћете их додати!
   no_description: Опис није унет.
-  no_director: Режисер није додат.
+  no_director: Ниједан редитељ није додат.
   no_episode_images: Сличице епизода нису додате.
   no_favorite_movies:
     current_user: Није додат ниједан филм на твоју листу омиљених.
@@ -4433,9 +4438,9 @@ sr-RS:
     few: '%{count} уређивања'
     other: '%{count} уређивања'
   number_of_items:
-    one: '%{count} item'
-    few:
-    other:
+    one: '%{count} ставка'
+    few: '%{count} ставке'
+    other: '%{count} ставки'
   number_of_results:
     one: '%{count} резултат'
     few: '%{count} резултата'
@@ -4766,7 +4771,7 @@ sr-RS:
       social_settings: Друштвена подешавања
       supported_template_values: ''
     streaming_services:
-      page_title: My Streaming Services
+      page_title: Моји сервиси за стримовање
       streaming_services: Услуге стримовања
   sign_up:
     benefits:
@@ -4796,7 +4801,7 @@ sr-RS:
   support:
     array:
       last_word_connector: ", и "
-      two_words_connector: " and "
+      two_words_connector: " и "
       words_connector: ", "
   the: ''
   time:
