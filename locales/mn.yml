@@ -77,7 +77,7 @@ Discover New Movies & TV Shows: Сүүлийн үеийн кино болон Т
 Popular TV Shows: Алдартай цувралууд
 Optional: Заавал биш
 Community Data: Комьюнити дата
-API Overview: API-н хураангуй
+API Overview: API-н тойм
 Number of Movies: Киноны тоо
 Coming soon!: Удахгүй!
 Play: Тоглуулах
@@ -239,7 +239,7 @@ Convert to Collection?: Цуглуулга руу хөрвүүлэх үү?
 Add Title Logo: Нэрний лого нэмэх
 Crew: Баг
 Featured Crew: Онцлох баг
-Episode Overview: Ангийн хураангуй
+Episode Overview: Ангийн тойм
 Documentation: Баримт бичиг
 3rd Party Applications: Гуравдагч талын аппликэшн
 Name: Нэр
@@ -331,3 +331,390 @@ Add New Season: Шинэ улирал нэмэх
 Guest Stars: Зочин од
 Contribution leaders for the week of: Долоо хоног тутмын топ хувь нэмэр оруулагчид - Хугацаа
 Choose: Сонгох...
+App Directory: App Directory
+Powered by TMDb: TMDB-ээс хангав
+Powered by The Movie Database: The Movie Database-ээс хангав
+Premiere: Нээлт
+Preview: Урьдчилан харах
+Primary Color: Үндсэн өнгө
+Primary Facts: Үндсэн баримт
+Rating: Үнэлгээ
+Read More: Дэлгэрэнгүй унших
+Recent Blog Posts: Шинэ блог бичвэрүүд
+Recent News: Сүүлийн үеийн мэдээ
+Recommendations: Санал болгох
+Regular Cast: Байнгын жүжигчид
+Regions: Бүс нутгууд
+Release Dates & Certifications: Нээлтийн огноо ба гэрчилгээ
+Primary?: Үндсэн?
+Release Information: Нээлтийн мэдээлэл
+Privacy Policy: Нууцлалын бодлого
+Release Note: Тэмдэглэл
+Production Code: Продакшн код
+Release Type: Төрөл
+Production Companies: Продакшн компаниуд
+Reload Page: Хуудсыг дахин ачаалах
+Production Countries: Продакшн улс
+Remove: Хасах
+Production Information: Продакшн мэдээлэл
+Remove from your favorite list: Дуртай жагсаалтаасаа хасах
+Public List?: Олон нийтийн жагсаалт уу?
+Remove from your watchlist: Үзэх жагсаалтаасаа хасах
+Quality: Чанар
+Remove?: Хасах уу?
+Rank: Зэрэглэл
+Rate it!: Үнэлгээ өгнө үү!
+Report: Мэдээлэх
+Rated: Үнэлгээ
+Report an Issue: Асуудал мэдээлэх
+Rated Movies: Үнэлгээтэй кинонууд
+Rated TV Shows: Үнэлгээтэй цувралууд
+Search for a company: Компани хайх
+Staying In Touch: Харилцагчийн дэмжлэг
+accounts:
+  lists:
+    create_list: Жагсаалт үүсгэх
+    my_lists:
+      logged_in: Миний жагсаалт
+      public: '%{username}-н жагсаалт'
+    add_to_lists: Жагсаалтад <span class="bold">%{media_name}</span> нэмэх
+    my_new_list: Миний шинэ жагсаалт...
+    search: Жагсаалт хайх...
+    create_new_list: Шинэ жагсаалт үүсгэх
+    no_lists:
+      logged_in: Та ямар ч жагсаалт үүсгээгүй байна.
+      public: '%{username}-д хуваалцах нээлттэй жагсаалт байхгүй байна.'
+      search: Жагсаалт олдсонгүй.
+    created: Жагсаалт үүсгэсэн
+    page_title:
+      page_owner: Миний жагсаалт
+      public: '%{username}-н жагсаалт'
+    contributor: Хувь нэмэр оруулагч
+    last_updated: Шинэчлэгдсэн
+    no_reviews:
+      public: '%{username} ямар ч сэтгэгдэл бичээгүй байна.'
+      logged_in: Та ямар ч сэтгэгдэл бичээгүй байна.
+  events:
+    recent: Сүүлийн
+    emails:
+      filters:
+        status:
+          Delivery: Хүргэгдсэн
+          Complaint: Эсэргүүцэл
+          Invalid: Хүчингүй
+          status: Статус
+          Bounce: Буцаагдсан
+          Unsubscribed: Захиалга цуцлагдсан
+          Unknown: Үл мэдэгдэх
+      emails: Имэйл
+    notifications:
+      filters:
+        type:
+          Discussion: Хэлэлцүүлэг
+          type: Төрөл
+          Messages: Мессеж
+          General: Ерөнхий
+          List Import: Жагсаалт импортлох
+          Mention: Дурдалт
+    all: Бүгд
+    page_title:
+      recent_events: Сүүлийн үйл явдлууд
+  ratings_reviews:
+    ratings_by_year: Yнэлгээ жилээр
+    page_title:
+      public: '%{username}-н үнэлгээ ба сэтгэгдлүүд'
+      page_owner: Миний үнэлгээ ба сэтгэгдлүүд
+    my_ratings:
+      logged_in: Миний үнэлгээ
+      public: '%{username}-н үнэлгээ'
+    my_reviews:
+      public: '%{username}-н сэтгэгдлүүд'
+      logged_in: Миний сэтгэгдлүүд
+  overview:
+    recent_discussions: Сүүлийн хэлэлцүүлгүүд
+    empty_watched_genres:
+      logged_in: Та ямар ч кино эсвэл цуврал бүртгээгүй байна.
+      public: '%{username} ямар ч кино эсвэл цуврал бүртгээгүй байна.'
+    recent_activity: Сүүлийн үйлдлүүд
+    most_watched_genres: Их үзэлттэй төрөл жанрууд
+    goto_watchlist: Үзэх жагсаалт руу очих
+    30_day_activity: 30 хоногийн үйлдэл
+    empty_recent_activity:
+      logged_in: Та ойрд ямар ч засвар хийгээгүй байна.
+      public: '%{username} ойрд ямар ч засвар хийгээгүй байна.'
+    empty_upcoming_watchlist:
+      logged_in: Таны үзэх жагсаалтад удахгүй гарах кино байхгүй байна.
+    total_ratings: Нийт үнэлгээ
+    goto_discussions: Хэлэлцүүлэг рүү очих
+    upcoming_watchlist: Үзэх жагсаалтаас удахгүй гарах зүйлс
+    total_edits: Нийт засвар
+    rating_overview: Үнэлгээний тойм
+  filters:
+    first_air_date: Анхны цацалтын огноо
+    date_rated: Үнэлгээ өгсөн огноо
+    air_date: Цацалтын огноо
+    score: Оноо
+    popularity: Алдар нэр
+    most_popular: Хамгийн алдартай
+    upcoming: Удахгүй гарах
+    newest: Хамгийн шинэ
+    release_date: Нээлтийн огноо
+    date_added: Нэмэгдсэн огноо
+    my_rating: Миний үнэлгээ
+    alphabetical: Цагаан толгойн дарааллаар
+    rating: Үнэлгээ
+  page_title:
+    page_owner: Миний профайл
+    public: '%{username}-н профайл'
+  statuses:
+    banned: Хориглосон
+    deleted: Устсан
+    ok: Ок
+  recommendations:
+    no_recommendations_helper: Дуртай кинонуудаа оруулаад (илүү их байх тусмаа сайн) дахин ирээрэй.
+    page_title: Санал болгох
+    my_recommendations: Надад санал болгох
+    no_recommendations_helper_2: Кино, цувралд үнэлгээ өгөөд (их байх тусмаа сайн) хэдэн цаг өгвөл бид юу хийж чадахыг харах боломжтой. Та илүү их контент үзэж, үнэлгээ өгөх тусам эдгээр саналууд шинэчлэгдэх болно.
+    no_recommendations: Танд санал болгоход хангалттай мэдээлэл алга байна.
+  activity:
+    table:
+      language_abbreviation: Хэл
+      action: Үйлдэл
+      edit: Засвар
+      key: Түлхүүр
+    page_title:
+      public: '%{username}-н сүүлийн үйлдлүүд'
+      page_owner: Миний сүүлийн үйлдлүүд
+    media_types:
+      others: Бусад
+      all: Бүгд
+      people: Хүмүүс
+      movies: Кино
+      tv: ТВ
+    legend:
+      added: Нэмэгдсэн
+      created: Үүсгэсэн
+      updated: Шинэчлэгдсэн
+      deleted: Устгагдсан
+    activity: Үйл ажиллагаа
+  export:
+    csv_explanation: Хэрэв та энэ жагсаалтын хуулбарыг CSV файл руу экспортлохыг хүсвэл доорх "Экспортлох" товчийг дарна уу. Бид экспортыг үүсгэж, танд имэйлээр илгээх болно. Таны жагсаалтын хэмжээнээс хамааран үүнийг дуусгахад хэдэн минут шаардагдаж магадгүй.
+    export_csv: CSV экспортлох
+    export: Экспортлох
+  watchlist:
+    my_watchlist:
+      public: '%{username}-н үзэх жагсаалт'
+      logged_in: Миний үзэх жагсаалт
+    next_month: Дараа сар
+    page_title:
+      page_owner: Миний үзэх жагсаалт
+      public: '%{username}-н үзэх жагсаалт'
+    this_month: Энэ сар
+    this_week: Энэ долоо хоног
+    view_them: Жагсаалт харах
+  discussions:
+    not_watching: Та ямар ч хэлэлцүүлэг дагаагүй байна.
+    my_active_boards: Миний идэвхтэй хэлэлцүүлэг
+    my_discussions: Миний хэлэлцүүлэг
+    page_title:
+      page_owner: Миний хэлэлцүүлэг
+      public: '%{username}-н хэлэлцүүлэг'
+  favorites:
+    my_favorites:
+      public: '%{username}-н дуртай'
+      logged_in: Миний дуртай
+    page_title:
+      public: '%{username}-н дуртай'
+      page_owner: Миний дуртай
+  average_tv_score: Дундаж<br>Цувралын оноо
+  navigation:
+    reviews: Сэтгэгдэл
+    favorites: Дуртай
+    ratings: Үнэлгээ
+    ratings_reviews: Үнэлгээ ба сэтгэгдэл
+    recommendations: Санал болгох
+    lists: Жагсаалт
+    discussions: Хэлэлцүүлэг
+    watchlist: Үзэх жагсаалт
+    overview: Тойм
+  sort_options:
+    desc: Буурахаар
+    asc: Өсөхөөр
+  average_movie_score: Дундаж<br>Киноны оноо
+  member_since: 'Бүртгүүлсэн: %{date}'
+  filter_by: 'Шүүх:'
+  tips:
+    import_imdb_ratings: Та өөрийн үнэлгээг IMDb-ээс импортлох боломжтой.
+    tip: Зөвлөгөө
+  reviews:
+    page_title:
+      public: '%{username}-н сэтгэгдэл'
+      page_owner: Миний сэтгэгдэл
+  order: 'Дараалал:'
+TV Show Results: Цувралын үр дүн
+account_drop_down:
+  lists: Жагсаалт
+  join_tmdb: TMDB-д бүртгүүлэх
+  reviews: Сэтгэгдэл
+  discussions: Хэлэлцүүлэг
+  edit_profile: Профайл засах
+  profile_and_settings: Профайл ба Тохиргоо
+  login: Нэвтрэх
+  watchlist: Үзэх жагсаалт
+  settings: Тохиргоо
+  sign_up: Бүртгүүлэх
+  logout: Гарах
+  view_profile: Профайл харах
+  messages: Мессежүүд
+  ratings: Үнэлгээ
+View All Posters: Бүх постерыг харах
+Top Rated Movies: Шилдэг үнэлгээтэй кинонууд
+Website Terms: Вэбсайтын нөхцөл
+Step 4: Алхам 4
+Timezone: Цагийн бүс
+Season Specials: Улирлын тусгай ангиуд
+Upcoming Movies: Удахгүй гарах кинонууд
+User Score: Хэрэглэгчийн оноо
+Subject: Гарчиг
+Search for a country: Улс хайх
+Seasons: Улирал
+Secondary Color: Хоёрдогч өнгө
+Talk: Яриа
+Show: Харах
+Show More: Дэлгэрэнгүй харах
+Share: Хуваалцах
+api_for_business:
+  form:
+    email:
+      error: зөв форматлагдаагүй байна
+      label: Таны имэйл хаяг
+    company_name:
+      label: Компанийн нэр
+    name:
+      label: Нэр
+    company_url:
+      label: Компанийн URL
+    error: хоосон байж болохгүй
+    description:
+      label: API-аар юу хийхээ тайлбарлана уу
+  api_for_business: Бизнест зориулсан API
+View Edit History: Засварын түүхийг харах
+TV Shows Airing Today: Өнөөдөр цацагдаж буй цувралууд
+Step 5: Алхам 5
+Top Billed Cast: Гол дүрүүд
+Submit: Илгээх
+Social: Сошиал
+Translate Person: Орчуулах
+Size: Хэмжээ
+Search for a movie, TV show, person: Кино, цуврал, хүн хайх...
+Type of Problem: Асуудлын төрөл
+Stats: Статистик
+View Discussions: Хэлэлцүүлгүүдийг харах
+TV Show: Цуврал
+Type: Төрөл
+Watchlists: Үзэх жагсаалт
+Translated Title: Орчуулсан нэр
+View All Episode Images: Бүх ангийн зургийг харах
+Year: Жил
+Theatrical: Театрын
+See Episodes: Ангиудыг үзэх
+URL: URL
+Television: Телевиз
+View More: Илүү ихийг харах
+Sort Cast: Жүжигчид эрэмбэлэх
+Share Link: Холбоос хуваалцах
+Step 1: Алхам 1
+View All Episodes: Бүх ангийг харах
+Watch Online: Онлайнаар үзэх
+Tagged People: Таглагдсан хүн
+Translation: Орчуулга
+Today: Өнөөдөр
+Sort: Эрэмбэлэх
+Resend Activation Email: Идэвхжүүлэх имэйлийг дахин илгээх
+Send: Илгээх
+Type of Use: Хэрэглээний төрөл
+Terms of Use: Хэрэглэх нөхцөл
+'Yes': Тийм
+Required: Шаардлагатай
+Revenue: Орлого
+Search for a movie or TV show: Кино эсвэл цуврал хайх
+Translated Name: Орчуулсан нэр
+Step 2: Алхам 2
+Site: Сайт
+TV Shows: Цувралууд
+View Profile Images: Профайл зургуудыг харах
+Search for a genre: Төрөл хайх
+account:
+  reviews:
+    delete:
+      message: Энэ сэтгэгдлийг бүрмөсөн устгах бөгөөд буцаах боломжгүй.
+View All Backdrops: Бүх дэвсгэр зургийг харах
+TV Show Status: Цувралын төлөв
+Website Updates: Вэбсайтын шинэчлэлтүүд
+Season Regulars: Улирлын байнгын жүжигчид
+Step 3: Алхам 3
+Sort By: Эрэмбэлэх
+Title: Нэр
+Status: Статус
+Sessions: Сэшнүүд
+Translate Movie: Орчуулах
+Select One: Нэгийг сонгоно уу...
+View the Collection: Цуглуулгыг харах
+TV Show Watchlist: Цуврал үзэх жагсаалт
+Update: Шинэчлэх
+Written by: Зохиогч
+Your lists: Таны жагсаалт
+TV Show Data: Цувралын тухай
+Summary: Хураангуй
+Stage Name: Тайзны нэр
+Reported Issues: Мэдээлсэн асуудлууд
+Top Rated TV Shows: Шилдэг үнэлгээтэй цувралууд
+Sort Regular Cast: Байнгын жүжигчид эрэмбэлэх
+Search: Хайх
+Runtime: Хугацаа
+Tagline: Уриа
+Translate Collection: Орчуулах
+Reset: Дахин тохируулах
+Your rating: Таны үнэлгээ
+State: Муж
+Success: Амжилттай
+Support Forums: Дэмжлэгийн форумууд
+Spoken Languages: Ярианы хэл
+Translate Award: Орчуулах
+Status Codes: Статус код
+Request an API Key: API түлхүүр хүсэх
+Top Users: Шилдэг хэрэглэгчид
+Select a category: Ангилал сонгоно уу...
+View: Харах
+Theatrical (limited): Театрын (хязгаарлагдмал)
+View All Seasons: Бүх улирлыг харах
+TV Network: ТВ суваг
+Upload Logo: Лого байршуулах
+Watchlist: Үзэх жагсаалт
+Save: Хадгалах
+already_translated_in: '%{page_title} нь аль хэдийн дараах хэл рүү орчуулагдсан байна.'
+The Basics: Үндсэн мэдээлэл
+Search for a keyword: Түлхүүр үг хайх
+System Status: Системийн төлөв
+TV: ТВ
+TV Recommendations: Санал болгох цувралууд
+View Episodes: Ангиудыг харах
+TV Show Type: Цувралын төрөл
+Translated Tagline: Орчуулсан уриа
+Search for a language: Хэл хайх...
+View Original: Эх хувийг харах
+Season Overview: Улирлын тойм
+Sharing: Хуваалцах
+Translations: Орчуулгууд
+Season: Улирал
+Website: Вэбсайт
+Specials: Тусгай материалууд
+Reset Password: Нууц үгийг дахин тохируулах
+Support: Дэмжлэг
+Translate TV Series: Орчуулах
+View All Videos: Бүх видеог харах
+Season Number: Улирлын дугаар
+Video?: Видео?
+Translated Overview: Орчуулсан тойм
+Search for a movie: Кино хайх
+Zip Code: Шуудангийн код
