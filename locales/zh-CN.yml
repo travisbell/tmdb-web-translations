@@ -1192,9 +1192,7 @@ zh-CN:
           meaning: 针对 2-11 岁儿童的节目；商业电视台必须在每个工作日和周末不限时段播出至少 30 分钟的 P 级内容。P 级节目播出过程中不得插播广告。
         '2':
           meaning: |-
-            面向 5–14 岁大龄儿童的节目；商业电视台每个工作日，必须在早上 7:00–8:00 或下午 16:00–20:30 之间播出至少 30 分钟的 C 级内容。
-            每周还需额外播出 2.5 小时该类内容，既可安排在上述时段内，也可放在周末、学校假期的 7:00–20:30 之间；合计每周 5 小时（按全年平均，即一年 260 小时）。
-            C 级内容在广告投放上受到相应约束（通常每 30 分钟时段内广告最多 5 分钟；若包含宣传短片、社区公告，则上限为 7 分钟）。
+            面向 5–14 岁大龄儿童的节目；商业电视台每个工作日，必须在早上 7:00–8:00 或下午 16:00–20:30 之间播出至少 30 分钟的 C 级内容。每周还需额外播出 2.5 小时该类内容，既可安排在上述时段内，也可放在周末、学校假期的 7:00–20:30 之间；合计每周 5 小时（按全年平均，即一年 260 小时）。C 级内容在广告投放上受到相应约束（通常每 30 分钟时段内广告最多 5 分钟；若包含宣传短片、社区公告，则上限为 7 分钟）。
         '3':
           meaning: 普通节目；所有年龄段都可以观看此分级节目。
         '4':
@@ -1757,8 +1755,8 @@ zh-CN:
       error_rate_limited: 您的提问过于频繁。请稍后再试。
       example_4: 如何修复比例显示错误的海报？
       forums: 在论坛提问
-      error_invalid_question: 问题最大字符长度为%{max}
-      heading: 什么是受支持的
+      error_invalid_question: 问题最大字符长度为%{max}。
+      heading: 什么是受支持的？
   contribution_type:
     character_appearance: 角色形象
     movie: 电影
@@ -2037,7 +2035,7 @@ zh-CN:
       last_reply_with_datetime_and_username: 于 %{date} %{time}<br>由 %{username}
       last_reply_with_datetime_v2: '最新回复于 %{date}%{time}'
       last_reply_with_datetime_and_username_v2: '%{username} 最新回复于 %{date}%{time}'
-      posted_by_with_datetime: '发布于 <time class="timeago" datetime="%{time}">'
+      posted_by_with_datetime: '发布于 <time class="timeago" datetime="%{time}">%{time}</time>'
       posted_by_with_datetime_and_username: ''
       replied_by_with_datetime_and_username: ''
       replied_by: '%{username}回复了'
