@@ -409,7 +409,7 @@ accounts:
       emails: Имэйл
       number_of_items:
         one: '%{count}ш имэйл'
-        other:
+        other: '%{count}ш имэйл'
     notifications:
       filters:
         type:
@@ -421,10 +421,10 @@ accounts:
           Mention: Дурдалт
       notifications:
         one: мэдэгдэл
-        other:
+        other: мэдэгдэл
       number_of_items:
-        one: ш мэдэгдэл
-        other:
+        one: '%{count}ш мэдэгдэл'
+        other: '%{count}ш мэдэгдэл'
     all: Бүгд
     page_title:
       recent_events: Сүүлийн үйл явдлууд
@@ -523,10 +523,10 @@ accounts:
     view_them: Жагсаалт харах
     no_upcoming_movies:
       one: Таны үзэх жагсаалтад удахгүй гарах кино байхгүй байна. Таны үзэх жагсаалтад %{count} кино байна.
-      other:
+      other: Таны үзэх жагсаалтад удахгүй гарах кино байхгүй байна. Таны үзэх жагсаалтад %{count} кино байна.
     no_upcoming_tv_shows:
       one: Таны үзэх жагсаалтад удахгүй гарах цуврал байхгүй байна. Таны үзэх жагсаалтад %{count} цуврал байна.
-      other:
+      other: Таны үзэх жагсаалтад удахгүй гарах цуврал байхгүй байна. Таны үзэх жагсаалтад %{count} цуврал байна.
   discussions:
     not_watching: Та ямар ч хэлэлцүүлэг дагаагүй байна.
     my_active_boards: Миний идэвхтэй хэлэлцүүлэг
@@ -733,5 +733,5 @@ Video?: Видео?
 Translated Overview: Орчуулсан тойм
 Search for a movie: Кино хайх
 Zip Code: Шуудангийн код
-add_to_list: '%{media_title}-г өөрийн жагсаалтад нэмэх'
+add_to_list: '%{media_title}-г өөрийн жагсаалтад нэмэх...'
 Username: ID
