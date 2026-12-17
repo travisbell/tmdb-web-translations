@@ -1743,6 +1743,21 @@ zh-CN:
       retry: 重试
       copied: 已复制
       hint: 按下回车键来发送（按下shift+回车来换行）
+      login_button: 登录后提问
+      login_title: 登录后向Contribution Bible提问
+      placeholder: 提问关于为TMDB做出贡献的问题...…
+      rate_down: 没用
+      rate_up: 有用
+      reset: 新对话
+      sources: 来源
+      submit: 提问
+      thanks: 感谢您的反馈
+      error_failed: 出错了。请稍后重试。
+      error_login_required: 您的登录状态已过期。请登录后提问。
+      error_rate_limited: 您的提问过于频繁。请稍后再试。
+      example_4: 如何修复比例显示错误的海报？
+      forums: 在论坛提问
+      error_invalid_question: 问题最大字符长度为%{max}
   contribution_type:
     character_appearance: 角色形象
     movie: 电影
@@ -1868,6 +1883,10 @@ zh-CN:
       '6':
         subject: 误创建，或创建者要求删除
     why_deleting: 你为什么要删除此条目？
+    moderator_note:
+      add: 添加注释
+      heading: 来自管理员的注释
+      label: 给创作者的注释（可选）
   department_credits_count:
     other: '%{department} (参与 %{count} 部作品)'
   departments:
@@ -1945,7 +1964,7 @@ zh-CN:
         latest_ceremony: ''
       last_ceremony:
         latest_ceremony: ''
-        search_all_countries: ''
+        search_all_countries: '在所有国家中搜索'
         search_latest_ceremony: ''
       adult_content: '成人内容'
       exclude_adult: '排除成人内容'
@@ -2015,12 +2034,12 @@ zh-CN:
     category:
       last_reply_with_datetime: 于 %{date} %{time}
       last_reply_with_datetime_and_username: 于 %{date} %{time}<br>由 %{username}
-      last_reply_with_datetime_v2: ''
-      last_reply_with_datetime_and_username_v2: ''
+      last_reply_with_datetime_v2: '最新回复于 %{date}%{time}'
+      last_reply_with_datetime_and_username_v2: '%{username} 最新回复于 %{date}%{time}'
       posted_by_with_datetime: ''
       posted_by_with_datetime_and_username: ''
       replied_by_with_datetime_and_username: ''
-      replied_by: ''
+      replied_by: '%{username}回复了'
     discussion_activity: 讨论动态
     email_notifications:
       email_notifications: 电子邮件通知
@@ -2089,6 +2108,16 @@ zh-CN:
       no_subscribers: 无订阅者
       users_in_discussion: 关注此讨论的用户
     your_account: 你的账户
+    action_messages:
+      closed: 贴文已关闭
+      made_private: 标记为私密贴文
+      made_public: 标记为公开贴文
+      opened: 贴文已重新打开
+      stopped_watching: 停止关注
+      subscribed: 已订阅
+      unsubscribed: 取消订阅
+      watching: 关注中
+    admin_actions: 管理员操作
   dmca_takedown:
     form:
       about_self:
@@ -4480,7 +4509,7 @@ zh-CN:
       resend_verification_email_text: 未收到你的账户验证邮件？在下方输入你的电子邮箱以重新发送。
       reset_password_text: 输入你注册 TMDB 账户所使用的邮箱，然后我们将向您发送重置密码所需的步骤。
       adult_content:
-        show_adult_content: ''
+        show_adult_content: '显示成人内容？'
         confirm_popup:
           title: ''
           message: ''
