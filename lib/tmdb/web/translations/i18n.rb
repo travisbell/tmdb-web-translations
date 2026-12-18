@@ -91,11 +91,11 @@ module TMDb
 
       SUPPORTED_UI_LANGUAGES = [
         "en-US", "af-ZA", "ar-EG", "ar-SA", "be-BY", "bg-BG", "bn-BD", "bn-IN", "ca-AD", "ca-ES", "cs-CZ", "da-DK", "de-DE",
-        "el-GR", "en-AU", "en-CA", "en-GB", "es-AR", "es-ES", "es-MX", "eu-ES", "fa-IR", "fi-FI", "fr-CA", "fr-FR", "gl-ES",
-        "he-IL", "hi-IN", "hr-HR", "hu-HU", "id-ID", "it-IT", "ja-JP", "ka-GE", "kk-KZ", "kn-IN", "ko-KR", "ku-TR", "lt-LT",
-        "lv-LV", "ml-IN", "mn-MN", "nb-NO", "nl-BE", "nl-NL", "no-NO", "pl-PL", "pt-BR", "pt-PT", "ro-RO", "ru-RU", "sk-SK", "sl-SI",
-        "so-SO", "sq-AL", "sr-RS", "sv-SE", "ta-IN", "te-IN", "th-TH", "tr-TR", "uk-UA", "uz-UZ", "vi-VN", "zh-CN", "zh-HK",
-        "zh-SG", "zh-TW"
+        "el-GR", "en-AU", "en-CA", "en-GB", "eo-EO", "es-AR", "es-CL", "es-ES", "es-MX", "es-PA", "eu-ES", "fa-IR", "fi-FI",
+        "fr-CA", "fr-FR", "gl-ES", "he-IL", "hi-IN", "hr-HR", "hu-HU", "id-ID", "it-IT", "ja-JP", "ka-GE", "kk-KZ", "kn-IN",
+        "ko-KR", "ku-TR", "lt-LT", "lv-LV", "ml-IN", "mn-MN", "nb-NO", "nl-BE", "nl-NL", "no-NO", "oc-FR", "pl-PL", "pt-BR",
+        "pt-PT", "ro-RO", "ru-RU", "sk-SK", "sl-SI", "so-SO", "sq-AL", "sr-RS", "sv-SE", "ta-IN", "te-IN", "th-TH", "tr-TR",
+        "uk-UA", "uz-UZ", "vi-VN", "zh-CN", "zh-HK", "zh-SG", "zh-TW"
       ].freeze
 
       class << self
