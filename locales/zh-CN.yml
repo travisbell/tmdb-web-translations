@@ -2117,6 +2117,78 @@ zh-CN:
       unsubscribed: 取消订阅
       watching: 关注中
     admin_actions: 管理员操作
+    content_issues:
+      card:
+        episode: 第%{season}季，第%{episode}集
+        not_yet: 暂无
+        kinds:
+          award: 奖项
+          keyword: 关键字
+          movie: 电影
+          person: 人物
+          production_company: 公司
+          tv: 电视节目
+          tv_network: 电视网络
+        step_confirmed: 已确认
+        view: 查看
+        whats_wrong: 发生了什么
+        duplicate_of: 重复
+        edit: 编辑
+        no_details: 报告者未添加任何细节。
+      errors:
+        question: 说说你还需要了解什么。
+        not_marked_fixed: 还没有人标记它为已修复。
+        action: 未知操作
+      filters:
+        all_languages: 所有语言
+        reported:
+          label: 已报告
+          1y: 去年
+          30d: 近30天
+          90d: 近90天
+          all: 任何时间
+        all_statuses: 所有状态
+        unanswered: 暂无回复
+        all_types: 所有类型
+        forum_posts: 论坛贴文
+        other_items: 其他
+        all_items: 所有条目
+      notices:
+        stale: 因长期无活动而关闭：已有 %{years} 年无人回复。如果问题依然存在，请回复以重新开启。
+        already_fixed: 已关闭，该问题已由 %{by} 修复。
+        duplicate_of: 因内容重复已关闭，原文：
+        fix_proposed: 标记为已修复。除非报告者表示未解决，否则将于 %{date} 以“已修复”状态关闭。
+        not_an_issue: 已关闭，原因：非问题 %{by}。
+      states:
+        fix_proposed: 等待确认
+        needs_info: 补充信息
+      resolutions:
+        already_fixed: 已修复
+        duplicate: 重复报告
+        fixed: 已修复
+        not_an_issue: 非问题
+        stale: 过时
+      fields:
+        change_link: 变化
+        change_url: 链接到该更改(可选)
+        duplicate_link: 报告重复
+        duplicate_of: 链接到重复的报告
+        message: 添加回复（可选）
+        message_required: 你需要知道什么？
+      items:
+        oldest: 最早的报告
+        reports:
+          other: '%{count}条报告'
+      summary:
+        all_newest: 查看所有，最新优先
+        newest: 最新报告
+        none: 没有待处理的报告。
+      dialogs:
+        dispute_fix: 把它发回给编辑者。如果可以，请告诉我们还有哪些问题。
+      sorts:
+        active: 最近活跃
+        newest: 最新优先
+        oldest: 最早优先
   dmca_takedown:
     form:
       about_self:
@@ -4512,7 +4584,7 @@ zh-CN:
         confirm_popup:
           title: ''
           message: ''
-          confirm_button: ''
+          confirm_button: '是的，我18岁或以上'
           cancel_button: '取消,我未满18岁'
     api:
       api: API
