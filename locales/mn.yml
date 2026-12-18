@@ -612,6 +612,7 @@ api_for_business:
     error: хоосон байж болохгүй
     description:
       label: API-аар юу хийхээ тайлбарлана уу
+    success: Байгууллагын борлуулалтын хүсэлтээ илгээсэнд баярлалаа!
   api_for_business: Бизнест зориулсан API
 View Edit History: Засварын түүхийг харах
 TV Shows Airing Today: Өнөөдөр цацагдаж буй цувралууд
@@ -735,3 +736,129 @@ Search for a movie: Кино хайх
 Zip Code: Шуудангийн код
 add_to_list: '%{media_title}-г өөрийн жагсаалтад нэмэх...'
 Username: ID
+awards:
+  category_empty: Энэ ангилалд номинац байхгүй.
+  nominations:
+    shared_with: Хуваалцсан...
+    one: 1 номинац
+    locked: Модератор шинэ номинац нэмэхийг идэвхгүй болгож, түгжсэн.
+    nomination: Номинац
+    other: '%{count} номинац'
+    add_nomination: Номинац нэмэх
+    title: Номинац
+    movie: Кино
+  most_nominated_people: Хамгийн их номинацид нэр дэвшсэн хүмүүс
+  ceremonies:
+    locked: Модератор шинэ ёслол нэмэхийг идэвхгүй болгож, түгжсэн.
+    date: Огноо
+    add_ceremony: Ёслол нэмэх
+    title: Ёслол
+    limits: Хязгаарлалтууд
+    number: Дугаар
+    ceremony: Ёслол
+    ceremonies: Ёслол
+    release_date_min: Нээлтийн огнооны доод хязгаар
+    location: Байршил
+    release_date_max: Нээлтийн огнооны дээд хязгаар
+  admin:
+    delete: Шагнал устгах
+  air_date:
+    past: '%{date} цацагдсан'
+    future: '%{date} цацагдна'
+  show_info:
+    runtime: Хугацаа
+    location: Байршил
+    hosted_by: Зохион байгуулагч
+    title: Шоуны мэдээлэл
+    preshow_hosts: Урьдчилсан шоуны хостууд
+    network: Нэвтрүүлэгч
+    produced_by: Продюсер
+    directed_by: Найруулагч
+  categories:
+    media_type: Медиа төрөл
+    add_category: Ангилал нэмэх
+    name: Нэр
+    category: Ангилал
+    date_started: Эхэлсэн огноо
+    categories: Ангилал
+    display_type: Дэлгэцийн төрөл
+    locked: Модератор шинэ ангилал нэмэхийг идэвхгүй болгож, түгжсэн.
+    started_on: '%{date}-нд эхэлсэн'
+    title: Нэр
+    ended_on: '%{date}-нд дууссан'
+    date_ended: Дууссан огноо
+  field:
+    homepage: Нүүр хуудас
+    name: Нэр
+    overview: Тойм
+  new_award:
+    header_1: Шинэ шагнал
+    header_2: Шинэ шагнал нэмэх
+    award_details: Шагналын дэлгэрэнгүй мэдээлэл
+    note: TMDB дээр шинэ шагнал нэмэх нь маш энгийн бөгөөд хялбар. Манай засварлах систем хэрхэн ажилладаг талаар асуух зүйл байвал <a href="%{bible_href}">хувь нэмэр оруулах гарын авлага</a>-тай танилцах эсвэл <a href="%{talk_href}">форум</a>-аар зочлоорой.
+    verify: Баталгаажуулж хадгалах
+    click_next: Энэхүү гурван үе шаттай заавар нь танд үүсгэх үйл явцыг гүйцэтгэхэд тусална. Эхлэхийн тулд "Дараах" дээр дарна уу.
+    getting_started: Эхлэх
+  title: Шагнал
+  most_awarded_films: Хамгийн их шагнал хүртсэн кино
+  award: Шагнал
+  nominee: Нэр дэвшигч
+  most_nominated_films: Хамгийн олон номинацид нэр дэвшсэн кино
+  media_page_description: TMDB дээр %{name}-н шагналын номинац болон ялалтыг үзнэ үү. %{name} нь %{nominations} болон %{wins} хүртсэн.
+  most_awarded_people: Хамгийн их шагнал хүртсэн хүмүүс
+  winner: Ялагч
+  add_nomination: Номинац нэмэх
+  alternative_names: Өөр нэр
+  wins:
+    one: 1 ялалт
+    other: '%{count} ялалт'
+back_options:
+  episode_list: Ангийн жагсаалт руу буцах
+  home: Нүүр лүү буцах
+  episode: Анги руу буцах
+  award: Шагнал руу буцах
+  ceremony: Ёслол руу буцах
+  named_episode_group: '&lsquo;%{group_name}&rsquo; грүп рүү буцах'
+  episode_groups: Ангийн грүп рүү буцах
+  back: Буцах
+  main: Үндсэн хэсэг рүү буцах
+api_session:
+  statuses:
+    invalid_request_token:
+      name: Хүсэлтийн токен хүчингүй байна
+      message: Таны илгээсэн хүсэлтийн токен хүчингүй байна. Ихэнх тохиолдолд энэ нь токен хугацаа нь дууссантай холбоотой байдаг. Шинээр үүсгэж, зөв хуулсан эсэхээ шалгаарай. Хэрэв асуудал гарсаар байвал ашиглаж буй аппликэшнийхээ хөгжүүлэгчтэй холбогдоно уу.
+    denied:
+      message: <p>Та <strong>%{application_name}</strong>-д хандах эрхийг татгалзсан байна. Хэрэв энэ нь алдаа байсан бол эсвэл та баталгаажуулах үйлдлийг дахин эхлүүлэхийг хүсвэл аппликэшн руу буцаж очоод дахин зөвшөөрөл хүснэ үү.</p>
+      name: Баталгаажуулалтаас татгалзсан
+    completed:
+      message: Та <strong>%{application_name}</strong>-д унших болон бичих зөвшөөрөл олгосон байна. Та одоо аппликэшн руу буцаж очоод энэ цонхыг хааж болно. Та бүртгэлийнхээ тохиргооны хуудасны "Сэшнүүд" хуудас руу орж энэ хандалтыг цуцлах боломжтой.
+      name: Баталгаажуулалт зөвшөөрөгдлөө
+  3rd_party_request: Гуравдагч талын баталгаажуулалтын хүсэлт
+  account_required:
+    need_account: Үргэлжлүүлэхийн тулд нэвтрэх шаардлагатай!
+    title: Бүртгэл шаардлагатай
+  approved_session: Та %{application_name}-г зөвшөөрсөн байна. Энэ цонхыг хааж болно.
+  invalid_api_app:
+    title: API хэрэглэгч буруу байна
+    message: Одоогоор баталгаажиж буй API хэрэглэгч хүчингүй байна.
+  request_token_approval:
+    message: '{{APP}} таны өмнөөс өгөгдөл унших, бичих зөвшөөрөл хүсэж байна. Хэрэв та TMDB-ээс гадуур жагсаалтаа хадгалах эсвэл кинонуудыг үнэлэх гэх мэт зүйлсийг хийхийг хүсвэл энэ нь зайлшгүй шаардлагатай.'
+  missing_request_token:
+    title: Хүсэлтийн токен байхгүй байна
+    message: Хэрэглэгчийн бүртгэлийг баталгаажуулахын тулд хүсэлтийн токен шаардлагатай.
+  continue: Хэрэв үргэлжлүүлэхийг хүсвэл доорх зөвшөөрөх товчийг дарна уу. Үгүй бол энэ цонхыг хааж болно.
+attributes:
+  biography: Намтар
+  to_accounts_ids: To
+  translated_overview: Тойм
+  iso_3166_1: Улс
+  external_href: URL
+  homepage: Нүүр хуудас
+  normalized_username: Хэрэглэгчийн нэр
+  tv_series_status: Цувралын төлөв
+  title: Нэр
+  certification: Гэрчилгээ
+  iso_639_1: Хэл
+  overview: Тойм
+  normalized_email: Имэйл
+average edits per day: өдөр тутмын дундаж засварын тоо
