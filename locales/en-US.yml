@@ -2095,10 +2095,12 @@ en-US:
           tv_network: Network
         no_details: The reporter didn't add any details.
         not_yet: Not yet
+        reports:
+          one: "%{formatted} report"
+          other: "%{formatted} reports"
         step_confirmed: Confirmed
         step_fixed: Fixed
         step_reported: Reported
-        view: View
         whats_wrong: What's wrong
       dialogs:
         confirm_fix: Close your report as fixed?
@@ -2134,6 +2136,7 @@ en-US:
           90d: Last 90 Days
           all: Any Time
           label: Reported
+        reporter: Reporter
         unanswered: No Replies Yet
       items:
         oldest: Oldest report
@@ -2243,6 +2246,13 @@ en-US:
         votes:
           one: "%{count} vote"
           other: "%{count} votes"
+      reporter:
+        closed: Closed
+        everyone: Show everyone's reports
+        fixed_share: "%{percent} of those closed with a reason"
+        open: Open
+        reports: Reports
+        unknown: Nobody is called %{username}.
       resolutions:
         already_fixed: Already Fixed
         duplicate: Duplicate Report
@@ -2256,18 +2266,58 @@ en-US:
       states:
         fix_proposed: Awaiting Confirmation
         needs_info: Needs Info
+      stats:
+        ages: How Long the Open Reports Have Waited
+        ages_list:
+          1y: 90 days to a year
+          30d: Under 30 days
+          90d: 30 to 90 days
+          older: Over a year
+        change:
+          down: "%{count} fewer than last week"
+          same: As many as last week
+          up: "%{count} more than last week"
+        closed: Closed
+        closed_share: "%{percent} closed"
+        closed_week: Closed This Week
+        leaders: Leaderboard
+        no_reason: Closed Without a Reason
+        nobody: Nobody yet.
+        none_closed: None closed yet.
+        open: Open
+        open_at_end: Open at the week's end
+        periods:
+          30d: Last 30 Days
+          all: All Time
+        reported: Reported
+        reported_week: Reported This Week
+        reporters: Top Reporters
+        reports:
+          one: "%{formatted} report"
+          other: "%{formatted} reports"
+        reports_fixed: "%{count} reports · %{fixed} fixed"
+        resolutions: Closed in the Last 30 Days
+        resolved: "%{count} resolved"
+        resolvers: Top Resolvers
+        resolvers_note: A fix counts for whoever marked it fixed; anything else for whoever closed it.
+        stale: and %{count} closed as stale
+        total: All Reports
+        undated: Reports kept when they closed only from the week of %{date}, so the weeks before it show only what was reported.
+        weeks: The Last %{count} Weeks
       summary:
         all_newest: See all, newest first
         newest: Newest Reports
         none: There are no open reports.
         oldest_first: Work the queue, oldest first
         open: Open
+        stats: Stats
         unanswered: No Replies Yet
       types:
         dmca_takedown_request: DMCA Takedown
       views:
         items: By Item
         list: List
+        stats: Stats
     discussion_activity: Discussion Activity
     email_notifications:
       email_notifications: Email Notifications
@@ -4320,6 +4370,24 @@ en-US:
           standard: Standard
         guest_stars:
           no_records: No guest stars have been added.
+        parts:
+          add: Add Part
+          in_episode_group: Part %{part_number} is in the episode group "%{name}", so it can't be removed until it's taken out of the group.
+          intro: Split an episode that aired as one but is made of separate stories or segments, like a half-hour episode with two 11-minute segments. Each part has its own runtime, and can have its own name and overview.
+          locked: "The parts are locked: their names and overviews can be changed, but no part can be added, removed or moved, and their runtimes can't be changed."
+          locked_error: The parts are locked, so they can't be added, removed or reordered, and their runtimes can't be changed.
+          name_label: Name (%{language})
+          nav: Parts
+          none: This episode isn't split into parts.
+          overview_label: Overview (%{language})
+          overview_placeholder: The episode's overview
+          remove: Remove part
+          reorder: "Move part %{part_number}: drag it, or press ↑ or ↓"
+          runtime_label: Runtime (minutes)
+          split: Split into Parts
+          unsplit: Remove All Parts
+          unsplit_confirm: The parts, and their names and overviews in every language, will be removed when you save. Continue?
+          use_suggested_name: Use suggested name
         screened_as_part_of_season: Yes, as part of season
         screened_confirm: If this episode has been screened in a film festival or theater, click 'Yes' to continue.
         screened_label: Has this episode been screened theatrically?
@@ -4346,6 +4414,12 @@ en-US:
         episode: "%{episode_name} (%{season_number}x%{episode_number})"
         next_episode: Next Episode
         previous_episode: Previous Episode
+      parts:
+        count:
+          one: "%{count} part"
+          other: "%{count} parts"
+        heading: Parts
+        part_label: Part %{part_number}
       special_type:
         behind_the_scenes: Behind the Scenes
         bloopers: Bloopers
@@ -4425,10 +4499,13 @@ en-US:
             filter: Filter by name
             hint: Drag episodes into the group, or select them and choose Add to group. The link between two episodes combines them into one.
             in_group: In this group
+            in_other_group: In %{group}
             no_matches: No episodes match this name.
             no_records: No episodes have been added to this group.
             none_available: Every episode is already in this episode group.
             separate_from_previous: Separate from previous
+            show_elsewhere: Show the ones in other groups (%{count})
+            split_into_parts: Split into its parts
           grid:
             episodes: Episodes
             groups: Groups
@@ -4532,6 +4609,7 @@ en-US:
       published_at: Published At
       restricted_regions: Restricted Regions
       tags: Tags
+      view_all: View All
     wizard:
       award_details: Award Details
       getting_started: Getting Started
@@ -4812,6 +4890,7 @@ en-US:
       flatrate: Watch %{name} on %{provider_name}
       free: Watch %{name} on %{provider_name}
       rent: Rent %{name} on %{provider_name}
+    where_to_watch: Where to Watch
   pagination:
     currently_on: Currently on page %{current_page} of %{total_pages}
     last_page: Last page
@@ -5232,6 +5311,7 @@ en-US:
     rating:
       clear: Clear my rating
       label: Rating
+      pick: Pick a rating
       prompt: What did you think of %{title}?
       tooltip:
         '0': Dumpster Fire
@@ -5274,6 +5354,7 @@ en-US:
     page_title: "%{name} Video Channel"
     popular: Popular
     refresh_from_youtube: Refresh from YouTube
+    search_youtube: Search YouTube
     types:
       Behind the Scenes: Behind the Scenes
       Blooper: Blooper
