@@ -2073,6 +2073,7 @@ en-US:
         confirm_fix: Confirm Fix
         dispute_fix: Not Fixed Yet
         propose_fix: Mark as Fixed
+        remove_rights_claim: Not the Rights Holder
         request_info: Ask for More Info
         resolve: Close Report
       card:
@@ -2106,6 +2107,7 @@ en-US:
         confirm_fix: Close your report as fixed?
         dispute_fix: Send it back to the editors. Say what's still wrong, if you can.
         propose_fix: Its reporter, or a moderator, confirms the fix. If nobody answers within %{days} days, it closes as fixed.
+        remove_rights_claim: Removes its Rights Holder badge. Its reporter is notified; say why, if you can.
         request_info: Its reporter is notified, and it goes back to the editors when they reply.
         resolve: Its reporter is notified of why it was closed.
       errors:
@@ -2113,6 +2115,7 @@ en-US:
         change_url: Link to the change on TMDB, or leave it out.
         closed: The content issue is closed.
         duplicate_of: Link to the content issue it repeats.
+        no_rights_claim: Its reporter doesn't claim to hold the rights.
         not_marked_fixed: Nobody has marked it fixed.
         question: Say what more you need to know.
         resolution: Choose why it's closed.
@@ -2137,6 +2140,7 @@ en-US:
           all: Any Time
           label: Reported
         reporter: Reporter
+        rights_holder: From Rights Holders
         unanswered: No Replies Yet
       items:
         oldest: Oldest report
@@ -2259,6 +2263,9 @@ en-US:
         fixed: Fixed
         not_an_issue: Not an Issue
         stale: Stale
+      rights_holder:
+        badge: Rights Holder
+        title: Its reporter says they hold the rights, or represent whoever does.
       sorts:
         active: Recently Active
         newest: Newest First
@@ -2311,6 +2318,7 @@ en-US:
         oldest_first: Work the queue, oldest first
         open: Open
         stats: Stats
+        rights_holder: From Rights Holders
         unanswered: No Replies Yet
       types:
         dmca_takedown_request: DMCA Takedown
@@ -4951,6 +4959,15 @@ en-US:
       language: Choose the language it's about.
       type: Choose the type of problem.
     private_note: Only you and the moderators will see this report.
+    rights_holder:
+      company: I represent this company
+      confirm: Confirm you're making this report as the rights holder, or on their behalf. A moderator may ask you to show it, and claiming it falsely can get your account restricted.
+      confirm_button: I'm the Rights Holder
+      confirm_title: Are you the rights holder?
+      network: I represent this network
+      person: I am this person, or represent them
+      private: 'Your report will be private: only you and the moderators will see it, unless you make it public.'
+      title: I hold the rights to this title, or represent whoever does
   reset_password_text: Enter your username below to start the password reset process.
   sample:
   search:
