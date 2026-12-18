@@ -1012,7 +1012,7 @@ ru-RU:
         '1':
           meaning: Допустимо для всех аудиторий.
         '2':
-          meaning: 'Не подходит для детей младше 10 лет (этот рейтинг только для ТВ); эквивалент для кинотеатров: предупреждение, некоторые сцены могут беспокоить маленьких детей и чувствительных людей; эквивалент для видео: при сопровождении родителей.'
+          meaning: 'Не подходит для детей младше 10 лет (этот рейтинг применяется только для ТВ); эквивалент для кинотеатров: «предупреждение» (некоторые сцены могут тревожить маленьких детей и впечатлительных зрителей); эквивалент для видео: «присутствие родителей».'
         '3':
           meaning: Не подходит для детей младше 12 лет или запрещено в кинотеатрах для детей младше 12 лет.
         '4':
@@ -1294,11 +1294,11 @@ ru-RU:
         '1':
           meaning: Не рекомендуется для детей младше 10. Не разрешается в детских телесериалах.
         '2':
-          meaning: Не рекомендуется детям до 12 лет. Не разрешается эфир до 10:00 вечера. Некоторые каналы и передачи подлежат исключению.
+          meaning: Не рекомендуется детям младше 12 лет. Запрещён показ до 22:00. Для некоторых каналов и передач бывают исключения.
         '3':
-          meaning: Не рекомендуется детям до 16 лет. Не разрешается эфир до 10:30 вечера. Некоторые каналы и передачи подлежат исключению.
+          meaning: Не рекомендуется детям младше 16 лет. Запрещён показ до 22:30. Для некоторых каналов и передач бывают исключения.
         '4':
-          meaning: Не рекомендуется для лиц младше 18 лет. Разрешен с полуночи до 5 утра и только на некоторых каналах, доступ к которым блокируется персональным паролем.
+          meaning: Не рекомендуется зрителям младше 18 лет. Показ разрешён с 0:00 до 5:00 и только на отдельных каналах, доступ к которым защищён личным паролем.
       GB:
         '0':
           meaning: Символ U обозначает Универсальный. U фильм должен подходить для зрителей в возрасте от четырех лет и старше.
@@ -1483,7 +1483,7 @@ ru-RU:
     character_header_images: 'Изображения для шапки персонажа'
     character_login_signup_text: Вам необходимо войти в систему, чтобы продолжить. Нажмите <a href="%{login}">здесь</a> для входа в систему или <a href="%{signup}">здесь</a> для регистрации.
     character_name: Имена персонажа
-    character_search_label: Которого персонажа Вы ищите?
+    character_search_label: Которого персонажа вы ищите?
     character_search_text: Какого персонажа вы хотели бы найти?
     character_to_search: 'Какого персонажа или название вы ищете?'
     character_wiki: Wiki персонажа
@@ -1553,13 +1553,13 @@ ru-RU:
     inline_edit_original_name: Оригинальное имя
     join_community_tmdb: Присоединяйтесь к нашему сообществу, чтобы внести свой вклад в The Movie Database.
     launch_label: 'Запустить'
-    lock_existing_appearances: ''
+    lock_existing_appearances: 'Заблокировать существующие появления'
     log_tv_movies_watch: 'Отмечайте сериалы и фильмы, которые вы просмотрели'
-    master_group_limit_error: ''
-    media: ''
+    master_group_limit_error: 'Извините, вы достигли лимита поддерживаемых групп.'
+    media: 'Медиа'
     media_association: ''
     media_character_id: ''
-    media_type: ''
+    media_type: 'Тип медиа'
     media_types:
       character: 'Персонаж'
       movie_character_name: 'Имена персонажей фильма'
@@ -1568,7 +1568,7 @@ ru-RU:
     movie_titles: 'Названия фильмов'
     name: 'Имя'
     navigate_to_dashboard: ''
-    navigate_to_master: 'Перейти на главную страницу'
+    navigate_to_master: 'Перейти к основной странице'
     need_help: 'Нужна помощь?'
     new_to_tmdb: 'Впервые на TMDb'
     next: 'Далее'
@@ -1588,7 +1588,7 @@ ru-RU:
     okay: ''
     optional: 'необязательно'
     page_is_live: 'Страница уже опубликована!'
-    person: ''
+    person: 'Персона'
     person_image_association: ''
     placeholder_synopsis: 'Введите краткое описание персонажа здесь'
     played_by: 'Исполнитель роли'
@@ -1614,8 +1614,8 @@ ru-RU:
     review_label: ''
     save_backdrop: 'Сохранить фоновое изображение'
     save_edits: ''
-    search: ''
-    search_all: ''
+    search: 'Поиск'
+    search_all: 'Искать: всё'
     search_character_note: ''
     search_characters_you_want_to_see: ''
     search_error_info: ''
@@ -1647,7 +1647,7 @@ ru-RU:
     switch_translate_mode: ''
     text_for_character_card: ''
     title_drag_info: ''
-    total_Results: ''
+    total_Results: 'Всего результатов'
     total_appearance: ''
     total_budget: ''
     translations_language: 'Языки переводов'
@@ -1902,6 +1902,12 @@ ru-RU:
       '6':
         subject: Запись создана по ошибке, или автор попросил её удалить
     why_deleting: Почему вы удаляете эту запись?
+    moderator_note:
+      original: 'Оригинал:'
+      add: Добавить примечание
+      heading: Примечание от наших модераторов
+      hint: Отправляется пользователю %{username} под текстом причины и при необходимости переводится на его язык.
+      label: Примечание для автора (необязательно)
   department_credits_count:
     one: '%{department} (%{count} авторство)'
     few: '%{department} (%{count} авторства)'
@@ -1976,31 +1982,31 @@ ru-RU:
         years: Годы
       ceremony_date:
         ceremony_date: 'Дата церемонии'
-        search_all_ceremonies: ''
-        search_latest_ceremony: ''
-        latest_ceremony: ''
+        search_all_ceremonies: 'Искать по всем церемониям'
+        search_latest_ceremony: 'Искать в последней церемонии'
+        latest_ceremony: 'Последняя церемония'
       last_ceremony:
-        latest_ceremony: ''
-        search_all_countries: ''
-        search_latest_ceremony: ''
+        latest_ceremony: 'Последняя церемония'
+        search_all_countries: 'Искать во всех странах'
+        search_latest_ceremony: 'Искать по последней церемонии'
       adult_content: 'Контент для взрослых'
       exclude_adult: 'Исключить контент для взрослых'
       include_adult: 'Включить контент для взрослых'
       adult_filters: 'Фильтры контента для взрослых'
-      softcore_content: ''
+      softcore_content: 'Эротический контент'
     no_items: По вашему запросу ничего не найдено.
     search: Поиск
     sort_options:
-      first_air_date_asc: ''
-      first_air_date_desc: ''
-      name_a_z: ''
-      name_z_a: ''
+      first_air_date_asc: 'Дата первого показа по возрастанию'
+      first_air_date_desc: 'Дата первого показа по убыванию'
+      name_a_z: 'Название (А–Я)'
+      name_z_a: 'Название (Я–А)'
       original_order_asc: Исходному порядку (возрастание)
       original_order_desc: Исходному порядку (убывание)
       popularity_asc: Популярности (возрастание)
       popularity_desc: Популярности (убывание)
-      primary_release_date_asc: ''
-      primary_release_date_desc: ''
+      primary_release_date_asc: 'Основная дата выхода по возрастанию'
+      primary_release_date_desc: 'Основная дата выхода по убыванию'
       rating_asc: Рейтингу (возрастание)
       rating_desc: Рейтингу (убывание)
       release_date_asc: Дате выпуска (возрастание)
@@ -2129,6 +2135,15 @@ ru-RU:
       no_subscribers: Нет подписчиков
       users_in_discussion: Пользователи в этом обсуждении
     your_account: Ваша учётная запись
+    content_issues:
+      card:
+        kinds:
+          award: Награда
+          collection: Коллекция
+          keyword: Ключевое слово
+          movie: Фильм
+          person: Персона
+        edit: Править
   dmca_takedown:
     form:
       about_self:
@@ -2210,20 +2225,20 @@ ru-RU:
       unsubscribed: Вы <strong>отписаны</strong>. Если это сделано по ошибке, подписаться заново можно в <a href="%{account_link}">настройках уведомлений </a>.
   emoji:
     short_name:
-      1f600: ''
-      1f602: ''
-      1f60d: ''
-      1f610: ''
-      1f612: ''
-      1f616: ''
-      1f61e: ''
-      1f621: ''
-      1f622: ''
-      1f623: ''
-      1f626: ''
-      1f628: ''
-      1f629: ''
-      1f62c: ''
+      1f600: 'Ухмыляющееся лицо'
+      1f602: 'Лицо со слезами радости'
+      1f60d: 'Улыбающееся лицо с сердечками вместо глаз'
+      1f610: 'Нейтральное лицо'
+      1f612: 'Недовольное лицо'
+      1f616: 'Растерянное лицо'
+      1f61e: 'Разочарованное лицо'
+      1f621: 'Разъярённое лицо'
+      1f622: 'Плачущее лицо'
+      1f623: 'Стойкое лицо'
+      1f626: 'Хмурое лицо с открытым ртом'
+      1f628: 'Испуганное лицо'
+      1f629: 'Усталое лицо'
+      1f62c: 'Морщащееся лицо'
       1f62d: ''
       1f62e: ''
       1f630: ''
@@ -3697,7 +3712,7 @@ ru-RU:
     total_runtime: Итоговая длительность
     use_grid_view: ''
     use_list_view: ''
-    search: ''
+    search: 'Поиск'
     no_search_results: ''
     search_within: ''
   list_messages:
@@ -3774,7 +3789,7 @@ ru-RU:
         fields:
           air_date: ''
           backdrop: 'Фоновое изображение'
-          biography: ''
+          biography: 'Биография'
           cast_min_4: ''
           created_by: ''
           credits: ''
@@ -3793,7 +3808,7 @@ ru-RU:
           title: ''
           video: ''
           writer: ''
-        summary: ''
+        summary: 'Похоже, нам не хватает следующих данных на языке <strong>%{language}</strong> или <strong>%{fallback_language}</strong>...'
       scale:
         '0': Надо с чего-то начать...
         '1': Начало положено.
@@ -4077,7 +4092,7 @@ ru-RU:
       add_runtime: ''
       add_tagline: 'Добавить слоган'
       add_title: ''
-      biography: ''
+      biography: 'Биография'
       name: ''
       overview: 'Обзор'
       taglines: 'Слоганы'
@@ -4615,6 +4630,12 @@ ru-RU:
   season_overview:
     already_aired: Сезон %{season_number} сериала ''%{show_name}'', вышел %{date}.
     to_air: Сезон %{season_number} сериала ''%{show_name}'', выйдет %{date}.
+    specials:
+      types:
+        movie:
+          one: '%{count} фильм'
+          few: '%{count} фильм'
+          many: '%{count} фильмов'
   settings:
     account:
       account_settings: Параметры учётной записи
@@ -4784,8 +4805,8 @@ ru-RU:
       navigation:
         api: 'API'
         web: ''
-      page_title: ''
-      sessions: ''
+      page_title: 'Мои сеансы'
+      sessions: 'Сеансы'
       web:
         current_session: ''
         remove_single:
@@ -4976,6 +4997,9 @@ ru-RU:
       '365': 1 год
     events:
       title: Ключевые даты
+      season_premiere: Премьера %{number} сезона
+      died: Умер
+      credit_season_premiere: '%{name}: премьера %{number} сезона'
     change_30_days: Динамика за 30 дней
     current_rank: Текущий рейтинг
     days_in_top: Дней в топ-%{rank}
@@ -4984,3 +5008,4 @@ ru-RU:
     title: История популярности
     top_percent: Топ %{percent}
     unranked: Без рейтинга
+    history_start: История популярности ведётся с %{date}.

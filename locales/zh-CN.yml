@@ -1144,13 +1144,13 @@ zh-CN:
         '4':
           meaning: 允许 12 岁及以上观众。
         '5':
-          meaning: 允许 14 岁及以上观众。
+          meaning: 适合14岁及以上的观众。
         '6':
-          meaning: 允许 16 岁及以上观众。
+          meaning: 适合16岁及以上的观众。
         '7':
-          meaning: 允许 18 岁及以上观众。
+          meaning: 适合18岁及以上的观众。
         '8':
-          meaning: 特别分级对 M/18 年龄分级针对色情。
+          meaning: 作为 M/18 分级的补充特别标识，表示含有色情内容。
       RU:
         '1':
           meaning: 适合所有年龄段
@@ -1177,7 +1177,7 @@ zh-CN:
         '0':
           meaning: 无分级信息。
         '1':
-          meaning: 允许所有年龄段。对大多数父母来说没有令人反感的内容。这是 1968 年至今仍然存在的两个评级之一。
+          meaning: 适合所有年龄段。对大多数父母来说没有令人反感的内容。这是 1968 年至今仍然存在的两个评级之一。
         '2':
           meaning: 某些内容可能不适合 10 岁以下的儿童。这些影片可能含有一些温和的语言、粗鲁/暗示幽默、可怕瞬间或暴力。没有毒品出现。这个规则有一些例外。也可能会听到少量种族侮辱。
         '3':
@@ -1191,7 +1191,8 @@ zh-CN:
         '1':
           meaning: 针对 2-11 岁儿童的节目；商业电视台必须在每个工作日和周末不限时段播出至少 30 分钟的 P 级内容。P 级节目播出过程中不得插播广告。
         '2':
-          meaning: 针对 5-14 岁孩子的节目；商业电视台必须在每个工作日上午 7 时至 8 时或下午 4 时至 8:30 之间播出至少 30 分钟的 C 级内容。另外每周还有两个半小时播出时间，可以安排在这些时间段或周末和学校假期的上午 7 时至晚上 8:30之间，每周总共 5 个小时（平均每年260 小时）。C 级内容对广告有一定限制（通常每 30 分钟最多 5 分钟或包括促销和公益公告在内 7 分钟）。
+          meaning: |-
+            面向 5–14 岁大龄儿童的节目；商业电视台每个工作日，必须在早上 7:00–8:00 或下午 16:00–20:30 之间播出至少 30 分钟的 C 级内容。每周还需额外播出 2.5 小时该类内容，既可安排在上述时段内，也可放在周末、学校假期的 7:00–20:30 之间；合计每周 5 小时（按全年平均，即一年 260 小时）。C 级内容在广告投放上受到相应约束（通常每 30 分钟时段内广告最多 5 分钟；若包含宣传短片、社区公告，则上限为 7 分钟）。
         '3':
           meaning: 普通节目；所有年龄段都可以观看此分级节目。
         '4':
@@ -1738,6 +1739,24 @@ zh-CN:
       copy: 复制
       assistant: 贡献指南
       retry: 重试
+      copied: 已复制
+      hint: 按下回车键来发送（按下shift+回车来换行）
+      login_button: 登录后提问
+      login_title: 登录后向Contribution Bible提问
+      placeholder: 提问关于为TMDB做出贡献的问题...…
+      rate_down: 没用
+      rate_up: 有用
+      reset: 新对话
+      sources: 来源
+      submit: 提问
+      thanks: 感谢您的反馈
+      error_failed: 出错了。请稍后重试。
+      error_login_required: 您的登录状态已过期。请登录后提问。
+      error_rate_limited: 您的提问过于频繁。请稍后再试。
+      example_4: 如何修复比例显示错误的海报？
+      forums: 在论坛提问
+      error_invalid_question: 问题最大字符长度为%{max}。
+      heading: 什么是受支持的？
   contribution_type:
     character_appearance: 角色形象
     movie: 电影
@@ -1863,6 +1882,10 @@ zh-CN:
       '6':
         subject: 误创建，或创建者要求删除
     why_deleting: 你为什么要删除此条目？
+    moderator_note:
+      add: 添加注释
+      heading: 来自管理员的注释
+      label: 给创作者的注释（可选）
   department_credits_count:
     other: '%{department} (参与 %{count} 部作品)'
   departments:
@@ -1940,7 +1963,7 @@ zh-CN:
         latest_ceremony: ''
       last_ceremony:
         latest_ceremony: ''
-        search_all_countries: ''
+        search_all_countries: '在所有国家中搜索'
         search_latest_ceremony: ''
       adult_content: '成人内容'
       exclude_adult: '排除成人内容'
@@ -2010,12 +2033,12 @@ zh-CN:
     category:
       last_reply_with_datetime: 于 %{date} %{time}
       last_reply_with_datetime_and_username: 于 %{date} %{time}<br>由 %{username}
-      last_reply_with_datetime_v2: ''
-      last_reply_with_datetime_and_username_v2: ''
-      posted_by_with_datetime: ''
-      posted_by_with_datetime_and_username: ''
-      replied_by_with_datetime_and_username: ''
-      replied_by: ''
+      last_reply_with_datetime_v2: '最新回复于 %{date}%{time}'
+      last_reply_with_datetime_and_username_v2: '%{username} 最新回复于 %{date}%{time}'
+      posted_by_with_datetime: '发布于 <time class="timeago" datetime="%{time}">%{time}</time>'
+      posted_by_with_datetime_and_username: '%{username}发布于<time class="timeago" datetime="%{time}">%{time}</time>'
+      replied_by_with_datetime_and_username: '%{username}回复了<time class="timeago" datetime="%{time}">%{time}</time>'
+      replied_by: '%{username}回复了'
     discussion_activity: 讨论动态
     email_notifications:
       email_notifications: 电子邮件通知
@@ -2084,6 +2107,92 @@ zh-CN:
       no_subscribers: 无订阅者
       users_in_discussion: 关注此讨论的用户
     your_account: 你的账户
+    action_messages:
+      closed: 贴文已关闭
+      made_private: 标记为私密贴文
+      made_public: 标记为公开贴文
+      opened: 贴文已重新打开
+      stopped_watching: 停止关注
+      subscribed: 已订阅
+      unsubscribed: 取消订阅
+      watching: 关注中
+    admin_actions: 管理员操作
+    content_issues:
+      card:
+        episode: 第%{season}季，第%{episode}集
+        not_yet: 暂无
+        kinds:
+          award: 奖项
+          keyword: 关键字
+          movie: 电影
+          person: 人物
+          production_company: 公司
+          tv: 电视节目
+          tv_network: 电视网络
+        step_confirmed: 已确认
+        view: 查看
+        whats_wrong: 发生了什么
+        duplicate_of: 重复
+        edit: 编辑
+        no_details: 报告者未添加任何细节。
+      errors:
+        question: 说说你还需要了解什么。
+        not_marked_fixed: 还没有人标记它为已修复。
+        action: 未知操作。
+        closed: 内容问题已关闭。
+        duplicate_of: 链接中的内容问题重复。
+        resolution: 选择关闭原因。
+      filters:
+        all_languages: 所有语言
+        reported:
+          label: 已报告
+          1y: 去年
+          30d: 近30天
+          90d: 近90天
+          all: 任何时间
+        all_statuses: 所有状态
+        unanswered: 暂无回复
+        all_types: 所有类型
+        forum_posts: 论坛贴文
+        other_items: 其他
+        all_items: 所有条目
+      notices:
+        stale: 因长期无活动而关闭：已有 %{years} 年无人回复。如果问题依然存在，请回复以重新开启。
+        already_fixed: 已关闭，该问题已由 %{by} 修复。
+        duplicate_of: 因内容重复已关闭，原文：
+        fix_proposed: 标记为已修复。除非报告者表示未解决，否则将于 %{date} 以“已修复”状态关闭。
+        not_an_issue: 已关闭，原因：非问题 %{by}。
+        needs_info: 等待报告者提供更多信息。
+      states:
+        fix_proposed: 等待确认
+        needs_info: 补充信息
+      resolutions:
+        already_fixed: 已修复
+        duplicate: 重复报告
+        fixed: 已修复
+        not_an_issue: 非问题
+        stale: 过时
+      fields:
+        change_link: 变化
+        change_url: 链接到该更改(可选)
+        duplicate_link: 报告重复
+        duplicate_of: 链接到重复的报告
+        message: 添加回复（可选）
+        message_required: 你需要知道什么？
+      items:
+        oldest: 最早的报告
+        reports:
+          other: '%{count}条报告'
+      summary:
+        all_newest: 查看所有，最新优先
+        newest: 最新报告
+        none: 没有待处理的报告。
+      dialogs:
+        dispute_fix: 把它发回给编辑者。如果可以，请告诉我们还有哪些问题。
+      sorts:
+        active: 最近活跃
+        newest: 最新优先
+        oldest: 最早优先
   dmca_takedown:
     form:
       about_self:
@@ -4475,11 +4584,11 @@ zh-CN:
       resend_verification_email_text: 未收到你的账户验证邮件？在下方输入你的电子邮箱以重新发送。
       reset_password_text: 输入你注册 TMDB 账户所使用的邮箱，然后我们将向您发送重置密码所需的步骤。
       adult_content:
-        show_adult_content: ''
+        show_adult_content: '显示成人内容？'
         confirm_popup:
           title: ''
           message: ''
-          confirm_button: ''
+          confirm_button: '是的，我18岁或以上'
           cancel_button: '取消,我未满18岁'
     api:
       api: API
