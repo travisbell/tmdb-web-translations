@@ -2147,6 +2147,102 @@ en-US:
         needs_info: Waiting for more information from its reporter.
         not_an_issue: Closed as not an issue %{by}.
         stale: 'Closed as stale: nobody had replied to it in %{years} years. Reply to reopen it if it''s still a problem.'
+      quick:
+        actions:
+          delete_duplicate: Delete Duplicate
+          delete_images: Delete Images
+          lock_fields: Lock Fields
+          merge_duplicate: Merge Duplicate
+        all_episodes: All episodes
+        all_kinds: All kinds
+        browse_episode: Episode
+        browse_kind: Kind
+        browse_part: Show
+        changed: Changed %{date} by %{username}
+        chosen:
+          one: "%{count} image chosen"
+          other: "%{count} images chosen"
+        close: Close the report as fixed
+        delete_this: Delete this one
+        dialogs:
+          delete_duplicate: Choose the one to delete. Its creator is told it was a duplicate of the other.
+          delete_images: Those the report or its replies link to, or any of the entry's, by season, episode or kind. Each is deleted from the entry it's on, and recorded on its changes.
+          lock_fields: Only moderators can change a locked field. Those changed in the last 90 days are first.
+          merge_duplicate: Choose the one to merge away. Its titles move to the other.
+        done:
+          delete_duplicate: Deleted %{deleted} as a duplicate of %{kept}.
+          delete_images:
+            one: Deleted the image %{names}.
+            other: 'Deleted %{count} images: %{names}.'
+          lock_fields: Locked %{names} to moderators.
+          merge_duplicate: Merged %{merged} into %{kept}.
+        episode: S%{season} E%{episode}
+        errors:
+          action: That can't be done to this report.
+          closed: The content issue is closed.
+          failed: It couldn't be done.
+          fields: Choose the fields to lock.
+          images: Choose the images to delete.
+          other_entry: Link to the entry it duplicates.
+          other_entry_unknown: That isn't a link to another entry of the same kind.
+          same_entry: That's the entry reported. Link to the one it duplicates.
+        fields:
+          adult_status: Adult
+          biography: Biography
+          birthday: Birthday
+          budget: Budget
+          created_by: Created By
+          deathday: Day of Death
+          episode_run_time: Runtime
+          gender: Gender
+          genres: Genres
+          homepage: Homepage
+          keywords: Keywords
+          known_for_department: Known For
+          languages: Languages
+          name: Name
+          network: Networks
+          origin_country: Origin Country
+          original_name: Original Name
+          overview: Overview
+          place_of_birth: Place of Birth
+          production_companies: Production Companies
+          production_countries: Production Countries
+          revenue: Revenue
+          runtime: Runtime
+          spoken_languages: Spoken Languages
+          status: Status
+          title: Original Title
+          translated_title: Title
+          type: Type
+        image_kinds:
+          backdrop: Backdrop
+          logo: Logo
+          poster: Poster
+          profile: Profile
+          still: Still
+          title_logo: Logo
+        kind_filters:
+          backdrop: Backdrops
+          logo: Logos
+          poster: Posters
+        label: Quick Fix
+        linked: Linked in the report
+        linked_reply: Linked in %{username}'s reply, %{date}
+        locked: Locked
+        media_search: Open in Media Search
+        merge_this: Merge this one away
+        message: Add to the reply (optional)
+        moderator_note: A note for its creator (optional)
+        no_images: There are no images here.
+        other_entry: The entry it duplicates (link or TMDB ID)
+        reported: Reported
+        season: Season %{number}
+        season_own: The season's own
+        truncated: Showing %{shown} of %{total}. Narrow them down by season, episode or kind.
+        votes:
+          one: "%{count} vote"
+          other: "%{count} votes"
       resolutions:
         already_fixed: Already Fixed
         duplicate: Duplicate Report
