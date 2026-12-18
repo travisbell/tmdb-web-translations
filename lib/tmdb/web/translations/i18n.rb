@@ -10,7 +10,7 @@ module TMDb
         "fa" => "fa-IR", "fi" => "fi-FI", "fr" => "fr-FR", "ga" => "ga-IE", "gd" => "gd-GB", "gl" => "gl-ES",
         "he" => "he-IL", "hi" => "hi-IN", "hr" => "hr-HR", "hu" => "hu-HU", "hy" => "hy-AM", "id" => "id-ID",
         "it" => "it-IT", "ja" => "ja-JP", "ka" => "ka-GE", "kk" => "kk-KZ", "kn" => "kn-IN", "ko" => "ko-KR",
-        "ku" => "ku-TR", "ky" => "ky-KG", "lt" => "lt-LT", "lv" => "lv-LV", "ml" => "ml-IN", "mr" => "mr-IN",
+        "ku" => "ku-TR", "ky" => "ky-KG", "lt" => "lt-LT", "lv" => "lv-LV", "ml" => "ml-IN", "mn" => "mn-MN", "mr" => "mr-IN",
         "ms" => "ms-MY", "nb" => "nb-NO", "ne" => "ne-NP", "nl" => "nl-NL", "no" => "no-NO", "oc" => "oc-FR",
         "pa" => "pa-IN", "pl" => "pl-PL", "pt" => "pt-PT", "ro" => "ro-RO", "ru" => "ru-RU", "si" => "si-LK",
         "sk" => "sk-SK", "sl" => "sl-SI", "so" => "so-SO", "sq" => "sq-AL", "sr" => "sr-RS", "sv" => "sv-SE",
@@ -93,7 +93,7 @@ module TMDb
         "en-US", "af-ZA", "ar-EG", "ar-SA", "be-BY", "bg-BG", "bn-BD", "bn-IN", "ca-AD", "ca-ES", "cs-CZ", "da-DK", "de-DE",
         "el-GR", "en-AU", "en-CA", "en-GB", "es-AR", "es-ES", "es-MX", "eu-ES", "fa-IR", "fi-FI", "fr-CA", "fr-FR", "gl-ES",
         "he-IL", "hi-IN", "hr-HR", "hu-HU", "id-ID", "it-IT", "ja-JP", "ka-GE", "kk-KZ", "kn-IN", "ko-KR", "ku-TR", "lt-LT",
-        "lv-LV", "ml-IN", "nb-NO", "nl-BE", "nl-NL", "no-NO", "pl-PL", "pt-BR", "pt-PT", "ro-RO", "ru-RU", "sk-SK", "sl-SI",
+        "lv-LV", "ml-IN", "mn-MN", "nb-NO", "nl-BE", "nl-NL", "no-NO", "pl-PL", "pt-BR", "pt-PT", "ro-RO", "ru-RU", "sk-SK", "sl-SI",
         "so-SO", "sq-AL", "sr-RS", "sv-SE", "ta-IN", "te-IN", "th-TH", "tr-TR", "uk-UA", "uz-UZ", "vi-VN", "zh-CN", "zh-HK",
         "zh-SG", "zh-TW"
       ].freeze
