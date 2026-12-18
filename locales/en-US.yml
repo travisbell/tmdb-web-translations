@@ -97,6 +97,7 @@ en-US:
   Characters: Characters
   Choose: Choose...
   City: City
+  Close: Close
   Collection Results: Collection Results
   Collections: Collections
   Coming soon!: Coming soon!
@@ -1701,9 +1702,14 @@ en-US:
     ask:
       assistant: Contribution Bible
       button: Ask a question
+      check_section: Check this section
+      check_section_prompt: 'Check this section of the entry against the bible: read what it has (its %{section}), and say what''s missing, what looks wrong and what the bible doesn''t allow, each with the rule it breaks. If it all looks right, say so.'
+      choose: I mean %{name}
       copied: Copied
       copy: Copy
+      deletion_message: 'Deletion message: %{name} (%{date})'
       disclaimer: Answers are generated and can be wrong. Check the linked sections.
+      entries: Looked at
       error_failed: Something went wrong. Try again in a moment.
       error_invalid_question: Questions can be up to %{max} characters.
       error_login_required: Your session has ended. Log in again to ask.
@@ -1712,23 +1718,79 @@ en-US:
       example_2: How do I add a TV pilot that was never picked up?
       example_3: Which sources should I trust for cast and crew?
       example_4: How do I fix a poster with the wrong aspect ratio?
+      example_access: Why can't I edit or add something here?
       forums: Ask in the forums
       heading: What's supported?
       hint: Enter to send · Shift+Enter for a new line
       intro: Use this chat to ask and get clarity on what TMDB supports, what it doesn't, and how to add or edit something. Answers come directly from the Contribution Bible.
+      intro_entries: Ask about what TMDB supports and how to add or edit something, or about a particular movie, show or person. Answers come from the Contribution Bible and the entry itself, and link to what they're based on.
+      intro_panel: Ask about this page, or anything else about adding to and editing TMDB. Answers come from the Contribution Bible and link to what they're based on.
       login_button: Log in to ask
       login_title: Log in to ask the Contribution Bible a question
       not_covered: The bible doesn't fully cover this.
+      open_page: Open the Ask page
       placeholder: Ask a question about contributing to TMDB…
       rate_down: Not helpful
       rate_up: Helpful
       reset: New conversation
       retry: Try again
+      section_examples:
+        alternative_names_1: Which alternative names belong here?
+        alternative_names_2: Should a stage name be the primary name?
+        alternative_titles_1: Is there already a Japanese title for this?
+        alternative_titles_2: Which type should a working title have?
+        backdrops_1: Why isn't my backdrop the main one?
+        backdrops_2: Can a backdrop have text on it?
+        cast_1: Is anyone in this cast listed twice?
+        cast_2: How do I credit an uncredited role?
+        content_ratings_1: Which content ratings are missing here?
+        content_ratings_2: Which ratings can I use for Brazil?
+        crew_1: Which key crew jobs is this missing?
+        crew_2: How do I credit a co-director?
+        episode_groups_1: When should this show have an episode group?
+        episode_groups_2: Which episode group type fits a DVD order?
+        external_ids_1: Which external IDs is this missing?
+        external_ids_2: Is this IMDb ID used by another entry?
+        genres_1: Do these genres fit the bible's rules?
+        genres_2: How many genres should this have?
+        keywords_1: Are any of these keywords against the rules?
+        keywords_2: Which keywords should I avoid?
+        logos_1: Does this have a logo yet?
+        logos_2: What format should a logo be?
+        parts_1: Which movies belong in this collection?
+        parts_2: Can a remake be part of this collection?
+        posters_1: Why isn't my poster the main one?
+        posters_2: What size should a poster be?
+        primary_facts_1: What's missing from this page's Content Score?
+        primary_facts_2: Which runtime should I use when versions differ?
+        production_information_1: Which production companies belong here?
+        production_information_2: What counts as a production country?
+        profiles_1: Why isn't my photo the main one?
+        profiles_2: Which photos can be used for a profile?
+        regular_cast_1: Who counts as a series regular here?
+        regular_cast_2: Should guest stars be added here?
+        release_information_1: Which US release types are missing here?
+        release_information_2: Which certifications can I use for South Korea?
+        seasons_1: How do I add a missing episode?
+        seasons_2: Why can't I change this season's episode numbers?
+        taglines_1: Which languages have a tagline for this?
+        taglines_2: Can a tagline come from a trailer?
+        videos_1: Which video types can I add here?
+        videos_2: Can I add a fan-made trailer?
       sources: Sources
       submit: Ask
       thanks: Thanks for the feedback
       thinking: Reading the bible…
+      this_page: This page
       title: Ask the Contribution Bible
+      tool_edit_access: Checking what you can edit…
+      tool_entry_changes: Checking the entry's changes…
+      tool_entry_discussions: Reading its discussions…
+      tool_entry_images: Checking the images…
+      tool_entry_section: Reading that part of the entry…
+      tool_find_entry: Looking for “%{query}”…
+      tool_get_entry: Checking the entry…
+      tool_reference_list: Checking the allowed values…
     collection:
       collection: Collections
       collection_bible: Collection Bible
