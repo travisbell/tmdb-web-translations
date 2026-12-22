@@ -2673,23 +2673,23 @@ sr-RS:
       email_address_not_routable: 'није могуће усмерити'
       empty: 'не сме бити празно'
       equal_to:
-        one: ''
-        few: ''
-        other: ''
+        one: мора бити једнако %{count}
+        few: мора бити једнако %{count}
+        other: мора бити једнако %{count}
       even: 'мора бити паран број'
       exclusion: 'је резервисано'
       greater_than:
-        one: ''
-        few: ''
-        other: ''
+        one: мора бити веће од %{count}
+        few: мора бити веће од %{count}
+        other: мора бити веће од %{count}
       greater_than_or_equal_to:
-        one: ''
-        few: ''
-        other: ''
+        one: мора бити веће од или једнако %{count}
+        few: мора бити веће од или једнако %{count}
+        other: мора бити веће од или једнако %{count}
       in:
-        one: ''
-        few: ''
-        other: ''
+        one: мора бити у %{count}
+        few: мора бити у %{count}
+        other: мора бити у %{count}
       inclusion: мора бити селектовано
       invalid: је неважећи
       invalid_character_name: 'Име лика не сме да садржи посебне знакове.'
@@ -2697,22 +2697,22 @@ sr-RS:
       invalid_password: 'Унели сте погрешну лозинку.'
       invalid_request: 'Није могуће довршити захтев.'
       less_than:
-        one: ''
-        few: ''
-        other: ''
+        one: мора бити мање од %{count}
+        few: мора бити мање од %{count}
+        other: мора бити мање од %{count}
       less_than_or_equal_to:
-        one: ''
-        few: ''
-        other: ''
+        one: мора бити мање од или једнако %{count}
+        few: мора бити мање од или једнако %{count}
+        other: мора бити мање од или једнако %{count}
       model_invalid: 'Провера није успела: %{errors}'
       no_characters_found: 'Нема пронађених ликова'
       not_a_number: 'није број'
       not_an_integer: 'мора бити цео број'
       odd: 'мора бити непаран број'
       other_than:
-        one: ''
-        few: ''
-        other: ''
+        one: мора бити различито од %{count}
+        few: мора бити различито од %{count}
+        other: мора бити различито од %{count}
       present: 'мора бити празно'
       required: мора постојати
       series_status_invalid_to_create_season: има статус „Отказана“ или „Завршена“, па се нове сезоне не могу креирати.
@@ -2880,9 +2880,9 @@ sr-RS:
     few: '%{count} ставке'
     other: '%{count} ставки'
   item_count_more:
-    one: ''
-    few: ''
-    other: ''
+    one: '%{count} још…'
+    few: '%{count} још…'
+    other: '%{count} још…'
   jobs:
     '"A" Camera Operator': 'Оператер камере „А“'
     '"B" Camera Operator': 'Оператер камере „Б“'
@@ -3535,7 +3535,7 @@ sr-RS:
     Radio Play: Радио драма
     Receptionist: 'Рецепционар'
     Recording Supervision: 'Надзор снимања'
-    Red Technician: ''
+    Red Technician: 'Техничар за RED камеру'
     Research Assistant: 'Асистент истраживања'
     Researcher: Истраживач
     Rigging Gaffer: 'Мајстор расвете за монтажу опреме'
@@ -3597,7 +3597,7 @@ sr-RS:
     Sequence Supervisor: 'Надзорник секвенце'
     Series Composition: 'Композиција серије'
     Series Director: 'Редитељ серије'
-    Series Publicist: ''
+    Series Publicist: 'PR серије'
     Series Writer: Писац серијала
     Set Buyer: 'Набављач сценографије'
     Set Costumer: 'Костимограф на сету'
@@ -3678,7 +3678,7 @@ sr-RS:
     Standby Property Master: 'Дежурни главни реквизитер'
     Standby Rigger: 'Дежурни сценски техничар за монтажу опреме'
     Steadicam Operator: 'Оператер Steadicam система'
-    Steadycam: ''
+    Steadycam: 'Steadicam'
     Stereoscopic Coordinator: 'Стереоскопски координатор'
     Stereoscopic Editor: 'Стереоскопски монтажер'
     Stereoscopic Supervisor: 'Стереоскопски надзорник'
@@ -3763,7 +3763,7 @@ sr-RS:
     Unit Manager: 'Руководилац снимајуће јединице'
     Unit Medic: 'Медицинар снимајуће јединице'
     Unit Production Manager: 'Руководилац продукције јединице'
-    Unit Publicist: ''
+    Unit Publicist: 'PR снимајуће јединице'
     Unit Swing: 'Помоћни техничар јединице'
     Utility Sound: 'Помоћник за звук'
     Utility Stunts: 'Помоћник за каскадерске сцене'
@@ -4310,7 +4310,7 @@ sr-RS:
         videos:
           no_records: Није додан ниједан видео запис.
         softcore:
-          softcore_movie: ''
+          softcore_movie: 'Еротски садржај TV серије?'
       statuses:
         Canceled: Отказан-а
         In Production: У продукцији
