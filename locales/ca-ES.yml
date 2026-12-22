@@ -1783,6 +1783,67 @@ ca-ES:
       example_2: Com puc afegir un episodi pilot de televisió que no va arribar a ser seleccionat?
       reset: Nova conversa
       retry: Torneu-ho a intentar
+      check_section: Reviseu aquesta secció
+      check_section_prompt: "Reviseu aquesta secció de l'entrada comparant-la amb la guia: llegiu el que conté (la seva %{section}) i indiqueu què hi falta, què sembla incorrecte i què no està permès segons la guia, especificant en cada cas la norma que s'hi incompleix. Si tot sembla correcte, feu-ho constar."
+      choose: Vull dir %{name}
+      deletion_message: "Missatge d'eliminació: %{name} (%{date})"
+      entries: Mireu a
+      example_access: Per què no puc editar o afegir-hi res?
+      intro_entries: Pregunteu sobre què admet TMDB i com afegir-hi o editar-hi contingut, o bé sobre una pel·lícula, sèrie o artista en concret. Les respostes provenen de la guia de contribucions i de la pròpia entrada, i inclouen enllaços a les fonts en què es basen.
+      intro_panel: Pregunteu sobre aquesta pàgina o qualsevol altra cosa sobre com afegir i editar contingut a TMDB. Les respostes provenen de la Guia de Contribucions i enllacen en el que es basen.
+      open_page: Obre la pàgina de preguntes
+      section_examples:
+        alternative_names_1: Quins noms alternatius s'hi poden posar?
+        alternative_names_2: El nom artístic hauria de ser el principal?
+        alternative_titles_1: Ja hi ha un títol en japonès per a aquesta?
+        alternative_titles_2: Quin tipus hauria de tenir un títol provisional?
+        backdrops_1: Per què la meva imatge de fons no és la principal?
+        backdrops_2: Una imatge de fons pot incloure text?
+        cast_1: Hi ha algú en aquest repartiment que hi figuri per duplicat?
+        cast_2: Com puc acreditar un paper no acreditat?
+        content_ratings_1: Quines classificacions de contingut hi falten?
+        content_ratings_2: Quines classificacions puc fer servir per al Brasil?
+        crew_1: Quins rols clau de l'equip hi falten?
+        crew_2: Com acredito un codirector?
+        episode_groups_1: Aquesta sèrie quan hauria de tenir un grup d'episodis?
+        episode_groups_2: Quin tipus d'agrupació d'episodis s'ajusta a l'ordre dels DVD?
+        external_ids_1: Quina ID externa hi manca?
+        external_ids_2: Aquesta ID de IMDb es fa servir en cap altra entrada?
+        genres_1: Aquests gèneres s'ajusten a les regles de la Guia?
+        genres_2: Quants gèneres hauria de tenir?
+        keywords_1: Infringeix les normes cap d'aquestes paraules clau?
+        keywords_2: Quines paraules clau hauria d'evitar?
+        logos_1: Aquesta ja té un logotip?
+        logos_2: Quin format hauria de tenir un logotip?
+        parts_1: Quines pel·lícules pertanyen a aquesta col·lecció?
+        parts_2: Un remake pot ser part d'aquesta col·lecció?
+        posters_1: Per què el meu pòster no és el principal?
+        posters_2: Quines mides hauria de tenir un pòster?
+        primary_facts_1: Què falta a la puntuació de contingut d'aquesta pàgina?
+        primary_facts_2: Quin temps de durada hauria de triar quan les versions difereixen?
+        production_information_1: Quines productores hi encaixen?
+        production_information_2: Què es considera un país de producció?
+        profiles_1: Per què la foto principal no és la meva?
+        profiles_2: Quines fotos es poden fer servir per a un perfil?
+        regular_cast_1: Qui es considera un personatge fix?
+        regular_cast_2: Les estrelles convidades s'haurien d'afegir aquí?
+        release_information_1: Quins tipus de llançament dels EUA falten aquí?
+        release_information_2: Quines certificacions puc fer servir per a Corea del Sud?
+        seasons_1: Com puc afegir un episodi que falta?
+        seasons_2: Per què no puc canviar els números dels episodis d'aquesta temporada?
+        taglines_1: Quines llengües tenen un eslògan per a aquesta?
+        taglines_2: Es pot obtenir un eslògan d'un tràiler?
+        videos_1: Quins tipus de vídeo hi puc afegir?
+        videos_2: Hi puc afegir un tràiler fet per fans?
+      this_page: Aquesta pàgina
+      tool_edit_access: S'està revisant el que podeu editar…
+      tool_entry_changes: S'estan revisant els canvis a l'entrada…
+      tool_entry_discussions: Se n'estan llegint els debats…
+      tool_entry_images: S'estan revisant les imatges…
+      tool_entry_section: S'està llegint aquesta part de l'entrada…
+      tool_find_entry: S'està cercant “%{query}”…
+      tool_get_entry: S'està revisant l'entrada…
+      tool_reference_list: S'estan revisant els valors permesos…
   contribution_type:
     character_appearance: Aparició del personatge
     movie: Pel·lícula
@@ -2193,6 +2254,10 @@ ca-ES:
         step_reported: Informat
         automatically: Tancat automàticament
         view: Visualitza
+        reports:
+          one: Informe %{formatted}
+          many: Informes %{formatted}
+          other: Informes %{formatted}
       filters:
         all_statuses: Tots els estats
         all_types: Tots els tipus
@@ -2207,6 +2272,8 @@ ca-ES:
         unanswered: Encara no hi ha respostes
         all_items: Tots els elements
         all_languages: Totes les llengües
+        reporter: Reportador
+        rights_holder: Dels titulars de drets
       notices:
         not_an_issue: Tancat per no ser una incidència %{by}.
         stale: 'Tancat per inactivitat: ningú no hi ha respost des de fa %{years} anys. Responeu-hi per reobrir-lo si el problema encara persisteix.'
@@ -2221,15 +2288,19 @@ ca-ES:
         oldest_first: Gestió de la cua, els més antics primer
         open: Obert
         unanswered: Encara no hi ha respostes
+        stats: Estadístiques
+        rights_holder: Dels titulars de drets
       views:
         items: Per element
         list: Llistat
+        stats: Estadístiques
       dialogs:
         confirm_fix: Desitgeu tancar el vostre informe com a resolt?
         dispute_fix: Torneu-ho a enviar als editors. Digueu què és el que encara no està bé, si podeu.
         propose_fix: Qui ha informat del problema, o un moderador, confirma la correcció. Si ningú no respon en el termini de %{days} dies, es tanca com a resolt.
         request_info: L'informador és notificat, i torna als editors quan responen.
         resolve: L'informador es notificat sobre per què s'ha tancat.
+        remove_rights_claim: Elimina la seva insígnia de titular de drets. Se n'informa l'usuari que ha fet la notificació; expliqueu-ne els motius, si podeu.
       resolutions:
         already_fixed: Ja s'ha resolt
         duplicate: Informe duplicat
@@ -2244,12 +2315,14 @@ ca-ES:
         not_marked_fixed: Ningú ho ha marcat com a resolt.
         question: Digueu què més us cal saber.
         resolution: Trieu per què no està resolt.
+        no_rights_claim: El seu reportador no afirma tenir-ne els drets.
       actions:
         propose_fix: Marca com a corregit
         confirm_fix: Confirmeu que s'ha resolt
         dispute_fix: Encara no s'ha corregit
         request_info: Demaneu-ne més informació
         resolve: Tanca l'informe
+        remove_rights_claim: No és el titular dels drets
       fields:
         change_link: el canvi
         change_url: Enllaç al canvi (opcional)
@@ -2272,6 +2345,153 @@ ca-ES:
         needs_info: Cal informació
       types:
         dmca_takedown_request: Retirada per la DMCA
+      quick:
+        actions:
+          lock_fields: Bloca els camps
+          delete_duplicate: Elimina el duplicat
+          delete_images: Elimina les imatges
+          merge_duplicate: Fusiona el duplicat
+        all_episodes: Tots els episodis
+        all_kinds: Tots els tipus
+        browse_episode: Episodi
+        browse_kind: Tipus
+        browse_part: Sèrie
+        changed: '%{date} modificada per %{username}'
+        chosen:
+          one: '%{count} imatge triada'
+          many: '%{count} imatges triades'
+          other: '%{count} imatges triades'
+        close: Tanca l'informe com a resolt
+        delete_this: Elimina'l
+        dialogs:
+          delete_duplicate: Trieu quin s'ha d'eliminar. S'informa el seu creador que era un duplicat de l'altre.
+          delete_images: Elements enllaçats des de l'informe o les seves respostes, o bé des de l'entrada —ja sigui per temporada, episodi o tipus—. Cadascun s'elimina de l'entrada on es troba i queda registrat en l'historial de canvis.
+          lock_fields: Només els moderadors poden modificar un camp bloquejat. Els que s'han modificat en els últims 90 dies apareixen primer.
+          merge_duplicate: Trieu el que s'ha d'eliminar mitjançant la fusió. Els seus títols passen a l'altre.
+        done:
+          delete_duplicate: S'ha eliminat %{deleted} com a duplicat de %{kept}.
+          delete_images:
+            one: S'ha eliminat la imatge %{names}.
+            many: "S'ha eliminat %{count} imatges: %{names}."
+            other: "S'ha eliminat %{count} imatges: %{names}."
+          lock_fields: S'ha blocat %{names} per als moderadors.
+          merge_duplicate: S'ha fusionat %{merged} amb %{kept}.
+        episode: T%{season} E%{episode}
+        errors:
+          action: Això no es pot fer en aquest informe.
+          closed: S'ha tancat la incidència de contingut.
+          failed: No es podia fer.
+          fields: Trieu els camps a blocar.
+          images: Trieu les imatges a eliminar.
+          other_entry: Enllaç a l'entrada que duplica.
+          other_entry_unknown: Això no és un enllaç a una altra entrada del mateix tipus.
+          same_entry: Aquesta és l'entrada notificada. Enllaç a la que duplica.
+        fields:
+          biography: Biografia
+          birthday: Aniversari
+          budget: Pressupost
+          created_by: Creat per
+          deathday: Dia de la mort
+          episode_run_time: Durada
+          gender: Gènere
+          genres: Gèneres
+          homepage: Pàgina d'inici
+          keywords: Paraules clau
+          known_for_department: Conegut per
+          languages: Idiomes
+          name: Nom
+          network: Cadenes
+          origin_country: País d'origen
+          original_name: Nom original
+          overview: Sinopsi
+          place_of_birth: Lloc de naixement
+          production_companies: Empreses de producció
+          production_countries: Països de producció
+          revenue: Ingressos
+          runtime: Durada
+          spoken_languages: Llengües parlades
+          status: Estat
+          title: Títol original
+          translated_title: Títol
+          type: Tipus
+        image_kinds:
+          backdrop: Imatge de fons
+          logo: Logotip
+          poster: Pòster
+          profile: Perfil
+          still: Fotograma
+          title_logo: Logotip
+        kind_filters:
+          backdrop: Imatges de fons
+          logo: Logotips
+          poster: Pòsters
+        label: Solució ràpida
+        linked: Enllaçat a l'informe
+        linked_reply: Enllaçat a la resposta de %{username}, %{date}
+        locked: Blocat
+        media_search: Obre a la cerca de contingut multimèdia
+        merge_this: Fusiona-ho
+        message: Afegeix a la resposta (opcional)
+        moderator_note: Una nota per al seu creador (opcional)
+        no_images: Aquí no hi ha imatges.
+        other_entry: L'entrada que duplica (enllaç o ID de TMDB)
+        reported: Notificat
+        season: Temporada %{number}
+        season_own: Propi de l'estació
+        truncated: Es mostren %{shown} de %{total}. Filtreu-los per temporada, episodi o tipus.
+        votes:
+          one: '%{count} vot'
+          many: '%{count} vots'
+          other: '%{count} vots'
+      reporter:
+        closed: Tancat
+        everyone: Mostra els informes de tothom
+        fixed_share: '%{percent} dels tancats amb un motiu'
+        open: Obre
+        reports: Informes
+        unknown: Ningú no es diu %{username}.
+      rights_holder:
+        badge: Titular dels drets
+        title: El reportador diu que és el titular dels drets o que el representa.
+      stats:
+        ages: Quant de temps han estat esperant oberts els informes
+        ages_list:
+          1y: De 90 dies a un any
+          30d: Menys de 30 dies
+          90d: De 30 a 90 dies
+          older: Més d'un any
+        change:
+          down: '%{count} menys que la setmana passada'
+          same: Tants com la setmana passada
+          up: '%{count} més que la setmana passada'
+        closed: Tancat
+        closed_share: '%{percent} tancat'
+        closed_week: Tancat aquesta setmana
+        leaders: Classificació
+        no_reason: Tancat sense justificació
+        nobody: Ningú encara.
+        none_closed: Encara no s'ha tancat.
+        open: Obert
+        open_at_end: Obre al final de la setmana
+        periods:
+          30d: Els darrers 30 dies
+          all: Sempre
+        reported: Notificat
+        reported_week: Notificat aquesta setmana
+        reporters: Notificadors destacats
+        reports:
+          one: '%{formatted} informe'
+          many: '%{formatted} informes'
+          other: '%{formatted} informes'
+        reports_fixed: '%{count} informes · %{fixed} resolts'
+        resolutions: Tancats en els darrers 30 dies
+        resolved: '%{count} resolts'
+        resolvers: Solucionadors destacats
+        resolvers_note: Una resolució es comptabilitza per a qui l'ha marcada com a resolta; altrament, per a qui l'ha tancada.
+        stale: i %{count} tancats per inactivitat
+        total: Tots els informes
+        undated: Només es conserven els informes tancats a partir de la setmana del %{date}; per tant, les setmanes anteriors només mostren allò que es va notificar.
+        weeks: Les darreres %{count} setmanes
   dmca_takedown:
     form:
       about_self:
@@ -3644,197 +3864,197 @@ ca-ES:
   keywords:
     tone:
       absurd: absurda
-      admiring: admiratiu
-      adoring: afectuós
+      admiring: admirable
+      adoring: devota
       affectation: afectació
-      aggressive: agressiu
-      ambiguous: ambigu
+      aggressive: agressiva
+      ambiguous: ambigua
       ambivalent: ambivalent
-      amused: divertit
-      angry: enfadat
-      antagonistic: antagonista
-      anxious: ansiós
-      apathetic: apàtic
-      apologetic: apologètic
-      appreciative: apreciatiu
-      approving: aprovatori
+      amused: entretinguda
+      angry: enfadada
+      antagonistic: antagònica
+      anxious: ansiosa
+      apathetic: apàtica
+      apologetic: pesarosa
+      appreciative: agraïda
+      approving: aprovatòria
       arrogant: arrogant
-      assertive: assertiu
+      assertive: assertiva
       audacious: audaç
-      authoritarian: autoritari
-      awestruck: meravellat
-      baffled: desconcertat
-      bewildered: complex
+      authoritarian: autoritària
+      awestruck: meravellada
+      baffled: desconcertant
+      bewildered: complexa
       biting: mordaç
-      bitter: amarg
-      blunt: esmussat
-      bold: agosarat
-      brisk: ràpid
-      burlesque: burlesc
-      callous: callós
-      calm: calmós
-      candid: càndid
+      bitter: amarga
+      blunt: esmussada
+      bold: agosarada
+      brisk: abrupta
+      burlesque: burlesca
+      callous: insensible
+      calm: calmosa
+      candid: càndida
       casual: informal
-      cautionary: advertit
-      celebratory: celebratiu
+      cautionary: cautelosa
+      celebratory: festiva
       cheerful: alegre
       cliché: clixé
-      clinical: clínic
-      comforting: confortant
-      commanding: dominant
-      compassionate: compassiu
+      clinical: clínica
+      comforting: reconfortant
+      commanding: imponent
+      compassionate: compassiva
       complex: complexa
-      complicated: complicat
-      conceited: presumit
+      complicated: complicada
+      conceited: presumida
       condescending: condescendent
-      critical: crític
+      critical: crítica
       cruel: cruel
-      curious: curiós
-      cynical: cínic
+      curious: curiosa
+      cynical: cínica
       defiant: desafiant
       demeaning: denigrant
-      depressed: deprimit
+      depressed: deprimida
       depressing: depriment
-      derisive: burleta
-      derogatory: despectiu
-      desperate: desesperat
-      detached: deslligat
-      didactic: didàctic
-      dignified: digne
+      derisive: irrisòria
+      derogatory: despectiva
+      desperate: desesperada
+      detached: deslligada
+      didactic: didàctica
+      dignified: digna
       direct: directe
-      disapproving: desaprovatiu
-      disdainful: desdenyós
-      disgusted: disgustat
-      disheartening: descoratjador
-      disrespectful: irrespectuós
+      disapproving: desaprovativa
+      disdainful: desdenyosa
+      disgusted: fastigosa
+      disheartening: descoratjadora
+      disrespectful: irrespectuosa
       distressing: angoixant
-      disturbed: pertorbat
-      domineering: dominador
-      doubtful: dubtós
-      dramatic: dramàtic
-      dreary: trist
-      dubious: dubtós
-      earnest: seriós
+      disturbed: pertorbada
+      domineering: dominadora
+      doubtful: dubtosa
+      dramatic: dramàtica
+      dreary: trista
+      dubious: ambigua
+      earnest: seriosa
       egotistical: egoista
-      embarrassed: avergonyit
-      empathetic: empàtic
-      enchant: encant
-      enraged: enfurismat
+      embarrassed: vergonyosa
+      empathetic: empàtica
+      enchant: captivadora
+      enraged: enfurismadora
       enthusiastic: entusiasta
-      euphoric: eufòric
-      excited: excitat
-      exhilarated: il·lusionat
+      euphoric: eufòrica
+      excited: emocionant
+      exhilarated: exaltada
       exuberant: exuberant
-      factual: objectiu
+      factual: objectiva
       familiar: familiar
       farcical: farsa
       forceful: contundent
-      foreboding: premonitori
-      frantic: frenètic
-      frightened: espantat
-      frustrated: frustrat
-      furious: furiós
+      foreboding: premonitòria
+      frantic: frenètica
+      frightened: espantada
+      frustrated: frustrada
+      furious: furiosa
       gentle: amable
-      ghoulish: macabre
-      gloomy: llòbrec
-      grand: grandiós
+      ghoulish: macabra
+      gloomy: llòbrega
+      grand: grandiosa
       grave: greu
-      grim: sever
-      hard: dur
-      harsh: aspre
+      grim: severa
+      hard: dura
+      harsh: aspra
       hilarious: hilarant
-      hopeful: esperançador
-      hopeless: desesperançat
-      horrified: horroritzat
+      hopeful: esperançadora
+      hopeless: desesperançada
+      horrified: horroritzada
       hostile: hostil
-      humorous: humorístic
+      humorous: humorística
       impartial: imparcial
-      incredulous: incrèdul
+      incredulous: incrèdula
       indifferent: indiferent
-      inflammatory: inflamatori
-      informative: informatiu
-      insecure: insegur
-      inspirational: inspiratiu
-      instructive: instructiu
-      intense: intens
-      intimate: íntim
-      introspective: introspectiu
-      ironic: irònic
+      inflammatory: inflamatòria
+      informative: informativa
+      insecure: insegura
+      inspirational: inspirativa
+      instructive: instructiva
+      intense: intensa
+      intimate: íntima
+      introspective: introspectiva
+      ironic: irònica
       irreverent: irreverent
       joyful: alegre
-      joyous: joiós
+      joyous: joiosa
       lighthearted: alegre
-      loving: amorós
-      lyrical: líric
+      loving: amorosa
+      lyrical: lírica
       macabre: macabra
-      malicious: maliciós
+      malicious: maliciosa
       matter of fact: qüestió de fet
-      mean spirited: mesquí
-      meditative: meditatiu
-      melancholy: melancòlic
-      melodramatic: melodramàtic
+      mean spirited: mesquina
+      meditative: meditativa
+      melancholy: melancòlica
+      melodramatic: melodramàtica
       mischievous: trapella
-      mocking: falsari
+      mocking: burleta
       modest: modesta
       mourning: de dol
-      mysterious: misteriós
-      negative: negatiu
-      nervous: nerviós
-      nostalgic: nostàlgic
-      objective: objectiu
-      ominous: ominós
+      mysterious: misteriosa
+      negative: negativa
+      nervous: nerviosa
+      nostalgic: nostàlgica
+      objective: objectiva
+      ominous: ominosa
       optimistic: optimista
       paranoid: paranoide
-      pathetic: patètic
+      pathetic: patètica
       pessimistic: pessimista
-      philosophical: filosòfic
-      playful: juganer
-      powerful: poderós
-      pretentious: pretensiós
-      provocative: provocatiu
-      psychotic: psicòtic
-      questioning: interrogatiu
-      reflective: reflexiu
-      relaxed: relaxat
-      reminiscent: evocador
+      philosophical: filosòfica
+      playful: juganera
+      powerful: poderosa
+      pretentious: pretensiosa
+      provocative: provocativa
+      psychotic: psicòtica
+      questioning: interrogativa
+      reflective: reflexiva
+      relaxed: relaxada
+      reminiscent: evocadora
       ridiculous: ridícul
-      romantic: romàntic
-      sarcastic: sarcàstic
-      sardonic: sardònic
-      satirical: satíric
-      scathing: càustic
-      sceptical: escèptic
+      romantic: romàntica
+      sarcastic: sarcàstica
+      sardonic: sardònica
+      satirical: satírica
+      scathing: càustica
+      sceptical: escèptica
       sentimental: sentimental
-      serene: serè
-      serious: seriós
+      serene: serena
+      serious: seriosa
       shocking: impactant
-      sincere: sincer
-      sinister: sinistre
-      skeptical: escèptic
+      sincere: sincera
+      sinister: sinistra
+      skeptical: escèptica
       somber: ombrívola
-      speculative: especulatiu
-      stern: sever
-      straightforward: senzill
-      subjective: subjectiu
-      submissive: sumís
-      suspenseful: suspens
-      suspicious: sospitós
-      sympathetic: simpàtic
+      speculative: especulativa
+      stern: severa
+      straightforward: senzilla
+      subjective: subjectiva
+      submissive: dòcil
+      suspenseful: suspensa
+      suspicious: sospitosa
+      sympathetic: simpàtica
       taunting: mofeta
-      tense: tens
+      tense: tensa
       thoughtful: reflexiva
-      tragic: tràgic
+      tragic: tràgica
       unassuming: sense pretensions
-      understated: subestimat
+      understated: subestimada
       urgent: urgent
-      vexed: enfadat
+      vexed: irritant
       vibrant: vibrant
-      vindictive: reivindicatiu
-      whimsical: capritxós
-      wistful: pensatiu
-      witty: enginyós
-      wonder: meravella
-      wry: irònic
+      vindictive: venjativa
+      whimsical: extravagant
+      wistful: malenconiosa
+      witty: enginyosa
+      wonder: meravellosa
+      wry: irònica
       zealous: fervent
   list_info:
     average_rating: Valoració mitjana
@@ -4278,6 +4498,23 @@ ca-ES:
           recap: Recapitulació
           short: Curt o webisodi
           unaired: Episodi no emès (Pilot, retirat)
+        parts:
+          add: Afegeix-hi una part
+          in_episode_group: La part %{part_number} es troba al grup d'episodis «%{name}», per la qual cosa no es pot eliminar fins que se'n tregui.
+          intro: Divideix un episodi que es va emetre com una sola unitat, però que està compost per històries o segments independents; per exemple, un episodi de mitja hora que consta de dos segments d'11 minuts cadascun. Cada part té la seva pròpia durada i pot tenir el seu propi títol i sinopsi.
+          locked: "Les parts estan blocades: se'n poden modificar els noms i les sinopsis, però no se'n pot afegir, eliminar ni moure cap, i tampoc no se'n poden alterar les durades."
+          locked_error: Els elements estan blocats, de manera que no es poden afegir, eliminar ni reordenar, i la seva durada no es pot modificar.
+          name_label: Nom (%{language})
+          none: Aquest episodi no està dividit en parts.
+          overview_label: Sinopsi (%{language})
+          overview_placeholder: La sinopsi de l'episodi
+          remove: Elimina una part
+          reorder: 'Mogueu la part %{part_number}: arrossegueu-la; o pitgeu ↑ o ↓'
+          runtime_label: Durada (minuts)
+          split: Divideix entre parts
+          unsplit: Retira totes les parts
+          unsplit_confirm: Les parts, així com els seus noms i sinopsis en tots els idiomes, s'eliminaran en desar. Desitgeu continuar?
+          use_suggested_name: Fes servir el nom suggerit
       episode_label:
         finale: Final de temporada
         mid_season: Final de mitja temporada
@@ -4303,6 +4540,8 @@ ca-ES:
         filler: Farciment
         mixed: Parcialment cànon
         recap: Recapitulació
+      parts:
+        part_label: Part %{part_number}
     tv_season:
       edit:
         create_episode: Crea episodi
@@ -4366,6 +4605,9 @@ ca-ES:
             add_to_group: Afegeix al grup
             all_episodes: Tots els episodis
             combine_with_previous: Fusiona amb l'anterior
+            in_other_group: Del %{group}
+            show_elsewhere: Mostra els d'altres grups (%{count})
+            split_into_parts: Dividit en les seves parts
           grid:
             episodes: Episodis
             groups: Grups
@@ -4477,7 +4719,7 @@ ca-ES:
       duration: Durada
       play_behind_the_scenes: Reprodueix darrere els escenaris
       play_blooper: Reprodueix-ne preses falses
-      play_clip: Reprodueix-ne un curt
+      play_clip: Reprodueix-ne una escena
       play_featurette: Reprodueix-ne un curt llarg
       play_opening_credits: Reprodueix-ne els crèdits inicials
       play_recap: Reprodueix-ne el resum
@@ -4487,6 +4729,7 @@ ca-ES:
       published_at: Publicat a
       restricted_regions: Regions restingides
       tags: Etiquetes
+      view_all: Mostrar-ho tot
     wizard:
       award_details: 'Detalls del premi'
       getting_started: 'Per començar'
@@ -4775,6 +5018,7 @@ ca-ES:
       flatrate: Visualitzeu %{name} a %{provider_name}
       free: Visualitzeu %{name} a %{provider_name}
       rent: Lloga %{name} a %{provider_name}
+    where_to_watch: On veure-ho
   pagination:
     currently_on: Pàgina %{current_page} de %{total_pages}
     last_page: Última pàgina
@@ -4811,6 +5055,15 @@ ca-ES:
       type: Trieu la mena de problema.
     duplicate_placeholder: https://www.themoviedb.org/movie/550
     private_note: Només vós veureu aquest informe, juntament amb els moderadors.
+    rights_holder:
+      company: Represento aquesta empresa
+      confirm: Confirmeu que feu aquesta notificació com a titular dels drets, o en nom seu. Un moderador us podria demanar que ho demostreu, i fer una declaració falsa pot comportar restriccions al vostre compte.
+      confirm_button: Soc el titular dels drets
+      confirm_title: Sou el titular dels drets?
+      network: Represento aquesta cadena
+      person: Soc aquesta persona, o la represento
+      private: 'El vostre informe serà privat: només vós i els moderadors el podreu veure, tret que el feu públic.'
+      title: Sol el titular dels drets d'aquest títol, o represento qui els té.
   reset_password_text: Introduïu el nom d'usuari per a iniciar el procediment de restabliment de contrasenya.
   sample:
   search:
@@ -5198,6 +5451,7 @@ ca-ES:
         '70': Força decent
         '80': Veritablement bona
         '90': Grandiosa
+      pick: Trieu una valoració
     tone:
       label: To
       no_results: El to no existeix.
@@ -5234,7 +5488,7 @@ ca-ES:
       Blooper: Presa falsa
       Bloopers: Preses falses
       Clip: Escena
-      Clips: Curts
+      Clips: Escenes
       Featurette: Migmetratge
       Featurettes: Migmetratges
       Opening Credits: Crèdits inicials
@@ -5248,6 +5502,7 @@ ca-ES:
     visit_vimeo_channel: Visiteu-ne el canal de Vimeo
     visit_youtube_channel: Visiteu-ne el canal de YouTube
     youtube_channel: Canal de YouTube
+    search_youtube: Cerqueu-lo a YouTube
   view all: Mostra-ho tot
   will_paginate:
     next_label: Següent →
@@ -5278,3 +5533,4 @@ ca-ES:
     top_percent: '%{percent} superior'
     unranked: Sense classificació
   episode_part_name: '%{name} (Part %{part_number})'
+  Close: Tanca
