@@ -1384,11 +1384,11 @@ fr-FR:
         '1':
           meaning: Convient à tous les publics.
         '2':
-          meaning: Destiné aux téléspectateurs âgés de 10 ans et plus. L’accompagnement parental est recommandé aux jeunes téléspectateurs.
+          meaning: Déconseillé aux moins de 10 ans. Accord parental souhaitable pour les plus jeunes.
         '3':
           meaning: Acompanhamento Parental (peut ne pas convenir aux enfants de moins de 12 ans, encadrement parental conseillé).
         '4':
-          meaning: Ne convient pas aux enfants de moins de 16 ans. L'accès à ces programmes est verrouillé par un mot de passe personnel.
+          meaning: Déconseillé aux moins de 16 ans. Le contenu peut nuire au développement des enfants et des adolescents.
         '5':
           meaning: Interdit aux moins de 18 ans.
       RU:
@@ -1444,7 +1444,7 @@ fr-FR:
         '5':
           meaning: Ce programme contient du matériel que de nombreux parents jugeraient inadapté aux enfants de moins de 14 ans.
         '6':
-          meaning: Ce programme est spécialement conçu pour être vu par des adultes et peut donc ne pas convenir aux enfants de moins de 18 ans.
+          meaning: Ce programme est spécialement conçu pour être vu par des adultes et peut donc ne pas convenir aux enfants de moins de 17 ans.
   character:
     Movie: Film
     Titles: Titres
@@ -1452,7 +1452,7 @@ fr-FR:
     add_an_appearance: Ajouter un apparition
     add_appearance: Ajouter une ou des apparition(s)
     add_appearances: Ajouter des apparitions
-    add_backdrop: Ajouter une mise en contexte
+    add_backdrop: Ajouter un fond d'écran
     add_backdrop_grp: Ajouter un arrière-plan pour ce groupe
     add_character_backdrop: Ajouter une photo d'arrière-plan de personnage
     add_completely_free: Profitez sans aucune publicité
@@ -1465,7 +1465,7 @@ fr-FR:
     add_translation: Ajouter une traduction
     add_valid_translation: Veuillez ajouter une traduction valide.
     adding_easy: Ajouter à TMDB est simple et facile.
-    all_done: Terminé
+    all_done: C'est terminé ?
     all_languages: Toutes les langues
     all_record_exists_in_group: Toutes les entrées sont déjà existantes dans le groupe actuel.
     already_added: Déjà ajouté !
@@ -1478,7 +1478,7 @@ fr-FR:
     available_backdrop_images: Images / photos d'arrière-plans disponibles
     back: Retour
     backdrop: Arrière-plan
-    backdrop_image_message: Voici quelques images de fond que nous avons sélectionnées pour l'en-tête. Veuillez sélectionner une à trois images pour le mettre à jour.
+    backdrop_image_message: Voici quelques fond d'écran que nous avons sélectionnées pour l'en-tête. Veuillez en sélectionner entre un et trois pour le mettre à jour.
     backdrop_oops_message: Oups ! Vous ne pouvez pas sélectionner plus de 3 images / photos d'en-tête.
     backdrop_window_title: Choisir une photo d'arrière-plan pour le personnage
     below_is_example_text: Vous trouverez ci-dessous un exemple de l'apparence que prendra la page Batman. Veuillez parcourir les informations ci-dessous,<br>et les vérifier, avant d'enregistrer la page et de la charger sur TMDB.
@@ -1489,7 +1489,7 @@ fr-FR:
     character_login_signup_text: Vous devez vous connecter pour continuer. Veuillez cliquer sur <a href="%{login}">Connexion</a> ou sur <a href="%{signup}">Inscription</a>.
     character_name: Noms du personnage
     character_search_label: Quel personnage recherchez-vous ?
-    character_search_text: Quel personnage aimeriez-vous trouver ?
+    character_search_text: Quel personnage recherchez-vous ?
     character_to_search: Quel personnage ou titre recherchez-vous ?
     character_wiki: Page Wikipédia du personnage
     characters: Personnages
@@ -1753,6 +1753,11 @@ fr-FR:
     welcome_2: La bible des contributions
     ask:
       assistant: Bible des contributions
+      button: Poser une question
+      check_section: Vérifiez cette section
+      copied: Copié
+      copy: Copier
+      deletion_message: 'Message de suppression : %{name} (%{date})'
   contribution_type:
     character_appearance: Apparition de personnage
     movie: Film
