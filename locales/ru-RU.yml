@@ -1580,8 +1580,8 @@ ru-RU:
     no_appearance_text_1: 'Появлений не найдено! Пожалуйста, <a href="/character/%{page_url}/edit/add_appearances?character_name=%{obj_name}">нажмите здесь</a>, чтобы добавить новые появления!'
     no_appearance_text_2: ''
     no_backdrop_in_group: 'Новые фоновые изображения персонажей не добавлены ни в одну группу.'
-    no_cast_credits: ''
-    no_records_found: ''
+    no_cast_credits: 'Актёрский состав не найден. Попробуйте другой фильм или сериал.'
+    no_records_found: 'Записи не найдены. Попробуйте другой фильм или сериал.'
     note: ''
     note_info: 'Для продолжения, выберите человека из выпадающего списка.'
     note_mods: ''
@@ -1592,7 +1592,7 @@ ru-RU:
     person_image_association: ''
     placeholder_synopsis: 'Введите краткое описание персонажа здесь'
     played_by: 'Исполнитель роли'
-    please_select_a_person: ''
+    please_select_a_person: 'Пожалуйста, выберите персону'
     popularity_weight: ''
     popularity_weight_multiplier: ''
     previous: ''
@@ -1775,15 +1775,17 @@ ru-RU:
       thanks: Спасибо за обратную связь
       thinking: Читаю библию…
       disclaimer: Ответы создаются автоматически и могут быть ошибочными. Проверяйте информацию по ссылкам на разделы.
+      intro_entries: Задавайте вопросы о возможностях TMDb, добавлении и правках или о конкретном фильме, сериале или персоне. Ответы основаны на библии редакторов и самой записи со ссылками на источники.
+      intro_panel: Задавайте вопросы об этой странице или о добавлении и правке данных на TMDb. Ответы основаны на библии редакторов и дают ссылки на источники.
   contribution_type:
-    character_appearance: ''
+    character_appearance: 'Появление персонажа'
     movie: 'Фильм'
-    primary_character: ''
+    primary_character: 'Главный персонаж'
     tv_show: 'Сериал'
   cookie_popup:
     message: Мы используем cookie-файлы, чтобы помочь вам улучшить опыт работы с TMDB. Чтобы узнать больше, вы можете ознакомиться с нашей <a href="%{policy_url}" target="_blank" rel="noopener">политикой использования cookie-файлов</a>. Продолжая использовать TMDB, вы соглашаетесь с этой политикой.
     ok_button: Ок
-  create_api: ''
+  create_api: 'Создать API'
   date:
     abbr_day_names:
     - пн
@@ -4370,7 +4372,7 @@ ru-RU:
       support_inbox: Входящие поддержки
     translate: Перевести
   monetize:
-    create_api: ''
+    create_api: 'Создать API'
   mongoid:
     errors:
       models:
@@ -4378,7 +4380,7 @@ ru-RU:
           attributes:
             external_id:
               format: "%{message}"
-              blocked_words: ''
+              blocked_words: 'внешний ID содержит запрещённые слова'
   month:
     one: '%{count} месяц'
     few: '%{count} месяца'
@@ -4496,7 +4498,7 @@ ru-RU:
           quadrillion: квлн
           thousand: тыс.
           trillion: трлн
-          unit: ''
+          unit: '­'
     percentage:
       format:
         delimiter:
@@ -4528,7 +4530,7 @@ ru-RU:
     available_sentences:
       ads: смотреть с рекламой
       buy: купить
-      flatrate: ''
+      flatrate: 'стриминг'
       free: смотреть бесплатно
       rent: аренда
       sentence: ''
@@ -4548,7 +4550,7 @@ ru-RU:
     monetization_types:
       ads: Реклама
       buy: Продажи
-      flatrate: Поточное
+      flatrate: Стриминг
       free: Бесплатно
       rent: Прокат
     no_offers:
@@ -4558,7 +4560,7 @@ ru-RU:
       hd: Предложений HD не найдено.
       none: Нет предложений для %{title}.
       sd: Предложений SD не найдено.
-    page_title: ''
+    page_title: 'Где я могу посмотреть «%{media_name}»?'
     seasons:
       one: '%{count} сезон'
       few: '%{count} сезона'
@@ -4571,6 +4573,7 @@ ru-RU:
       flatrate: Смотреть %{name} у %{provider_name}
       free: Смотреть %{name} у %{provider_name}
       rent: Взять напрокат %{name} у %{provider_name}
+    where_to_watch: Где посмотреть
   pagination:
     currently_on: Сейчас на странице %{current_page} из %{total_pages}
     last_page: Последняя страница
@@ -4597,6 +4600,9 @@ ru-RU:
     primary_character_name: ''
   report:
     details_placeholder: ''
+    duplicate_placeholder: https://www.themoviedb.org/movie/550
+    errors:
+      duplicate_missing: Ссылка на запись, которую она дублирует.
   reset_password_text: Введите свое имя пользователя ниже, чтобы приступить к сбросу пароля.
   sample:
   search:
@@ -4804,7 +4810,7 @@ ru-RU:
           date_authorised: Дата авторизации
       navigation:
         api: 'API'
-        web: ''
+        web: 'Веб'
       page_title: 'Мои сеансы'
       sessions: 'Сеансы'
       web:
@@ -4934,6 +4940,7 @@ ru-RU:
         '70': 'Достойно'
         '80': 'Очень хорошо'
         '90': 'Великолепно'
+      pick: Выберите рейтинг
     tone:
       label: 'Тон'
       no_results: 'Такого тона не существует.'
@@ -4984,6 +4991,7 @@ ru-RU:
     visit_vimeo_channel: Посетить канал Vimeo
     visit_youtube_channel: 'Посетить канал YouTube'
     youtube_channel: 'Канал YouTube'
+    search_youtube: Искать на YouTube
   view all: смотреть все
   will_paginate:
     next_label: Следующий →
@@ -5009,3 +5017,4 @@ ru-RU:
     top_percent: Топ %{percent}
     unranked: Без рейтинга
     history_start: История популярности ведётся с %{date}.
+  Close: Закрыть
