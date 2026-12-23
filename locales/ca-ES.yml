@@ -2414,6 +2414,7 @@ ca-ES:
           title: Títol original
           translated_title: Títol
           type: Tipus
+          adult_status: Adult
         image_kinds:
           backdrop: Imatge de fons
           logo: Logotip
@@ -3884,7 +3885,7 @@ ca-ES:
       authoritarian: autoritària
       awestruck: meravellada
       baffled: desconcertant
-      bewildered: complexa
+      bewildered: desconcertant
       biting: mordaç
       bitter: amarga
       blunt: esmussada
@@ -3933,8 +3934,8 @@ ca-ES:
       doubtful: dubtosa
       dramatic: dramàtica
       dreary: trista
-      dubious: ambigua
-      earnest: seriosa
+      dubious: dubtosa
+      earnest: circumspecta
       egotistical: egoista
       embarrassed: vergonyosa
       empathetic: empàtica
@@ -3942,10 +3943,10 @@ ca-ES:
       enraged: enfurismadora
       enthusiastic: entusiasta
       euphoric: eufòrica
-      excited: emocionant
+      excited: excitant
       exhilarated: exaltada
       exuberant: exuberant
-      factual: objectiva
+      factual: factual
       familiar: familiar
       farcical: farsa
       forceful: contundent
@@ -3955,7 +3956,7 @@ ca-ES:
       frustrated: frustrada
       furious: furiosa
       gentle: amable
-      ghoulish: macabra
+      ghoulish: grotesca
       gloomy: llòbrega
       grand: grandiosa
       grave: greu
@@ -4515,6 +4516,7 @@ ca-ES:
           unsplit: Retira totes les parts
           unsplit_confirm: Les parts, així com els seus noms i sinopsis en tots els idiomes, s'eliminaran en desar. Desitgeu continuar?
           use_suggested_name: Fes servir el nom suggerit
+          nav: Parts
       episode_label:
         finale: Final de temporada
         mid_season: Final de mitja temporada
@@ -4542,6 +4544,11 @@ ca-ES:
         recap: Recapitulació
       parts:
         part_label: Part %{part_number}
+        count:
+          one: '%{count} part'
+          many: '%{count} parts'
+          other: '%{count} parts'
+        heading: Parts
     tv_season:
       edit:
         create_episode: Crea episodi
@@ -4748,7 +4755,7 @@ ca-ES:
         '28': 'plena d''acció'
         '35': 'divertida'
         '36': 'històrica'
-        '37': 'aspra'
+        '37': 'accidentada'
         '53': 'plena de suspens'
         '80': 'crua'
         '99': 'reflexiva'
