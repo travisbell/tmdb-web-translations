@@ -1209,7 +1209,7 @@ fr-FR:
         '1':
           meaning: La programmation est destinée aux jeunes enfants de 2 à 11 ans. Les stations commerciales doivent diffuser au moins 30 minutes de contenu classé « P » chaque jour de la semaine et les week-ends, en tout temps. Aucune publicité ne peut être diffusée au cours des programmes classés « P ».
         '2':
-          meaning: La programmation est destinée aux enfants plus âgés, de 5 à 14 ans. Les stations commerciales doivent diffuser au moins 30 minutes de contenu classé « C » chaque jour de la semaine entre 7h00 et 8h00 ou entre 16h00 et 20h30. Deux autres heures et demi par semaine doivent également être diffusées, soit dans ces tranches horaires, soit entre 7h00 et 20h30 les week-ends et les vacances scolaires, pour un total de 5 heures par semaine (en moyenne 260 heures sur une année). Le contenu classé « C » est soumis à certaines restrictions et limitations en matière de publicité (généralement 5 minutes maximum par période de 30 minutes ou 7 minutes, promotions et annonces communautaires comprises).
+          meaning: La programmation est destinée aux enfants plus âgés, de 5 à 14 ans. Les stations commerciales doivent diffuser au moins 30 minutes de contenu classé chaque jour de la semaine entre 7h00 et 8h00 ou entre 16h00 et 20h30. Deux autres heures et demi par semaine doivent également être diffusées, soit dans ces tranches horaires, soit entre 7h00 et 20h30 les week-ends et les vacances scolaires, pour un total de 5 heures par semaine (en moyenne 260 heures sur une année). Le contenu classé est soumis à certaines restrictions et limitations en matière de publicité (généralement 5 minutes maximum par période de 30 minutes ou 7 minutes, promotions et annonces communautaires comprises).
         '3':
           meaning: Pour une exposition générale. Les personnes de tous âges sont autorisées à regarder des émissions portant cette classification d'âge.
         '4':
@@ -1382,9 +1382,9 @@ fr-FR:
         '0':
           meaning: Aucune information de classification d'âge.
         '1':
-          meaning: Tous publics.
+          meaning: Convient à tous les publics.
         '2':
-          meaning: Acompanhamento Parental (peut ne pas convenir aux enfants de moins de 10 ans, encadrement parental conseillé).
+          meaning: Destiné aux téléspectateurs âgés de 10 ans et plus. L’accompagnement parental est recommandé aux jeunes téléspectateurs.
         '3':
           meaning: Acompanhamento Parental (peut ne pas convenir aux enfants de moins de 12 ans, encadrement parental conseillé).
         '4':
@@ -1452,7 +1452,7 @@ fr-FR:
     add_an_appearance: Ajouter un apparition
     add_appearance: Ajouter une ou des apparition(s)
     add_appearances: Ajouter des apparitions
-    add_backdrop: Ajouter un arrière-plan
+    add_backdrop: Ajouter une mise en contexte
     add_backdrop_grp: Ajouter un arrière-plan pour ce groupe
     add_character_backdrop: Ajouter une photo d'arrière-plan de personnage
     add_completely_free: Profitez sans aucune publicité
@@ -1478,7 +1478,7 @@ fr-FR:
     available_backdrop_images: Images / photos d'arrière-plans disponibles
     back: Retour
     backdrop: Arrière-plan
-    backdrop_image_message: Voici quelques images / photos d'arrière-plan que nous avons dénichées pour vous pour l'en-tête. Veuillez en sélectionner une, deux ou trois afin de le mettre à jour.
+    backdrop_image_message: Voici quelques images de fond que nous avons sélectionnées pour l'en-tête. Veuillez sélectionner une à trois images pour le mettre à jour.
     backdrop_oops_message: Oups ! Vous ne pouvez pas sélectionner plus de 3 images / photos d'en-tête.
     backdrop_window_title: Choisir une photo d'arrière-plan pour le personnage
     below_is_example_text: Vous trouverez ci-dessous un exemple de l'apparence que prendra la page Batman. Veuillez parcourir les informations ci-dessous,<br>et les vérifier, avant d'enregistrer la page et de la charger sur TMDB.
@@ -1489,14 +1489,14 @@ fr-FR:
     character_login_signup_text: Vous devez vous connecter pour continuer. Veuillez cliquer sur <a href="%{login}">Connexion</a> ou sur <a href="%{signup}">Inscription</a>.
     character_name: Noms du personnage
     character_search_label: Quel personnage recherchez-vous ?
-    character_search_text: Quel personnage aimeriez-vous trouver ?
-    character_to_search: Quel personnage ou titre recherchez-vous ?
+    character_search_text: Quel personnage aimeriez-vous trouver ?
+    character_to_search: Quel personnage ou titre recherchez-vous ?
     character_wiki: Page Wikipédia du personnage
     characters: Personnages
     check_it_out: Vérifiez-le
     check_out_bible: <p>Merci de consulter la <a target="_blank" href='%{bible}'>bible des contributions</a> pour obtenir de plus amples informations sur l'ajout de données à The Movie Database.</p>
     choose_a_character: Choisir un personnage
-    choose_a_character_info: Ajouter un personnage, c'est associer l'apparition d'un artiste à un rôle spécifique. Un exemple parfait serait la trilogie Batman / The Dark Knight, constituée de trois films de la Saga, dans laquelle Christian Bale incarne Bruce Wayne / Batman. Ces trois apparitions, dans ce même rôle, équivalent à un seul et même personnage.
+    choose_a_character_info: Ajouter un personnage, c'est associer l'apparition d'un artiste à un rôle spécifique. Un exemple parfait serait la trilogie Batman The Dark Knight, constituée de trois films de la Saga, dans laquelle Christian Bale incarne Bruce Wayne Batman. Ces trois apparitions, dans ce même rôle, équivalent à un seul et même personnage.
     choose_backdrop: Choisir un arrière-plan
     choose_header_images: Sélectionner des images / photos d'en-tête
     choose_reason: Vous devez choisir une raison.
@@ -1508,10 +1508,10 @@ fr-FR:
     correct_errors_in_forms: Veuillez rectifier les erreurs présentes dans les champs du formulaire.
     create_overview: Créer un aperçu
     create_overview_bio_help: Veuillez écrire une biographie pour cette version spécifique, le personnage y a de nombreuses incarnations.
-    create_overview_help: Aidez-nous à compléter la biographie de ce personnage au fur et à mesure des séries de films / apparitions télévisées qu'il a faites.
+    create_overview_help: Aidez-nous à construire la biographie de ce personnage en fonction de ses apparitions dans des films et des émissions de télévision.
     create_overview_name_help: Veuillez ne modifier le nom d'un personnage que pour une raison spécifique ou pour un nom commun sous lequel il est connu.
     create_overview_note: L'artiste et ses photos de profil ne peuvent pas être modifiés à cet endroit.
-    default_language_results_text: Aucun résultat n'ayant été trouvé dans la langue spécifiée, les résultats sont donnés pour 'en-US' !
+    default_language_results_text: Les résultats sont affichés en « en-US » car aucune correspondance n'a été trouvée pour le texte de recherche dans la langue sélectionnée.
     delete_backdrop: Supprimer l'arrière-plan
     delete_character: Supprimer le personnage
     delete_group: Supprimer le groupe
@@ -1537,7 +1537,7 @@ fr-FR:
     error_while_submitting: Erreur lors de la soumission !
     failed_draft: a échoué dans l'obtention d'une réponse au brouillon.
     filter_subscribed_services: Filtrer selon vos services de streaming souscrits.
-    find_character: Quels personnages ou titre aimeriez-vous trouver ?
+    find_character: Quels personnages ou titre aimeriez-vous trouver ?
     find_character_note: Trouvez votre personnage préféré, vos titres et plus
     finished_selections: Avez-vous terminé vos sélections ?
     found_everything: Avez-vous trouvé tous les éléments ?
@@ -1545,15 +1545,15 @@ fr-FR:
     group_name: Nom du groupe
     group_name_already_exists: Un groupe contenant l'ensemble de ces éléments existe déjà. Voulez-vous créer un nouveau groupe ?
     group_name_required: Le nom du groupe est requis.
-    groups_minimum_appearance_msg: Un groupe doit contenir au minimum une apparition. Veuillez ajouter une apparition au groupe <b><i>%{groupName}</i></b> afin de poursuivre.
+    groups_minimum_appearance_msg: Un groupe doit avoir au moins une apparition. Veuillez ajouter une apparition.
     groups_not_present: Les groupes ne sont pas présents pour le personnage.
     headshot: Photo de profil
     headshot_window_title: Changer la photo de profil du personnage
     help_our_mods: Aidez nos modératrices et modérateurs
     help_our_mods_info: Parlez-nous du personnage ! Il s'agit d'un champ privé entre l'équipe de modération et vous-même. Toutes les informations que vous fournirez sur le personnage, et la raison pour laquelle vous le créez, les aideront lors de la révision de votre fiche.
     icon: Icône
-    image_change_1: Cette image / photo est associée à une entrée média du groupe sélectionné. Si vous poursuivez, les associations de la personne des médias liés seront également modifiées !
-    image_media_association: Cette image / photo est associée à une entrée média. Si vous poursuivez, les associations de la personne des médias liés seront également modifiées !
+    image_change_1: Cette image est associée à un enregistrement multimédia du groupe sélectionné. Si vous continuez, les associations de personnes des médias liés changeront également.
+    image_media_association: Cette image est associée à un enregistrement multimédia. Si vous continuez, les associations de personnes des médias liés changeront également.
     in_translate_mode: Vous êtes actuellement en mode de traduction.
     inline_edit_original_name: Nom d'origine
     join_community_tmdb: Rejoignez notre communauté afin de contribuer à The Movie Database.
@@ -1562,7 +1562,7 @@ fr-FR:
     log_tv_movies_watch: Enregistrez les émissions télévisées et les films que vous regardez
     master_group_limit_error: Vous avez atteint le nombre maximal de groupes qui est supporté.
     media: Média
-    media_association: Ce média est associé à une entrée d'image / photo du groupe sélectionné. Si vous poursuivez, les associations de la personne de l'image / photo liée seront également modifiées !
+    media_association: Ce média est associé à un enregistrement d’image du groupe sélectionné. Si vous continuez, les associations de personnes de l’image liée changeront également.
     media_character_id: Identifiant du média du personnage
     media_type: Type de média
     media_types:
