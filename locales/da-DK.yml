@@ -29,7 +29,7 @@ da-DK:
   Add Data & Content: Tilføj data og indhold
   Add Headshot: Tilføj portrætfoto
   Add Item: Tilføj enhed
-  Add Missing Cast & Crew: Tilføj manglende skuespiller og medarbejder
+  Add Missing Cast & Crew: Tilføj manglende skuespillere og crew-medlemmer
   Add Network: Tilføj netværk
   Add New Award: 'Tilføj ny pris'
   Add New Episode: Tilføj ny episode
@@ -45,7 +45,7 @@ da-DK:
   Add Video: Tilføj en video
   Add YouTube Video: Tilføj YouTube-video
   Add a New Cast Member: Tilføj en ny skuespiller
-  Add a New Crew Member: Tilføj en ny medarbejder
+  Add a New Crew Member: Tilføj et nyt crew-medlem
   Add a New Guest Star: Tilføj en ny gæstestjerne
   Add to Watchlist: Tilføj til følgeliste
   Add to list: Tilføj til liste
@@ -257,7 +257,7 @@ da-DK:
   Login to Add a Backdrop: Log ind for at tilføje en kulisse
   Login to Add a Poster: Log ind for at tilføje en plakat
   Login to Add a Video: Log ind for at tilføje en video
-  Login to Edit Cast & Crew: 'Log ind for at redigere medvirkende og crew'
+  Login to Edit Cast & Crew: 'Log ind for at redigere medvirkende og crew-medlemmer'
   Login to add this TV show to your favorite list: Log ind for at tilføje denne TV-serie til din favoritliste
   Login to add this TV show to your watchlist: Log ind for at tilføje denne TV-serie til din følgeliste
   Login to add this movie to your favorite list: Log ind for at tilføje denne film til din favoritliste
@@ -694,7 +694,7 @@ da-DK:
     recommendations:
       my_recommendations: Mine anmeldelser
       no_recommendations: Vi har ikke nok data til at lave anbefalinger.
-      no_recommendations_helper: Prøv at tilføje et par favoritter mere (jo flere jo bedre) og kom tilbage for at se, om det lykkedes.
+      no_recommendations_helper: Prøv at tilføje flere favoritter (jo flere jo bedre) og kom tilbage for at se, om det lykkedes.
       no_recommendations_helper_2: Prøv at bedømme nogle flere film og TV-serier (jo flere, jo bedre), og giv os så et par timer til at se, om det lykkedes. Disse anbefalinger vil blive opdateret, efterhånden som du ser og bedømmer mere indhold.
       page_title: Anbefalinger
     sort_options:
@@ -769,7 +769,7 @@ da-DK:
         message: "<p>Du har nægtet adgang til <strong>%{application_name}</strong>. Hvis dette var en fejl, eller hvis du gerne vil genstarte godkendelsesprocessen, skal du bare gå tilbage til applikationen og anmode om tilladelse igen.</p>"
         name: Autentificering nægtet
       invalid_request_token:
-        message: Den adgangstoken du har indsendt er ugyldig. Prøv at oprette en ny og sørg for at du har kopieret den korrekt. Hvis du fortsat har problemer, skal du kontakte udvikleren af den app, du bruger.
+        message: Den token du har indsendt er ugyldig. Det skyldes ofte, at den er udløbet. Prøv at oprette en ny og sørg for at du har kopieret den korrekt. Hvis du fortsat har problemer, kan du kontakte udvikleren af den app, du bruger.
         name: Ugyldig anmodningstoken
   attributes:
     biography: Biografi
@@ -903,7 +903,7 @@ da-DK:
         '7':
           meaning: Forbeholdt 18 år og derover. Film med denne bedømmelse har pornografisk indhold. Film klassificeret som X18+ er forbudt at sælge og lejet i alle australske stater og er kun lovlig tilgængelige i Australian Capital Territory og Northern Territory. Men importering af X18+ materiale fra de to områder til enhver anden australsk stat er ulovligt. Dette indhold har eksplicit seksuel påvirkning.
         '8':
-          meaning: Nægtet Klassifikation. Forbudt at sælge eller hyre i Australien; gælder også generelt importering (hvis anset for mystisk af toldmyndighederne). Tilgang af materialet via. internettet er ikke håndhævet og forsøg på at juridisk censurering er set som kontroversielt. Film med NK klassifikation har indhold, der går ud over retningslinjerne. Dette indhold har meget høj indvirkning.
+          meaning: Nægtet Klassifikation. Forbudt at sælge eller hyre i Australien; gælder også generelt importering (hvis anset for mystisk af toldmyndighederne). Tilgang af materialet via. internettet er ikke håndhævet og forsøg på at juridisk censurering er blevet set som kontroversielt. Film med NK klassifikation har indhold, der går ud over retningslinjerne. Dette indhold har meget høj påvirkning.
       BG:
         '1':
           meaning: Anbefalet til børn.
@@ -1610,7 +1610,7 @@ da-DK:
     search_all: 'Søg: Alt'
     search_character_note: 'Søg efter karakteren eller titlen, du gerne vil tilføje. Du kan lave flere søgninger for at finde alt det, du gerne vil tilføje.'
     search_characters_you_want_to_see: 'Søg efter karaktererne eller titlerne, du gerne vil tilføje. Du kan lave flere søgninger for at finde alt det, du gerne vil tilføje.'
-    search_error_info: ''
+    search_error_info: 'Ret i din søgning eller tjek, at titlen, hvor karakteren optræder, faktisk findes i databasen og har korrekte data om medvirkende og crew-medlemmer.'
     see_batman_appearance: ''
     select_backdrop: ''
     select_cast_credit: ''
@@ -1738,6 +1738,11 @@ da-DK:
       tv_bible: TV Bibel
     welcome_1: Velkommen til
     welcome_2: Bidrags-bibelen
+    ask:
+      example_3: Hvilke kilder om medvirkende og crew-medlemmer er troværdige?
+      section_examples:
+        crew_1: Hvilke nøgle-crew-jobs mangler?
+        crew_2: Hvordan krediterer jeg en co-instruktør?
   contribution_type:
     character_appearance: ''
     movie: ''
@@ -1874,7 +1879,7 @@ da-DK:
     Camera: Kamera
     Costume & Make-Up: Kostume & sminke
     Creator: Skaber
-    Crew: Medarbejdere
+    Crew: Crew
     Directing: Instruering
     Editing: Redigering
     Lighting: Lys
@@ -2088,6 +2093,19 @@ da-DK:
       no_subscribers: Ingen abonnenter
       users_in_discussion: Brugere i denne diskussion
     your_account: Din konto
+    content_issues:
+      actions:
+        request_info: Efterspørg mere information
+      errors:
+        question: Skriv hvad mere, du har brug for at vide.
+      notices:
+        needs_info: Venter på mere information.
+      stats:
+        change:
+          up: '%{count} flere end i sidste uge'
+      quick:
+        fields:
+          genres: Genrer
   dmca_takedown:
     form:
       about_self:
@@ -2324,7 +2342,7 @@ da-DK:
       duplicate_regular_season_member: Denne person er allerede tilføjet som tilbagevendende medvirkende for sæsonen.
       duplicate_season: Denne sæson eksisterer allerede.
       duplicate_season_episode_cast_member: ''
-      duplicate_season_episode_crew_member: ''
+      duplicate_season_episode_crew_member: 'Denne person er allerede krediteren som %{job_name} i et af denne sæsons afsnit. Crew-krediteringer skal enten tilføjes til en sæson eller et afsnit -- ikke begge dele.'
       missing_credit: ''
       missing_person: ''
     wrong_count: ''
@@ -2453,8 +2471,8 @@ da-DK:
     one: ''
     other: ''
   item_count_more:
-    one: "%{count} mere..."
-    other: "%{count} mere..."
+    one: '%{count} flere...'
+    other: '%{count} flere...'
   jobs:
     '"A" Camera Operator': ''
     '"B" Camera Operator': ''
@@ -2557,7 +2575,7 @@ da-DK:
     Apprentice Sound Editor: ''
     Archival Footage Coordinator: ''
     Archival Footage Research: ''
-    Armorer: ''
+    Armorer: 'Våbenhåndterer'
     Armory Coordinator: ''
     Art Department Assistant: ''
     Art Department Coordinator: ''
@@ -3278,7 +3296,7 @@ da-DK:
     Supervising ADR Editor: ''
     Supervising Animation Director: ''
     Supervising Animator: ''
-    Supervising Armorer: ''
+    Supervising Armorer: 'Superviserende våbenhåndterer'
     Supervising Art Director: ''
     Supervising Carpenter: ''
     Supervising Dialogue Editor: ''
@@ -3719,17 +3737,17 @@ da-DK:
           air_date: ''
           backdrop: ''
           biography: ''
-          cast_min_4: ''
+          cast_min_4: 'Medvirkende (fire eller flere)'
           created_by: ''
           credits: ''
-          crew_min_2: ''
+          crew_min_2: 'Crew (to eller flere krediteringer)'
           director: ''
-          episode: ''
-          genres: ''
+          episode: 'Afsnit (et eller flere)'
+          genres: 'Genrer'
           guest_stars_min_2: 'Gæstestjerner (to eller flere)'
           name: ''
           overview: ''
-          parts: ''
+          parts: 'Dele (en eller flere)'
           poster: ''
           profile: ''
           regular_cast_min_4: 'Tilbagevendende medvirkende (fire eller flere)'
@@ -3751,8 +3769,8 @@ da-DK:
         '8': Pump det! Vi er så tæt på nu.
         '9': Næsten...
     crew_credits:
-      crew_credits: ''
-      select: ''
+      crew_credits: 'Crew-krediteringer'
+      select: 'Vælg crew-krediteringer...'
     edit:
       alternative_title:
         lock_existing: ''
@@ -3765,7 +3783,7 @@ da-DK:
       lock_all_fields: Lås alle felter
       lock_all_images: Lås alle billeder
       lock_existing_cast: Lås eksisterende medvirkende
-      lock_existing_crew: ''
+      lock_existing_crew: 'Lås eksisterende crew'
       logos: Logoer
       page_title: Redigér %{name}
       placeholders:
@@ -3819,8 +3837,8 @@ da-DK:
       visit_twitter: Besøg X (Twitter)
       visit_youtube: 'Besøg YouTube'
     genre:
-      movie_page_title: "%{name} Film"
-      tv_page_title: "%{name} TV-serier"
+      movie_page_title: "Film i genren \"%{name}\""
+      tv_page_title: "TV-serier i genren \"%{name}\""
     images:
       format: Format
       no_backdrop_stills: ''
@@ -3853,7 +3871,7 @@ da-DK:
         confirm_video: ''
         crew:
           job_required: Et job er påkrævet.
-          no_records: 'Der er ikke blevet tilføjet nogen crew.'
+          no_records: 'Der er ikke blevet tilføjet nogen crew-medlemmer.'
           person_required: En person er påkrævet.
         genres:
           add_genre: Tilføj genre
@@ -3881,7 +3899,7 @@ da-DK:
         Planned: Planlagt
         Post Production: ''
         Released: Udgivet
-        Rumored: Rygtedes
+        Rumored: Rygtet
     network:
       edit:
         alternative_names: Alternative navne
@@ -3957,7 +3975,7 @@ da-DK:
       alternative_titles: Alternative titler
       back_to_series: ''
       backdrops: Kulisser
-      cast_crew: ''
+      cast_crew: 'Medvirkende og crew-medlemmer'
       changes: Rettelser
       characters: ''
       episodes: ''
@@ -4028,6 +4046,8 @@ da-DK:
         screened_as_part_of_season: Ja, som del af en sæson
         screened_confirm: ''
         screened_label: 'Er dette afsnit blevet vist i en biograf?'
+        special_types:
+          behind_the_scenes: Behind-the-scenes
       episode_label:
         finale: ''
         mid_season: ''
@@ -4036,6 +4056,8 @@ da-DK:
         episode: '%{episode_name} (%{season_number}x%{episode_number})'
         next_episode: Næste Episode
         previous_episode: Tidligere episode
+      special_type:
+        behind_the_scenes: Behind-the-scenes
     tv_season:
       edit:
         create_episode: Opret afsnit
@@ -4045,12 +4067,14 @@ da-DK:
         screened_confirm: ''
         screened_label: 'Er denne sæson blevet vist i en biograf?'
       season_cast: Sæson medvirkende
-      season_crew: Sæson besætning
+      season_crew: Sæsonens crew
       season_selector:
         current_season: Nuværende sæson
         last_season: Sidste sæson
         next_season: Næste sæson
         previous_season: Tidligere sæson
+      special_sections:
+        behind_the_scenes: Behind-the-scenes
     tv_show:
       create_season: Opret sæson
       edit:
@@ -4087,7 +4111,7 @@ da-DK:
             '2': ''
             '3': DVD
             '4': Digital
-            '5': ''
+            '5': 'Fortællebue'
             '6': Produktion
             '7': TV
           default_order_help: Som udgangspunkt vist på seriens side og sæsonens side, hvor de oprindelige sæsoner kun er et klik væk. Kun moderatorer kan ændre eller fjerne dens episoder og episodegrupper.
@@ -4120,33 +4144,34 @@ da-DK:
             other: "%{count} Grupper"
         original_air_date: ''
         aired_order: Oprindelige sæsoner
+        more_groups: +%{count} flere
       networks:
         one: Netværk
         other: Netværk
-      primary_characters: ''
-      series_cast: ''
-      series_crew: ''
+      primary_characters: 'Primære karakterer'
+      series_cast: 'Seriens medvirkende'
+      series_crew: 'Seriens crew'
       statuses:
         Canceled: Annulleret
         Ended: Ophørt
         In Production: I produktion
-        Pilot: ''
+        Pilot: 'Pilot'
         Planned: Planlagt
-        Returning Series: ''
+        Returning Series: 'Tilbagevendende serie'
       types:
         Documentary: Dokumentar
-        Miniseries: ''
-        News: Nyheder
-        Reality: ''
-        Scripted: ''
-        Talk Show: ''
+        Miniseries: 'Miniserie'
+        News: Nyheder og aktualitet
+        Reality: 'Reality'
+        Scripted: 'Scriptet/fiktion'
+        Talk Show: 'Talkshow'
         Video: Video
       user_characters: ''
     video:
       audio_language: Lydsprog
       channel: Kanal
       duration: Varighed
-      play_behind_the_scenes: Afspil bag scenerne
+      play_behind_the_scenes: Afspil behind-the-scenes
       play_blooper: Afspil blooper
       play_clip: Afspil klip
       play_featurette: 'Afspil featurette'
@@ -4155,15 +4180,16 @@ da-DK:
       play_teaser: Afspil teaser
       play_trailer: Afspil trailer
       published: Udgivet
-      published_at: 'Dato for offentliggørelse'
+      published_at: 'Dato for udgivelse'
       restricted_regions: Begrænsede regioner
       tags: 'Nøgleord'
+      view_all: Vis alle
     wizard:
-      award_details: ''
-      getting_started: ''
-      intro_1: ''
-      intro_2: ''
-      verify: ''
+      award_details: 'Detaljer om pris'
+      getting_started: 'Kom i gang'
+      intro_1: 'Det er nemt og enkelt at tilføje en/et %{media_type} på TMDB. Hvis du har spørgsmål om vores redigeringsprogram kan du slå op i vores <a href="%{bible_href}">bidragsbibel</a> eller søge i vores <a href="%{talk_href}">hjælpefora</a>.'
+      intro_2: 'Denne formular vil hjælpe dig gennem oprettelsesprocessen. Klik næste for at begynde.'
+      verify: 'Gennemse og gem'
     more_like_this:
       if_you_liked_this: 'Hvis du kunne lide <em>%{name}</em>, kan du måske også lide...'
       or_something_more: 'Eller måske noget en anelse mere...'
@@ -4194,7 +4220,7 @@ da-DK:
         '10766': 'skandaløs'
         '10767': 'oprigtig og ærlig'
         '10768': 'politisk antændt'
-        '10770': 'lavet-til-TV'
+        '10770': 'skabt-til-TV'
   message_templates:
     help_translate:
       message: 'Hej, tak for at bruge TMDB!
@@ -4504,6 +4530,40 @@ da-DK:
         unaired:
           one: '%{count} endnu ikke udsendt afsnit'
           other: '%{count} endnu ikke udsendte afsnit'
+        behind_the_scenes:
+          one: '%{count} behind-the-scenes element'
+          other: '%{count} behind-the-scenes elementer'
+        bloopers:
+          one: '%{count} fraklipselement'
+          other: '%{count} fraklipselementer'
+        deleted_scenes:
+          one: '%{count} gruppe af fraklippede scener'
+          other: '%{count} grupper af fraklippede scener'
+        live_event:
+          one: '%{count} begivenhed'
+          other: '%{count} begivenheder'
+        other:
+          one: '%{count} anden ekstramateriale'
+          other: '%{count} andre ekstramaterialer'
+        promo:
+          one: '%{count} forfilm eller trailer'
+          other: '%{count} forfilm eller trailers'
+        untagged:
+          one: '%{count} anden special'
+          other: '%{count} andre specials'
+        interview:
+          one: '%{count} interview'
+          other: '%{count} interviews'
+        movie:
+          one: '%{count} film'
+          other: '%{count} film'
+        recap:
+          one: '%{count} sammenklip'
+          other: '%{count} sammenklip'
+        short:
+          one: '%{count} kortfilm'
+          other: '%{count} kortfilm'
+      more: '%{count} flere'
   settings:
     account:
       account_settings: Bruger indstillinger
@@ -4764,7 +4824,7 @@ da-DK:
   upload_poster: Upload en plakat
   upload_profile: Upload Profil
   upload_title_logo: ''
-  used_by_developers: ''
+  used_by_developers: 'TMDB er anvendt af flere en 400.000 udviklere.<br>Tjek deres arbejde ud nedenfor.'
   vibes:
     done: ''
     login: ''
@@ -4825,16 +4885,16 @@ da-DK:
     popular: Populær
     refresh_from_youtube: ''
     types:
-      Behind the Scenes: Bag scenerne
+      Behind the Scenes: Behind-the-scenes
       Blooper: Blooper
       Bloopers: Bloopere
       Clip: Klip
-      Clips: Klips
+      Clips: Klip
       Featurette: Featurette
       Featurettes: Featuretter
-      Opening Credits: ''
-      Recap: Opsummering
-      Recaps: Opsummeringer
+      Opening Credits: 'Åbningssekvens'
+      Recap: Sammenklip
+      Recaps: Sammenklip
       Teaser: Teaser
       Teasers: Teasere
       Trailer: Trailer
