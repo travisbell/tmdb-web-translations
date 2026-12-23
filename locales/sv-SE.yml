@@ -93,7 +93,7 @@ sv-SE:
   Cast: Skådespelare
   Categories: Kategorier
   Change?: Ändra?
-  Character: Roll
+  Character: Karaktär
   Characters: Karaktärer
   Choose: Välj...
   City: Stad
@@ -392,7 +392,7 @@ sv-SE:
   Search for a movie or TV show: Sök efter en film eller tv-serie
   Search for a movie, TV show, person: Sök efter en film, tv-serie, person...
   Season: Säsong
-  Season Number: Säsongs Nummer
+  Season Number: Säsongsnummer
   Season Overview: Säsongs Översikt
   Season Regulars: Säsongens återkommande skådespelare
   Season Specials: 'Säsong specialer'
@@ -1769,6 +1769,67 @@ sv-SE:
       thinking: Läser Bibeln…
       copy: Kopiera
       title: Fråga bidragsbibeln
+      deletion_message: 'Borttagningsmeddelande: %{name} (%{date})'
+      check_section: Kontrollera denna del
+      check_section_prompt: 'Kontrollera den här delen av posten mot bibeln: läs vad den har (dess %{section}) och säg vad som saknas, vad som ser fel ut och vad som inte är tillåtet enligt bibeln, samt vilken regel som bryts. Om allt ser rätt ut, säg det.'
+      choose: Jag menar %{name}
+      entries: Tittat på
+      example_access: Varför kan jag inte redigera eller lägga till något här?
+      intro_entries: Fråga om vad TMDB stöder och hur man lägger till eller redigerar något, eller om en specifik film, serie eller person. Svaren kommer från Bidragsbibeln samt från själva posten, och innehåller länkar till källorna de baseras på.
+      intro_panel: Fråga om den här sidan, eller något annat som rör att lägga till och redigera på TMDB. Svaren hämtas från Bidragsbibeln och länkar till det de baseras på.
+      open_page: Öppna frågesidan
+      section_examples:
+        alternative_names_1: Vilka alternativa namn hör hemma här?
+        alternative_names_2: Borde ett artistnamn vara det primära namnet?
+        alternative_titles_1: Finns det redan en japansk titel för den här?
+        alternative_titles_2: Vilken typ bör en arbetstitel ha?
+        backdrops_1: Varför är inte min bakgrund den huvudsakliga?
+        backdrops_2: Kan en bakgrund ha text på sig?
+        cast_1: Finns det någon i den här rollistan som står med två gånger?
+        cast_2: Hur anger jag en roll som saknar kreditering?
+        content_ratings_1: Vilka innehållsklassificeringar saknas här?
+        content_ratings_2: Vilka åldersgränser kan jag använda för Brasilien?
+        crew_1: Vilka nyckelroller i produktionsteamet saknas här?
+        crew_2: Hur krediterar jag en medregissör?
+        episode_groups_1: När borde den här serien ha en avsnittsgrupp?
+        episode_groups_2: Vilken typ av avsnittsgrupp passar en DVD-ordning?
+        external_ids_1: Vilka externa ID:n saknar den här?
+        external_ids_2: Används detta IMDb-ID av en annan post?
+        genres_1: Stämmer dessa genrer överens med Bibelns regler?
+        genres_2: Hur många genrer borde den här ha?
+        keywords_1: Strider något av dessa nyckelord mot reglerna?
+        keywords_2: Vilka nyckelord bör jag undvika?
+        logos_1: Har den här en logotyp än?
+        logos_2: Vilket format bör en logotyp vara i?
+        parts_1: Vilka filmer hör hemma i den här samlingen?
+        parts_2: Kan en nyinspelning ingå i den här samlingen?
+        posters_1: Varför är inte min affisch den huvudsakliga?
+        posters_2: Vilken storlek bör en affisch ha?
+        primary_facts_1: Vad saknas i den här sidans innehållspoäng?
+        primary_facts_2: Vilken speltid ska jag använda när versionerna skiljer sig åt?
+        production_information_1: Vilka produktionsbolag hör hemma här?
+        production_information_2: Vad räknas som ett produktionsland?
+        profiles_1: Varför är inte mitt foto huvudfotot?
+        profiles_2: Vilka foton kan användas till en profil?
+        regular_cast_1: Vem räknas som en återkommande skådespelare här?
+        regular_cast_2: Bör gästskådespelare läggas till här?
+        release_information_1: Vilka typer av amerikanska utgåvor saknas här?
+        release_information_2: Vilka certifieringar kan jag använda för Sydkorea?
+        seasons_1: Hur lägger jag till ett avsnitt som saknas?
+        seasons_2: Varför kan jag inte ändra den här säsongens avsnittsnummer?
+        taglines_1: Vilka språk har en slogan för detta?
+        taglines_2: Kan en slogan komma från en trailer?
+        videos_1: Vilka videotyper kan jag lägga till här?
+        videos_2: Kan jag lägga till en fan-gjord trailer?
+      this_page: Denna sida
+      tool_edit_access: Kontrollerar vad du kan redigera…
+      tool_entry_changes: Kontrollerar postens ändringar…
+      tool_entry_discussions: Läser dess diskussioner…
+      tool_entry_images: Kontrollerar bilderna…
+      tool_entry_section: Läser den delen av posten…
+      tool_find_entry: Letar efter ”%{query}”…
+      tool_get_entry: Kontrollerar posten…
+      tool_reference_list: Kontrollerar tillåtna värden…
   contribution_type:
     character_appearance: 'Karaktärens utseende'
     movie: Film
@@ -2174,6 +2235,9 @@ sv-SE:
         duplicate_of: Dubblett av
         edit: Redigera
         episode: Säsong %{season}, Avsnitt %{episode}
+        reports:
+          one: '%{formatted} rapport'
+          other: '%{formatted} rapporter'
       errors:
         action: Okänd åtgärd.
         change_url: Länk till ändringen på TMDB, eller utelämna den.
@@ -2182,6 +2246,7 @@ sv-SE:
         not_marked_fixed: Ingen har markerat det som åtgärdat.
         question: Säg vad mer du behöver veta.
         resolution: Välj varför det är stängt.
+        no_rights_claim: Anmälaren gör inte anspråk på att inneha rättigheterna.
       filters:
         reported:
           label: Rapporterad
@@ -2196,6 +2261,8 @@ sv-SE:
         all_types: Alla typer
         forum_posts: Foruminlägg
         other_items: Övrigt
+        reporter: Anmälare
+        rights_holder: Från rättighetsinnehavare
       summary:
         oldest_first: Beta av kön, äldst först
         open: Öppna
@@ -2203,6 +2270,8 @@ sv-SE:
         all_newest: Se alla, nyast först
         newest: Nyaste rapporterna
         none: Det finns inga öppna rapporter.
+        stats: Statistik
+        rights_holder: Från rättighetsinnehavarna
       items:
         oldest: Äldsta rapporten
         reports:
@@ -2220,12 +2289,14 @@ sv-SE:
       views:
         items: Per objekt
         list: Lista
+        stats: Statistik
       actions:
         confirm_fix: Bekräfta åtgärd
         dispute_fix: Ännu inte åtgärdat
         propose_fix: Markera som åtgärdad
         request_info: Begär mer information
         resolve: Stäng rapport
+        remove_rights_claim: Inte rättighetsinnehavaren
       fields:
         change_link: ändringen
         change_url: Länk till ändringen (valfritt)
@@ -2245,6 +2316,7 @@ sv-SE:
         propose_fix: Rapporteraren, eller en moderator, bekräftar åtgärden. Om ingen svarar inom %{days} dagar stängs ärendet som åtgärdat.
         request_info: Rapportören aviseras, och det återgår till redigerarna när de svarar.
         resolve: Dess rapportör får en avisering om varför den stängdes.
+        remove_rights_claim: Tar bort dess märke som rättighetsinnehavare. Anmälaren meddelas; ange anledningen, om du kan.
       sorts:
         active: Nyligen aktiv
         newest: Nyast först
@@ -2252,6 +2324,150 @@ sv-SE:
       states:
         fix_proposed: Väntar på bekräftelse
         needs_info: Behöver information
+      quick:
+        actions:
+          delete_duplicate: Ta bort dubblett
+          delete_images: Ta bort bilder
+          lock_fields: Lås fält
+          merge_duplicate: Sammanfoga dubblett
+        all_episodes: Alla avsnitt
+        all_kinds: Alla typer
+        browse_episode: Avsnitt
+        browse_kind: Typ
+        browse_part: Visa
+        changed: Ändrad %{date} av %{username}
+        chosen:
+          one: '%{count} bild vald'
+          other: '%{count} bilder valda'
+        close: Stäng rapporten som åtgärdad
+        delete_this: Ta bort den här
+        dialogs:
+          delete_duplicate: Välj den som ska tas bort. Dess skapare får veta att den var en dubblett av den andra.
+          delete_images: De som rapporten eller dess svar länkar till, eller någon av postens, efter säsong, avsnitt eller typ. Var och en tas bort från posten den ligger på och registreras i dess ändringslogg.
+          lock_fields: Endast moderatorer kan ändra ett låst fält. De som har ändrats under de senaste 90 dagarna visas först.
+          merge_duplicate: Välj den som ska sammanfogas och tas bort. Dess titlar flyttas till den andra.
+        done:
+          delete_duplicate: Borttagen %{deleted} som en dubblett av %{kept}.
+          delete_images:
+            one: Tog bort bilden %{names}.
+            other: 'Tog bort %{count} bilder: %{names}.'
+          lock_fields: Låste %{names} till moderatorer.
+          merge_duplicate: Sammanfogade %{merged} med %{kept}.
+        episode: S%{season} A%{episode}
+        errors:
+          action: Detta kan inte göras med den här rapporten.
+          closed: Innehållsärendet är avslutat.
+          failed: Det gick inte att göra.
+          fields: Välj vilka fält som ska låsas.
+          images: Välj bilderna som ska tas bort.
+          other_entry: Länk till posten den är en dubblett av.
+          other_entry_unknown: Det där är inte en länk till en annan post av samma typ.
+          same_entry: Det där är posten som rapporterades. Länka till den som den är en dubblett av.
+        fields:
+          adult_status: Vuxen
+          biography: Biografi
+          birthday: Födelsedag
+          created_by: Skapad av
+          deathday: Dödsdag
+          episode_run_time: Speltid
+          gender: Kön
+          genres: Genrer
+          homepage: Hemsida
+          keywords: Nyckelord
+          known_for_department: Känd för
+          languages: Språk
+          name: Namn
+          network: Tv-bolag
+          origin_country: Ursprungsland
+          original_name: Originalnamn
+          overview: Översikt
+          place_of_birth: Födelseort
+          production_companies: Produktionsbolag
+          production_countries: Produktionsländer
+          revenue: Intäkter
+          runtime: Speltid
+          spoken_languages: Talade språk
+          status: Status
+          title: Originaltitel
+          translated_title: Titel
+          type: Typ
+          budget: Budget
+        image_kinds:
+          backdrop: Bakgrund
+          logo: Logotyp
+          poster: Affisch
+          profile: Profil
+          still: Stillbild
+          title_logo: Logotyp
+        kind_filters:
+          backdrop: Bakgrunder
+          logo: Logotyper
+          poster: Affischer
+        label: Snabbåtgärd
+        linked: Länkad i rapporten
+        linked_reply: Länkat i %{username}s svar, %{date}
+        locked: Låst
+        media_search: Öppna i mediasök
+        merge_this: Sammanfoga bort den här
+        message: Lägg till i svaret (valfritt)
+        moderator_note: Ett meddelande till skaparen (valfritt)
+        no_images: Det finns inga bilder här.
+        other_entry: Posten den är en dubblett av (länk eller TMDB-ID)
+        reported: Rapporterad
+        season: Säsong %{number}
+        season_own: Säsongens egna
+        truncated: Visar %{shown} av %{total}. Begränsa dem efter säsong, avsnitt eller typ.
+        votes:
+          one: '%{count} röst'
+          other: '%{count} röster'
+      reporter:
+        closed: Stängd
+        everyone: Visa allas rapporter
+        fixed_share: '%{percent} av dessa avslutades med en orsak'
+        open: Öppen
+        reports: Rapporter
+        unknown: Ingen heter %{username}.
+      rights_holder:
+        badge: Rättighetsinnehavare
+        title: Dess anmälare säger att de innehar rättigheterna, eller företräder den som gör det.
+      stats:
+        ages: Hur länge de öppna rapporterna har väntat
+        ages_list:
+          1y: 90 dagar till ett år
+          30d: Under 30 dagar
+          90d: 30 till 90 dagar
+          older: Över ett år
+        change:
+          down: '%{count} färre än förra veckan'
+          same: Lika många som förra veckan
+          up: '%{count} fler än förra veckan'
+        closed: Stängd
+        closed_share: '%{percent} stängda'
+        closed_week: Stängda denna vecka
+        leaders: Topplista
+        no_reason: Stängd utan anledning
+        nobody: Ingen än.
+        none_closed: Inga avslutade ännu.
+        open: Öppen
+        open_at_end: Öppna i slutet av veckan
+        periods:
+          30d: Senaste 30 dagarna
+          all: Genom tiderna
+        reported: Rapporterade
+        reported_week: Rapporterade denna vecka
+        reporters: Topprapportörer
+        reports:
+          one: '%{formatted} rapport'
+          other: '%{formatted} rapporter'
+        reports_fixed: '%{count} rapporter · %{fixed} åtgärdade'
+        resolutions: Avslutade under de senaste 30 dagarna
+        resolved: '%{count} lösta'
+        resolvers: Flest lösta ärenden
+        resolvers_note: En åtgärd räknas för den som markerade den som åtgärdad; allt annat för den som stängde den.
+        stale: och %{count} stängda som inaktuella
+        total: Alla rapporter
+        undated: Rapporter behöll uppgifter om när de stängdes först från vecka %{date}, så veckorna före det visar endast vad som rapporterades.
+        weeks: De senaste %{count} veckorna
   dmca_takedown:
     form:
       about_self:
@@ -4232,13 +4448,31 @@ sv-SE:
           other: Övrigt
           recap: Sammandrag
           short: Kortfilm eller webbisod
-        special_type_label: Speciell typ
+        special_type_label: Specialtyp
         canon_status_label: Kanon
         canon_statuses:
           canon: Kanon
           filler: Utfyllnad
           mixed: Blandad kanon/utfyllnad
           recap: Sammandrag
+        parts:
+          add: Lägg till del
+          in_episode_group: Del %{part_number} ingår i avsnittsgruppen "%{name}", så den kan inte tas bort förrän den har tagits ut ur gruppen.
+          intro: Dela upp ett avsnitt som sändes som ett, men som består av separata berättelser eller segment, till exempel ett halvtimmeslångt avsnitt med två 11-minuterssegment. Varje del har sin egen speltid och kan ha sitt eget namn och översikt.
+          locked: 'Delarna är låsta: deras namn och översikter kan ändras, men inga delar kan läggas till, tas bort eller flyttas, och deras speltider kan inte ändras.'
+          locked_error: Delarna är låsta, så de kan inte läggas till, tas bort eller ändras i ordning, och deras speltider kan inte ändras.
+          name_label: Namn (%{language})
+          nav: Delar
+          none: Det här avsnittet är inte uppdelat i delar.
+          overview_label: Översikt (%{language})
+          overview_placeholder: Avsnittets översikt
+          remove: Ta bort del
+          reorder: 'Flytta del %{part_number}: dra den, eller tryck på ↑ eller ↓'
+          runtime_label: Speltid (minuter)
+          split: Dela upp i delar
+          unsplit: Ta bort alla delar
+          unsplit_confirm: Delarna, samt deras namn och översikter på alla språk, kommer att tas bort när du sparar. Vill du fortsätta?
+          use_suggested_name: Använd föreslaget namn
       episode_label:
         finale: 'Säsongsfinal'
         mid_season: 'Halvsäsongsfinal'
@@ -4264,6 +4498,12 @@ sv-SE:
         recap: Sammandrag
         filler: Utfyllnad
         mixed: Blandad kanon
+      parts:
+        count:
+          one: '%{count} del'
+          other: '%{count} delar'
+        heading: Delar
+        part_label: Del %{part_number}
     tv_season:
       edit:
         create_episode: Skapa avsnitt
@@ -4327,6 +4567,9 @@ sv-SE:
             no_matches: Inga avsnitt matchar detta namn.
             none_available: Varje avsnitt finns redan i den här avsnittsgruppen.
             separate_from_previous: Separat från föregående
+            in_other_group: I %{group}
+            show_elsewhere: Visa de som finns i andra grupper (%{count})
+            split_into_parts: Dela upp i dess delar
           grid:
             episodes: Avsnitt
             groups: Grupper
@@ -4443,6 +4686,7 @@ sv-SE:
       published_at: Publicerad vid
       restricted_regions: Regionbegränsning
       tags: Taggar
+      view_all: Visa alla
     wizard:
       award_details: 'Utmärkelsedetaljer'
       getting_started: 'Komma igång'
@@ -4617,7 +4861,7 @@ sv-SE:
     refresh: Uppdatera
     unread_notifications: Olästa aviseringar
     view: Visa
-    view_all: Se alla
+    view_all: Visa alla
   number:
     currency:
       format:
@@ -4723,6 +4967,7 @@ sv-SE:
       flatrate: Titta på %{name} hos %{provider_name}
       free: Titta på %{name} hos %{provider_name}
       rent: Hyr %{name} från %{provider_name}
+    where_to_watch: Var man kan streama
   pagination:
     currently_on: Nuvarande på sida %{current_page} av %{total_pages}
     last_page: Sista sidan
@@ -4759,6 +5004,15 @@ sv-SE:
       language: Välj vilket språk det gäller.
       type: Välj typ av problem.
     private_note: Endast du och moderatorerna kommer att se denna rapport.
+    rights_holder:
+      company: Jag representerar det här företaget
+      confirm: Bekräfta att du gör denna anmälan i egenskap av rättighetsinnehavare, eller för dennes räkning. En moderator kan be dig att styrka detta, och att lämna falska uppgifter kan leda till att ditt konto begränsas.
+      confirm_button: Jag är rättighetsinnehavaren
+      confirm_title: Är du rättighetsinnehavaren?
+      network: Jag företräder detta tv-bolag
+      person: Jag är den här personen, eller företräder denne
+      private: 'Din rapport kommer att vara privat: endast du och moderatorerna kan se den, såvida du inte gör den offentlig.'
+      title: Jag innehar rättigheterna till denna titel, eller företräder den som gör det
   reset_password_text: Ange ditt användarnamn nedan för att starta återställningen av lösenordet.
   sample:
   search:
@@ -5132,6 +5386,7 @@ sv-SE:
         '70': 'Ganska bra'
         '80': 'Riktigt bra'
         '90': 'Mästerverk'
+      pick: Sätt ett betyg
     tone:
       label: 'Ton'
       no_results: 'Ton existerar inte.'
@@ -5180,6 +5435,7 @@ sv-SE:
     visit_vimeo_channel: Besök Vimeo kanal
     visit_youtube_channel: Besök YouTube kanal
     youtube_channel: YouTube kanal
+    search_youtube: Sök på YouTube
   view all: visa alla
   will_paginate:
     next_label: Nästa→
@@ -5210,3 +5466,4 @@ sv-SE:
     of_board: av %{count}
     page_description: Hur %{name}s popularitet på TMDB har förändrats, dag för dag.
     peak_rank: Högsta rank
+  Close: Stäng
