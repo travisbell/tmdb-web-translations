@@ -2258,6 +2258,10 @@ ca-ES:
           one: Informe %{formatted}
           many: Informes %{formatted}
           other: Informes %{formatted}
+        other_open_reports:
+          one: '%{formatted} altre informe obert'
+          many: '%{formatted} altres informes oberts'
+          other: '%{formatted} altres informes oberts'
       filters:
         all_statuses: Tots els estats
         all_types: Tots els tipus
@@ -5541,3 +5545,6 @@ ca-ES:
     unranked: Sense classificació
   episode_part_name: '%{name} (Part %{part_number})'
   Close: Tanca
+  list_invite:
+    description: Us han convidat a col·laborar a «%{list_name}». Inicieu sessió o registreu-vos per a obtenir un compte gratuït a TMDB i acceptar la invitació.
+    title: '%{name} desitja compartir-vos una llista.'
