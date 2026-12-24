@@ -295,7 +295,7 @@ ru-RU:
   'No': Нет
   No Language: 'Язык не указан'
   None: Ничего
-  Notes: Примечание
+  Notes: Примечания
   Notifications: Уведомления
   Now Playing Movies: Сейчас смотрят фильмы
   Number: 'Количество'
@@ -1557,8 +1557,8 @@ ru-RU:
     log_tv_movies_watch: 'Отмечайте сериалы и фильмы, которые вы просмотрели'
     master_group_limit_error: 'Извините, вы достигли лимита поддерживаемых групп.'
     media: 'Медиа'
-    media_association: ''
-    media_character_id: ''
+    media_association: 'Этот медиафайл связан с записью изображения из выбранной группы. Если продолжить, связи с персонами у связанного изображения тоже изменятся.'
+    media_character_id: 'ID персонажа медиа'
     media_type: 'Тип медиа'
     media_types:
       character: 'Персонаж'
@@ -1567,7 +1567,7 @@ ru-RU:
       tv_show: 'Сериалы'
     movie_titles: 'Названия фильмов'
     name: 'Имя'
-    navigate_to_dashboard: ''
+    navigate_to_dashboard: 'Перейти на мою панель'
     navigate_to_master: 'Перейти к основной странице'
     need_help: 'Нужна помощь?'
     new_to_tmdb: 'Впервые на TMDb'
@@ -1578,7 +1578,7 @@ ru-RU:
     next_review_page: 'Далее: проверка страницы'
     no_appearance_text: 'Групп не найдено!'
     no_appearance_text_1: 'Появлений не найдено! Пожалуйста, <a href="/character/%{page_url}/edit/add_appearances?character_name=%{obj_name}">нажмите здесь</a>, чтобы добавить новые появления!'
-    no_appearance_text_2: ''
+    no_appearance_text_2: 'Группы не найдены. <a href="/character/%{page_url}/edit/">Нажмите здесь</a>, чтобы добавить новую группу.'
     no_backdrop_in_group: 'Новые фоновые изображения персонажей не добавлены ни в одну группу.'
     no_cast_credits: 'Актёрский состав не найден. Попробуйте другой фильм или сериал.'
     no_records_found: 'Записи не найдены. Попробуйте другой фильм или сериал.'
@@ -1593,8 +1593,8 @@ ru-RU:
     placeholder_synopsis: 'Введите краткое описание персонажа здесь'
     played_by: 'Исполнитель роли'
     please_select_a_person: 'Пожалуйста, выберите персону'
-    popularity_weight: ''
-    popularity_weight_multiplier: ''
+    popularity_weight: 'Вес популярности'
+    popularity_weight_multiplier: 'Коэффициент веса популярности'
     previous: 'Предыдущий'
     previous_nav_label: ''
     primary_character_name: ''
@@ -1608,7 +1608,7 @@ ru-RU:
     result: 'Результаты'
     results_info_text: ''
     results_selection_info: ''
-    resume_editing: ''
+    resume_editing: 'Продолжить'
     revenue: 'Доход'
     review_and_launch_title: ''
     review_label: ''
@@ -1634,7 +1634,7 @@ ru-RU:
     session_timeout: ''
     session_timeout_continue: ''
     star: 'Играл(а) в главных ролях'
-    submit: 'Подтвердить'
+    submit: 'Отправить'
     submit_and_preview: ''
     submit_confirmation: '<h3>Эй <strong>%{user}</strong>! Отличная работа!</h3> Вы уверены, что хотите подтвердить?'
     submitted: ''
@@ -4178,6 +4178,7 @@ ru-RU:
         behind_the_scenes: За кадром
         deleted_scenes: Удалённые сцены
         movie: Фильмы
+        recap: Краткие повторы
       special_filter:
         story: Сюжет
         all: Все
@@ -4642,6 +4643,18 @@ ru-RU:
           one: '%{count} фильм'
           few: '%{count} фильм'
           many: '%{count} фильмов'
+        other:
+          one: '%{count} другой дополнительный материал'
+          few: '%{count} других дополнительных материала'
+          many: '%{count} других дополнительных материалов'
+        promo:
+          one: '%{count} трейлер или промо'
+          few: '%{count} трейлера и промо'
+          many: '%{count} трейлеров и промо'
+        recap:
+          one: '%{count} краткий повтор'
+          few: '%{count} кратких повтора'
+          many: '%{count} кратких повторов'
   settings:
     account:
       account_settings: Параметры учётной записи
