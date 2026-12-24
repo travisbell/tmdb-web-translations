@@ -345,7 +345,7 @@ sv-SE:
   Privacy Policy: Sekretesspolicy
   Production Code: Produktionskod
   Production Companies: Produktionsbolag
-  Production Countries: Inspelningsländer
+  Production Countries: Produktionsländer
   Production Information: Produktionsinformation
   Public List?: Offentlig Lista?
   Public Report?: Offentlig rapport?
@@ -2106,7 +2106,7 @@ sv-SE:
         content_issues: Innehållsproblem
         general: Allmänt
         general_chat: Allmän chatt
-        moderator_talk: Moderator diskussioner
+        moderator_talk: Moderatordiskussioner
         support: Support
         website_support: Webbplatssupport
     category:
@@ -2238,6 +2238,9 @@ sv-SE:
         reports:
           one: '%{formatted} rapport'
           other: '%{formatted} rapporter'
+        other_open_reports:
+          one: '%{formatted} annan öppen rapport'
+          other: '%{formatted} andra öppna rapporter'
       errors:
         action: Okänd åtgärd.
         change_url: Länk till ändringen på TMDB, eller utelämna den.
@@ -2271,7 +2274,7 @@ sv-SE:
         newest: Nyaste rapporterna
         none: Det finns inga öppna rapporter.
         stats: Statistik
-        rights_holder: Från rättighetsinnehavarna
+        rights_holder: Från rättighetsinnehavare
       items:
         oldest: Äldsta rapporten
         reports:
@@ -4439,7 +4442,7 @@ sv-SE:
           promo: Trailer eller promo
           behind_the_scenes: Bakom kulisserna
           bloopers: Misslyckade tagningar
-          episode: Berättelseavsnitt (special, OVA)
+          episode: Specialavsnitt (Special, OVA)
           interview: Intervju
           movie: Film
           deleted_scenes: Bortklippta scener
@@ -4485,7 +4488,7 @@ sv-SE:
         behind_the_scenes: Bakom kulisserna
         bloopers: Misslyckade tagningar
         deleted_scenes: Bortklippta scener
-        episode: Berättelse
+        episode: Specialavsnitt
         interview: Intervju
         live_event: Liveevenemang
         movie: Film
@@ -4520,7 +4523,7 @@ sv-SE:
         next_season: Nästa säsong
         previous_season: Föregående säsong
       special_filter:
-        story: Berättelse
+        story: Specialavsnitt
         all: Alla
         extras: Extramaterial
         label: Visa specialer
@@ -4528,7 +4531,7 @@ sv-SE:
         behind_the_scenes: Bakom kulisserna
         bloopers: Misslyckade tagningar
         deleted_scenes: Bortklippta scener
-        episode: Berättelsespecialer
+        episode: Specialavsnitt
         interview: Intervjuer
         live_event: Liveevenemang och återträffar
         movie: Filmer
@@ -5057,8 +5060,8 @@ sv-SE:
           one: '%{count} samling av bortklippta scener'
           other: '%{count} samlingar av bortklippta scener'
         episode:
-          one: '%{count} storyspecial'
-          other: '%{count} storyspecialer'
+          one: '%{count} specialavsnitt'
+          other: '%{count} specialavsnitt'
         interview:
           one: '%{count} intervju'
           other: '%{count} intervjuer'
@@ -5467,3 +5470,10 @@ sv-SE:
     page_description: Hur %{name}s popularitet på TMDB har förändrats, dag för dag.
     peak_rank: Högsta rank
   Close: Stäng
+  list_invite:
+    accept: Acceptera
+    decline: Avböj
+    description: Du har blivit inbjuden att samarbeta på ”%{list_name}”. Logga in eller skapa ett kostnadsfritt TMDB-konto för att acceptera inbjudan.
+    notice_description: Medarbetare kan lägga till och ta bort objekt, ordna dem och skriva anteckningar.
+    notice_title: '%{name} bjöd in dig till att samarbeta med den här listan'
+    title: '%{name} vill dela en lista med dig'
