@@ -719,26 +719,26 @@ ja-JP:
       view_them: それらを表示します
     reviews:
       page_title:
-        page_owner: ''
-        public: ''
+        page_owner: '自分のレビュー'
+        public: '%{username}さんのレビュー'
   add_to_list: "%{media_title}をあなたのリストに追加"
   already_translated_in: "%{page_title}はすでに以下の言語に翻訳されています..."
   api_for_business:
     api_for_business: ''
     form:
       company_name:
-        label: ''
+        label: '会社名'
       company_url:
-        label: ''
+        label: '会社URL'
       description:
         label: ''
       email:
-        error: ''
-        label: ''
-      error: ''
+        error: 'フォーマットが正しくありません'
+        label: 'あなたのメールアドレス'
+      error: '空白にすることはできません'
       name:
-        label: ''
-      success: ''
+        label: '名前'
+      success: '法人向け販売のご依頼をいただき、ありがとうございます！'
   api_session:
     3rd_party_request: サードパーティの認証要求
     account_required:
@@ -762,7 +762,7 @@ ja-JP:
         message: "<p><strong>%{application_name}</strong>へのアクセスを拒否しました。 これが間違いだった場合、または認証プロセスを再開したい場合は、アプリケーションに戻って再度許可を要求してください。</p>"
         name: 認証が拒否されました。
       invalid_request_token:
-        message: 送信したアクセストークンは無効です。ほとんどの場合、これはトークンの有効期限が切れているためです。新しいものを作成して、正しくコピーしたことを確認してください。引き続き問題が発生する場合は、使用しているアプリのデベロッパーにお問い合わせください。
+        message: 送信されたリクエストトークンが無効です。ほとんどの場合、トークンの有効期限が切れていることが原因です。新しいトークンを作成し、正しくコピーしたことを確認してください。それでも問題が解決しない場合は、使用しているアプリの開発元にお問い合わせください。
         name: 無効なリクエストトークンです。
   attributes:
     biography: 経歴
@@ -775,31 +775,31 @@ ja-JP:
     normalized_username: ユーザー名
     overview: 概要
     title: タイトル
-    to_accounts_ids: ''
+    to_accounts_ids: 'に'
     translated_overview: 概要
     tv_series_status: テレビシリーズの状況
   average edits per day: 1日あたりの平均編集回数
   awards:
-    add_nomination: ''
+    add_nomination: '推薦を追加する'
     admin:
-      delete: ''
+      delete: '賞を削除する'
     air_date:
-      future: ''
-      past: ''
-    alternative_names: ''
-    award: ''
-    broadcast_episode: ''
-    broadcast_episode_tooltip: ''
-    broadcast_series: ''
-    broadcast_series_tooltip: ''
+      future: '放送日：%{date}'
+      past: '放送日：%{date}'
+    alternative_names: '別名'
+    award: '賞'
+    broadcast_episode: '放送エピソード'
+    broadcast_episode_tooltip: 'テレビ番組のエピソードへのリンクをクリックすると、制作情報が表示されます。'
+    broadcast_series: '放送シリーズ'
+    broadcast_series_tooltip: 'テレビシリーズをリンクさせることで、各式典の制作情報を表示できるようになります。'
     categories:
-      add_category: ''
-      categories: ''
-      category: ''
-      crew_credit_departments: ''
-      crew_credit_jobs: ''
-      date_ended: ''
-      date_started: ''
+      add_category: 'カテゴリを追加'
+      categories: 'カテゴリー'
+      category: 'カテゴリ'
+      crew_credit_departments: '乗務員クレジット部門'
+      crew_credit_jobs: 'クルークレジットの仕事'
+      date_ended: '終了日'
+      date_started: '開始日'
       display_type: ''
       locked: ''
       media_type: ''
@@ -4791,3 +4791,4 @@ ja-JP:
     next_label: 次へ→
     page_gap: "…"
     previous_label: "←前へ"
+  Close: 閉じる
