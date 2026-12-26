@@ -806,9 +806,9 @@ lt-LT:
     alternative_names: 'Alternatyvūs pavadinimai'
     award: 'Apdovanojimas'
     broadcast_episode: 'Transliuotas epizodas'
-    broadcast_episode_tooltip: ''
-    broadcast_series: ''
-    broadcast_series_tooltip: ''
+    broadcast_episode_tooltip: 'Susiejimas su serialo epizodu parodys gamybos informaciją.'
+    broadcast_series: 'Transliuojami serialai'
+    broadcast_series_tooltip: 'Susiejus TV serialą, prie kiekvienos ceremonijos bus rodoma kūrybinė informacija.'
     categories:
       add_category: 'Pridėti kategoriją'
       categories: 'Kategorijos'
@@ -914,7 +914,7 @@ lt-LT:
         '7':
           meaning: Ribojama iki 18 metų. Šio reitingo filmai turi pornografinį turinį. Filmus, klasifikuojamus kaip X18 +, draudžiama parduoti ar išsinuomoti visose Australijos valstijose ir legaliai galima įsigyti tik Australijos sostinės teritorijoje ir Šiaurinėje Teritorijoje. Tačiau X18 + medžiagos importas iš abiejų teritorijų į bet kurią Australijos valstybę yra teisėtas. Turinys yra seksualinio pobūdžio.
         '8':
-          meaning: Neklasifikuojama. Draudžiama parduoti ar nuomoti Australijoje; taip pat pagrinde taikoma importui (jei tikrinama ir įtariama muitinės). Privati interneto peržiūra nepasiekiama, o bandymai legaliai cenzūruoti tokią internetinę medžiagą yra ginčitina. Filmai vertinami RC, jei jų turinys viršija gaires. Turinys yra labai didelio poveikio.
+          meaning: Neklasifikuojama. Draudžiama parduoti ar nuomoti Australijoje; taip pat pagrinde taikoma importui (jei tikrinama ir įtariama muitinės). Privati interneto peržiūra nepasiekiama, o bandymai legaliai cenzūruoti tokią internetinę medžiagą yra ginčytina. Filmai vertinami RC, jei jų turinys viršija gaires. Turinys yra labai didelio poveikio.
       BG:
         '1':
           meaning: Rekomenduojama vaikams.
@@ -1826,6 +1826,39 @@ lt-LT:
       rate_down: Nenaudinga
       error_failed: Įvyko klaida. Bandykite dar kartą po akimirkos.
       rate_up: Naudinga
+      check_section: Patikrink šią skiltį
+      entries: Peržiūrėta
+      example_access: Kodėl čia negaliu nieko redaguoti ar pridėti?
+      open_page: Atidaryk puslapį „Klausti“
+      section_examples:
+        alternative_names_1: Kokie alternatyvūs vardai čia tinka?
+        alternative_names_2: Ar sceninis vardas turėtų būti pagrindinis vardas?
+        alternative_titles_1: Ar šis kūrinys jau turi japonišką pavadinimą?
+        alternative_titles_2: Kokio tipo turėtų būti darbinis pavadinimas?
+        cast_1: Ar kas nors iš šių aktorių įtrauktas du kartus?
+        content_ratings_1: Kokių turinio reitingų čia trūksta?
+        content_ratings_2: Kokius reitingus galiu naudoti Brazilijai?
+        external_ids_2: Ar šis IMDb ID naudojamas kitame įraše?
+        genres_2: Kiek žanrų tai turėtų turėti?
+        keywords_1: Ar kuris nors iš šių raktažodžių pažeidžia taisykles?
+        keywords_2: Kokių raktažodžių turėčiau vengti?
+        logos_1: Ar tai jau turi logotipą?
+        logos_2: Kokio formato turėtų būti logotipas?
+        genres_1: Ar šie žanrai atitinka Talkininko Vadovo taisykles?
+        parts_1: Kokie filmai priklauso šiai kolekcijai?
+        seasons_1: Kaip pridėti trūkstamą epizodą?
+        seasons_2: Kodėl negaliu pakeisti šio sezono serijų numerių?
+      choose: Turiu omenyje %{name}
+      deletion_message: 'Ištrynimo pranešimas: %{name} (%{date})'
+      tool_entry_discussions: Skaitant jo diskusijas…
+      tool_entry_images: Tikrinami atvaizdžiai…
+      tool_entry_section: Skaitant tą įrašo dalį…
+      this_page: Šis puslapis
+      tool_find_entry: Ieškoma „%{query}“…
+      tool_edit_access: Tikrinama, ką gali redaguoti…
+      tool_get_entry: Tikrinamas įrašas…
+      tool_entry_changes: Tikrinami įrašo pakeitimai…
+      tool_reference_list: Tikrinamos leistinos reikšmės…
   contribution_type:
     character_appearance: Personažo atvaizdai
     movie: Filmai
@@ -1928,6 +1961,14 @@ lt-LT:
       '6':
         subject: Sukurtas per klaidą arba kūrėjas paprašė jį ištrinti
     why_deleting: Kodėl jūs ištrinate šį įrašą?
+    moderator_note:
+      add: Pridėti pastabą
+      label: Pastaba kūrėjui (nebūtina)
+      heading: Pastaba iš mūsų moderatorių
+      no_creator: Nėra užfiksuota, kas sukūrė šį įrašą, todėl jokia žinutė nebus išsiųsta.
+      hint: Išsiųsta naudotojui %{username} su priežasties aprašymu; prireikus – išversta į jo kalbą.
+      not_sent: Dėl šios priežasties pranešimas kūrėjui nėra siunčiamas.
+      original: 'Originalas:'
   department_credits_count:
     one: '%{department} (%{count} titras)'
     few: '%{department} (%{count} titrai)'
@@ -2177,6 +2218,261 @@ lt-LT:
       jump_to_last: Pereiti prie paskutinio pranešimo
       page_of: Puslapis %{current_page} iš %{total_pages}
     admin_actions: Administratoriaus veiksmai
+    content_issues:
+      card:
+        kinds:
+          person: Asmuo
+          tv: TV laida
+          tv_network: Transliuotojas
+          production_company: Kino kompanija
+          award: Apdovanojimas
+          collection: Kolekcija
+          keyword: Raktažodis
+          movie: Filmas
+        not_yet: Ne dabar
+        other_open_reports:
+          one: '%{formatted} kita atvira ataskaita'
+          few: '%{formatted} kitos atviros ataskaitos'
+          other: '%{formatted} kitų atvirų ataskaitų'
+        reports:
+          one: '%{formatted} ataskaita'
+          few: '%{formatted} ataskaitos'
+          other: '%{formatted} ataskaitų'
+        step_confirmed: Patvirtinta
+        step_fixed: Pataisyta
+        step_reported: Pranešta
+        whats_wrong: Kas negerai
+        no_details: Pranešėjas nepateikė jokių detalių.
+        closes_on: 'Uždaryta kaip išspręsta: %{date}'
+        after_fix: Kai tai bus sutvarkyta
+        automatically: Uždaryta automatiškai
+        by: 'autorius: %{name}'
+        changes: Pakeitimai
+        duplicate_of: Dublikatas
+        edit: Redaguoti
+        episode: Sezonas %{season}, Epizodas %{episode}
+      fields:
+        duplicate_link: ataskaita tai kartoja
+        duplicate_of: Nuoroda į ataskaitą, kurią tai kartoja
+        message: Pridėti atsakymą (nebūtina)
+        message_required: Ką reikia tau žinoti?
+        change_link: pokytis
+        change_url: Nuoroda į pakeitimą (nebūtina)
+      quick:
+        errors:
+          action: Su šia ataskaita to padaryti negalima.
+          closed: Turinio klausimas uždarytas.
+          failed: To padaryti nebuvo galima.
+          fields: Pasirink laukus, kuriuos nori užrakinti.
+          images: Pasirink atvaizdžius, kuriuos nori ištrinti.
+          other_entry: Nuoroda į įrašą, kurį šis dubliuoja.
+          other_entry_unknown: Tai nėra nuoroda į kitą to paties pobūdžio įrašą.
+          same_entry: Štai užregistruotas įrašas. Pateikiama nuoroda į įrašą, kurį šis dubliuoja.
+        moderator_note: Pastaba kūrėjui (nebūtina)
+        no_images: Čia nėra atvaizdžių.
+        other_entry: Įrašas, kurį dubliuoja (nuoroda arba TMDB ID)
+        reported: Pranešta
+        season: '%{number} sezonas'
+        season_own: Šio sezono
+        fields:
+          adult_status: Suaugusiems
+          biography: Biografija
+          birthday: Gimtadienis
+          budget: Biudžetas
+          created_by: Sukurta
+          deathday: Mirties diena
+          episode_run_time: Trukmė
+          gender: Lytis
+          genres: Žanrai
+          homepage: Pagrindinis puslapis
+          keywords: Raktažodžiai
+          languages: Kalbos
+          name: Pavadinimas
+          network: Transliuotojai
+          origin_country: Kilmės šalis
+          original_name: Originalus pavadinimas
+          overview: Apžvalga
+          place_of_birth: Gimimo vieta
+          production_companies: Kino kompanijos
+          production_countries: Filmavimo šalys
+          revenue: Pajamos
+          runtime: Trukmė
+          spoken_languages: Dialogai
+          status: Būsena
+          title: Originalus pavadinimas
+          translated_title: Pavadinimas
+          type: Tipas
+        votes:
+          one: '%{count} balsas'
+          few: '%{count} balsai'
+          other: '%{count} balsų'
+        actions:
+          delete_duplicate: Ištrinti dublikatus
+          delete_images: Ištrinti atvaizdžius
+          lock_fields: Užrakinti laukus
+          merge_duplicate: Sujungti dublikatus
+        all_episodes: Visi epizodai
+        all_kinds: Visų rūšių
+        browse_episode: Epizodas
+        browse_kind: Rūšis
+        browse_part: Laida
+        changed: Pakeitė %{username}, %{date}
+        image_kinds:
+          backdrop: Scenovaizdis
+          logo: Logotipas
+          poster: Plakatas
+          profile: Profilis
+          title_logo: Logotipas
+        chosen:
+          one: Pasirinktas %{count} atvaizdis
+          few: Pasirinkti %{count} atvaizdžiai
+          other: Pasirinkta %{count} atvaizdžių
+        close: Uždaryti pranešimą kaip ištaisytą
+        delete_this: Ištrink šitą
+        dialogs:
+          delete_duplicate: Pasirink tą, kurį reikia ištrinti. Jo kūrėjui pranešama, kad tai buvo kito įrašo dublikatas.
+          delete_images: Tai elementai, su kuriais susijusi ataskaita ar jos atsakymai, arba bet kurie įrašo elementai – suskirstyti pagal sezoną, epizodą ar tipą. Kiekvienas iš jų pašalinamas iš įrašo, kuriame yra, ir užfiksuojamas pakeitimų istorijoje.
+          lock_fields: Tik moderatoriai gali keisti užrakintą lauką. Pirmiausia rodomi tie, kurie buvo pakeisti per pastarąsias 90 dienų.
+          merge_duplicate: Pasirink tą, kurį nori prijungti. Jo pavadinimai bus perkelti į kitą.
+        kind_filters:
+          logo: Logotipai
+          poster: Plakatai
+          backdrop: Scenovaizdžiai
+        label: Greitas sprendimas
+        linked: Susietas ataskaitoje
+        done:
+          delete_duplicate: Ištrinta %{deleted} kaip %{kept} dublikatas.
+          lock_fields: Užrakinta %{names} – skirta moderatoriams.
+          merge_duplicate: Sujungta %{merged} su %{kept}.
+          delete_images:
+            one: 'Ištrintas %{count} atvaizdis: %{names}.'
+            few: 'Ištrinti %{count} atvaizdžiai: %{names}.'
+            other: 'Ištrinta %{count} atvaizdžių: %{names}.'
+        linked_reply: Susieta %{username} atsakyme, %{date}
+        locked: Užrakinta
+        media_search: Atidaryti medijos paieškoje
+        merge_this: Sujunk tai
+        episode: S%{season} E%{episode}
+        message: Pridėti prie atsakymo (nebūtina)
+      stats:
+        resolved: '%{count} išspręsta'
+        resolvers: Geriausi sprendėjai
+        resolvers_note: Pataisymas priskiriamas tam, kas pažymėjo jį kaip sutvarkytą; visa kita – tam, kas jį uždarė.
+        stale: ir %{count} uždaryta kaip pasenusi
+        reported: Pranešta
+        total: Visos ataskaitos
+        undated: Ataskaitos saugomos tik nuo %{date} savaitės, kai buvo uždarytos, tad savaitės prieš tai rodo tik tai, apie ką buvo pranešta.
+        weeks: Pastarosios %{count} savaitės
+        ages: Kiek laiko laukė nebaigtos ataskaitos
+        ages_list:
+          1y: Nuo 90 dienų iki vienerių metų
+          30d: Mažiau nei 30 dienų
+          90d: Nuo 30 iki 90 dienų
+          older: Daugiau nei metus
+        change:
+          down: '%{count} mažiau nei praėjusią savaitę'
+          same: Tiek pat, kiek praėjusią savaitę
+          up: '%{count} daugiau nei praėjusią savaitę'
+        closed: Užverta
+        closed_share: '%{percent} užverta'
+        closed_week: Šią savaitę uždaryta
+        leaders: Lyderių sąrašas
+        no_reason: Uždaryta be priežasties
+        reports:
+          one: '%{formatted} atasakaita'
+          few: '%{formatted} ataskaitos'
+          other: '%{formatted} ataskaitų'
+        reports_fixed: '%{count} ataskaitos · %{fixed} pataisyta'
+        resolutions: Uždaryta per pastarąsias 30 dienų
+      filters:
+        all_items: Visi elementai
+        all_languages: Visos kalbos
+        all_statuses: Visos būsenos
+        all_types: Visų tipų
+        forum_posts: Forumo įrašai
+        other_items: Kita
+        reported:
+          1y: Praėjusiais metais
+          30d: Pastarosios 30 dienų
+          90d: Pastarosios 90 dienų
+          all: Bet kuriuo metu
+          label: Pranešta
+        reporter: Pranešėjas
+        rights_holder: Iš teisių turėtojų
+        unanswered: Dar nėra atsakymų
+      summary:
+        all_newest: Rodyti visus, naujausius – pirmiausia
+        newest: Naujausios ataskaitos
+        none: Nėra atvirų ataskaitų.
+        oldest_first: Dirbk iš eilės, pirmiausia seniausi
+        open: Atverta
+        stats: Statistika
+        rights_holder: Iš teisių turėtojų
+        unanswered: Dar nėra atsakymų
+      reporter:
+        closed: Užverta
+        everyone: Rodyti visų ataskaitas
+        fixed_share: '%{percent} tų, kurie buvo uždaryti nurodžius priežastį'
+        open: Atverta
+        reports: Ataskaitos
+        unknown: Niekas nesivadina %{username}.
+      dialogs:
+        confirm_fix: Uždaryti ataskaitą kaip pataisytą?
+        dispute_fix: Grąžink tai redaktoriams. Jei gali nurodyk kas negerai.
+        propose_fix: Pranešėjas arba moderatorius patvirtina, kad problema ištaisyta. Jei per %{days} dienas niekas neatsako, ji uždaroma kaip ištaisyta.
+        remove_rights_claim: Pašalina „Teisių turėtojo“ ženklelį. Pranešimo teikėjas apie tai informuojamas; jei galite, nurodykite priežastį.
+        request_info: Apie tai informuojamas pranešėjas, o gavus atsakymą, informacija grąžinama redaktoriams.
+        resolve: Pranešėjui pranešama, kodėl tai buvo uždaryta.
+      resolutions:
+        already_fixed: Jau sutaisyta
+        duplicate: Pasikartojanti ataskaita
+        fixed: Pataisyta
+        not_an_issue: Tai ne problema
+      types:
+        dmca_takedown_request: Turinio pašalinimas pagal DMCA
+      views:
+        items: Pagal elementą
+        list: Sąrašas
+        stats: Statistika
+      items:
+        oldest: Seniausia ataskaita
+        reports:
+          one: '%{count} ataskaita'
+          few: '%{count} ataskaitos'
+          other: '%{count} ataskaitų'
+      rights_holder:
+        badge: Teisių turėtojas
+        title: Šito pranešėjas teigia, kad jie turi teises arba atstovauja tiems, kurie jas turi.
+      notices:
+        already_fixed: Uždaryta, nes jau ištaisyta %{by}.
+        duplicate_of: 'Uždaryta kaip dublikatas:'
+        fix_proposed: Pažymėta kaip sutvarkyta. Jei pranešėjas nenurodo kitaip, ji bus uždaryta kaip sutvarkyta %{date}.
+        needs_info: Laukiama daugiau informacijos iš pranešėjo.
+        not_an_issue: Uždaryta kaip ne problema %{by}.
+        stale: 'Uždaryta kaip pasenusi: niekas neatsakė per %{years} metus. Atsakyk, kad vėl atidarytum, jei problema vis dar aktuali.'
+      sorts:
+        active: Neseniai aktyvus
+        newest: Pirmiausia – naujausi
+        oldest: Pirmiausia – seniausi
+      states:
+        fix_proposed: Laukiama patvirtinimo
+        needs_info: Reikia informacijos
+      actions:
+        remove_rights_claim: Ne teisių turėtojas
+        confirm_fix: Patvirtinti taisymą
+        request_info: Prašyti daugiau informacijos
+        dispute_fix: Dar netaisyta
+        propose_fix: Žymėti kaip ištaisytą
+        resolve: Uždaryti pranešimą
+      errors:
+        action: Nežinomas veiksmas.
+        change_url: Pateikite nuorodą į pakeitimą TMDB arba jos nenurodykite.
+        closed: Turinio klausimas uždarytas.
+        duplicate_of: Nuoroda į turinio problemą, kuri kartojasi.
+        no_rights_claim: Jo pranešėjas neteigia turįs teises.
+        not_marked_fixed: Niekas nepažymėjo to kaip sutvarkyta.
+        question: Pasakyk, ką dar norėtum sužinoti.
+        resolution: Pasirink, kodėl tai uždaryta.
   dmca_takedown:
     form:
       about_self:
@@ -3762,30 +4058,30 @@ lt-LT:
       zealous: ''
   list_info:
     average_rating: Vidutinis reitingas
-    collaborate: ''
-    hide_comments: ''
+    collaborate: 'Bendradarbiauk'
+    hide_comments: 'Slėpti komentarus'
     image_selected: Pasirinkta
-    items_not_seen: ''
+    items_not_seen: 'Dalykai, kurių nesu matęs'
     items_on_list:
       one: elementas šiame sąraše
       few: elementai šiame sąraše
       other: elementų šiame sąraše
-    items_seen: ''
-    list_by: ''
-    list_options: ''
-    login_to_create_list: ''
-    no_items: ''
+    items_seen: 'Dalykai, kuriuos mačiau'
+    list_by: 'Sąrašas, kurį sudarė'
+    list_options: 'Sąrašo parinktys'
+    login_to_create_list: 'Prisijunk, kad sukurtum savo sąrašą.'
+    no_items: 'Į šį sąrašą neįtraukta jokių elementų.'
     private: Asmeniška
     public: Vieša
     select_this_image: Pasirinkite šį atvaizdį
-    show_comments: ''
+    show_comments: 'Rodyti komentarus'
     total_revenue: Iš viso pajamų
     total_runtime: Bendra trukmė
-    use_grid_view: ''
-    use_list_view: ''
-    search: ''
-    no_search_results: ''
-    search_within: ''
+    use_grid_view: 'Tinklelio rodinys'
+    use_list_view: 'Sąrašo rodinys'
+    search: 'Paieška'
+    no_search_results: 'Įvestis neatitiko tavo užklausos.'
+    search_within: 'Ieškoma elementų tavo sąraše...'
   list_messages:
     comment_updated: Komentaras atnaujintas!
     image_saved: Atvaizdis išsaugotas!
@@ -3811,18 +4107,18 @@ lt-LT:
   media:
     adult: Suaugusiems
     alternative_names:
-      add_name: ''
-      alternative_names: ''
-      name: ''
-      no_records: ''
+      add_name: 'Pridėti vardą'
+      alternative_names: 'Alternatyvūs pavadinimai'
+      name: 'Pavadinimas'
+      no_records: 'Nėra jokių alternatyvių vardų.'
     award:
       edit:
         adult:
-          adult_award: ''
-        title_logos: ''
+          adult_award: 'Suaugusiųjų kino apdovanojimas'
+        title_logos: 'Pavadinimo logotipai'
       header:
-        latest_ceremony: ''
-        upcoming_ceremony: ''
+        latest_ceremony: 'Peržiūrėk naujausią ceremoniją'
+        upcoming_ceremony: 'Peržiūrėk artėjančią ceremoniją'
     cast_credits:
       cast_credits: ''
       select: ''
@@ -3850,8 +4146,8 @@ lt-LT:
           no_records: Nebuvo pridėta jokių filmų.
       parts: Dalys
     companies:
-      companies: ''
-      select: ''
+      companies: 'Kino kompanijos'
+      select: 'Pasirinkite kino kompanijas...'
     company:
       headquarters: Pagrindinė būstinė
       movie_page_title: Filmai sukurti %{name}
@@ -3860,28 +4156,28 @@ lt-LT:
       helper_tooltip: Turinio įvertinimas yra būdas suprasti, kiek išsamūs duomenų bazės objekto duomenys.
       missing_data:
         fields:
-          air_date: ''
-          backdrop: ''
-          biography: ''
-          cast_min_4: ''
+          air_date: 'Transliacijos data'
+          backdrop: 'Scenovaizdis'
+          biography: 'Biografija'
+          cast_min_4: 'Aktoriai (4 ar daugiau)'
           created_by: ''
           credits: Filmo ar TV titrai
-          crew_min_2: ''
-          director: ''
-          episode: ''
-          genres: ''
-          guest_stars_min_2: ''
-          name: ''
-          overview: ''
-          parts: ''
-          poster: ''
-          profile: ''
-          regular_cast_min_4: ''
-          release_date: ''
-          title: ''
-          video: ''
-          writer: ''
-        summary: ''
+          crew_min_2: 'Filmavimo grupė (2 ar daugiau įrašų)'
+          director: 'Režisierius'
+          episode: 'Epizodas (1 ar daugiau)'
+          genres: 'Žanrai'
+          guest_stars_min_2: 'Kviestinės žvaigždės (2 ar daugiau)'
+          name: 'Išverstas pavadinimas'
+          overview: 'Apžvalga'
+          parts: 'Dalys (1 ar daugiau)'
+          poster: 'Plakatas'
+          profile: 'Profilio nuotrauka'
+          regular_cast_min_4: 'Nuolatiniai aktoriai (4 ar daugiau)'
+          release_date: 'Rodymo data'
+          title: 'Išverstas pavadinimas'
+          video: 'Vaizdo įrašas'
+          writer: 'Scenaristas'
+        summary: 'Atrodo, kad trūksta duomenų <strong>%{language}</strong> arba <strong>%{fallback_language}</strong> ...'
       scale:
         '0': Nuo kažko juk reikia pradėti...
         '1': Ei, tai tik pradžia.
@@ -3929,7 +4225,7 @@ lt-LT:
         locked: 'Šio išleidimo data užrakinta.
 
           '
-      runtime_in_minutes: ''
+      runtime_in_minutes: 'Trukmė (minutėmis)'
       success_fields_locked: Laukai užrakinti.
       tagline:
         add_tagline: Pridėti devizą
@@ -3944,7 +4240,7 @@ lt-LT:
       tooltips:
         adult: Paprastai, šis pažymėjimas turi būti naudojamas tik pornografijai. Norėdami gauti daugiau informacijos, skaitykite <a href="/bible/movie#59f73b759251416e71000004">Talkininko Bibliją</a>.
         bible: Norėdami padėti redaguoti informaciją TMDB, spustelėkite '?' ir susipažinkite su savanorio biblija.
-        character: ''
+        character: 'Veikėjo vardą reikia įvesti taip, kaip jis nurodytas %{media}.'
         homepage: Tik oficialus tinklalapis. Neleidžiami gerbėjų puslapiai.
         logo_format: SVG ir PNG palaikomas formatas. SVG yra pageidaujama, nes nepriklauso nuo rezoliucijos.
         original_title: Originalus pavadinimas turėtų būti įrašytas originalo kalba. Daugeliu atvejų tai atitiktų kalbą, įrašytą lauke „originalo kalba“.
@@ -3952,8 +4248,8 @@ lt-LT:
         social_links: Socialinės nuorodos yra tik oficialiems (patikrintiems) puslapiams. Neleidžiami gerbėjų puslapiai.
         softcore: ''
         video: ''
-      translation_already_exists: ''
-      translation_not_found: ''
+      translation_already_exists: '%{language} vertimas jau egzistuoja.'
+      translation_not_found: 'Vertimas kalbai %{language} dar nesukurtas.'
       unlock_all_appearances: 'Spustelėję „taip“, atrakinsite visus esamus įrašus.
 
         '
@@ -3989,16 +4285,16 @@ lt-LT:
       edit:
         adult:
           adult_movie: Filmas suaugusiems?
-          adult_status: ''
+          adult_status: 'Suaugusiųjų kategorija?'
           status:
-            none: ''
+            none: 'Nė vienas'
             hardcore: ''
             softcore: ''
         alternative_titles:
           no_records: Nėra jokių alternatyvių pavadinimų.
         cast:
           no_records: Nerasta jokių aktorių.
-          person_required: ''
+          person_required: 'Trūksta asmens.'
         confirm_collection: |-
           <p>Rinkiniai yra patogus būdas grupuoti filmo tęsinius TMDB svetainėje. Nors kartais tai būna prieštaringa, rinkiniai nėra skirti vienos „visatos“ filmų grupavimui. Dėl to <a href="%{list_link}" target="_blank" rel="noopener">sukurkite sąrašą</a>. Daugiau informacijos apie rinkinius galite rasti <a href="%{docs_link}" target="_blank" rel="noopener">dokumentacija</a>.</p>
 
@@ -4070,23 +4366,23 @@ lt-LT:
       edit:
         alternative_names:
           no_records: Nėra jokių alternatyvių vardų.
-        blank_translated_name: ''
-        confirm_primary_translation: ''
+        blank_translated_name: 'Nepavyksta nustatyti pirminio vertimo, kai <strong>%{name} (%{language})</strong> yra tuščias.'
+        confirm_primary_translation: 'Šiam asmeniui jau yra sukurtas pirminis vertimas (%{i18n_tag}).'
         errors:
-          invalid_unicode: ''
-          leading_whitespace: ''
-          locked_name: ''
-          name_required: ''
-          numbers: ''
-          primary_name_migration: ''
-          primary_translation: ''
-          special_characters: ''
-          trailing_whitespace: ''
-        migration_success: ''
-        move_name: ''
-        move_name_tooltip: ''
-        primary_translation: ''
-        translated_name_tooltip: ''
+          invalid_unicode: 'Aptikta netinkamų simbolių.'
+          leading_whitespace: 'Aptikti tarpai pradžioje.'
+          locked_name: '<strong>%{name} (%{language})</strong> yra užrakintas.'
+          name_required: 'Nepavyko perkelti tuščio %{name} (%{language}) lauko.'
+          numbers: 'Aptikta netinkamų skaitmenų.'
+          primary_name_migration: 'Nepavyko perkelti <strong>%{name} (%{language})</strong> iš pirminio vertimo.'
+          primary_translation: 'Vertimas jau egzistuoja.'
+          special_characters: 'Aptikta netinkamų specialiųjų simbolių.'
+          trailing_whitespace: 'Aptikti tarpai pabaigoje.'
+        migration_success: 'Pavadinimas sėkmingai perkeltas.'
+        move_name: 'Perkelti pavadinimą'
+        move_name_tooltip: 'Perkelkite <strong>%{name} (%{language})</strong> į pasirinktą kalbą.'
+        primary_translation: 'Pagrindinis vertimas'
+        translated_name_tooltip: 'Jei asmens sceninis vardas jo gimtąja kalba nėra lengvai įskaitomas %{language} kalba, apsvarstyk galimybę pridėti išverstą vardą.'
       gender:
         female: Moteris
         male: Vyras
@@ -4101,21 +4397,21 @@ lt-LT:
         few:
         other: '%{count} metų'
     rating:
-      not_rateable: ''
+      not_rateable: 'Šis elementas dar neįvertintas.'
       rated_with_rating: Reitingas %{value}
       rating_count:
         one: '%{count} Įvertinimas'
         few: '%{count} Įvertinimų'
         other:
-      removed: ''
+      removed: 'Jūsų įvertinimas buvo ištrintas.'
       score_breakdown: Reitingų analizė
       score_distribution: Reitingų pasiskirstymas
       score_history: Reitingų istorija
       score_trend: Reitingų tendencija
-      success: ''
+      success: 'Įvertinimas sėkmingai išsaugotas.'
     shortcut_bar:
       alternative_titles: Alternatyvūs pavadinimai
-      back_to_series: ''
+      back_to_series: 'Grįžti į serialą'
       backdrops: Scenovaizdžiai
       cast_crew: Aktoriai ir Filmavimo komanda
       changes: Pakeitimai
@@ -4134,7 +4430,8 @@ lt-LT:
       seasons: Sezonai
       translations: Vertimai
       videos: Vaizdo įrašai
-      awards: ''
+      awards: 'Apdovanojimai'
+      popularity: Populiarumas
     social_panel:
       discussions:
         currently_subscribed: Esate užsiprenumeravęs gauti pranešimą, kai kas nors sukuria pirmąjį įrašą.
@@ -4156,11 +4453,11 @@ lt-LT:
         write_review:
           logged_in: Parašyk recenziją
           public: Prisijunkite, jei norite parašyti recenziją
-        written_on: ''
-        like_button_logged_out: ''
-        their_rating: ''
-        your_rating: ''
-        edit_review: ''
+        written_on: 'Parašyta %{date}'
+        like_button_logged_out: 'Prisijunk arba užsiregistruok, jei tau patinka ši apžvalga'
+        their_rating: '(jų įvertinimas)'
+        your_rating: '(tavo įvertinimas)'
+        edit_review: 'Redaguoti atsiliepimą'
         no_featured_review:
           logged_in: Neturime jokių išskirtinių %{title} recenzijų. Gal nori <a href="%{url}">parašyti savo</a>?
           public: Neturime jokių išskirtinių %{title} recenzijų.
@@ -4168,36 +4465,93 @@ lt-LT:
       add_biography: Pridėti biografiją
       add_homepage: Pridėti pagrindinį puslapį
       add_name: Pridėti vardą
-      add_overview: ''
+      add_overview: 'Pridėti apžvalgą'
       add_runtime: Pridėti trukmę
       add_tagline: Pridėti devizą
-      add_title: ''
-      biography: ''
-      name: ''
-      overview: ''
+      add_title: 'Pridėti pavadinimą'
+      biography: 'Biografija'
+      name: 'Pavadinimas'
+      overview: 'Apžvalga'
       taglines: Devizai
-      title: ''
+      title: 'Pavadinimas'
     tv_episode:
       edit:
-        episode_type_confirm: ''
-        episode_type_label: ''
+        episode_type_confirm: 'Šiam sezonui jau yra %{episode_type} epizodas. Spausk „Taip“, kad patvirtintum savo pasirinkimą.'
+        episode_type_label: 'Epizodo tipas'
         episode_types:
-          finale: ''
-          mid_season: ''
-          standard: ''
+          finale: 'Sezono finalas'
+          mid_season: 'Sezono vidurio finalas'
+          standard: 'Standartinis'
         guest_stars:
           no_records: Nebuvo pridėta jokių kviestinių žvaigždžių.
         screened_as_part_of_season: Taip, kaip sezono dalis
         screened_confirm: Jei šis epizodas buvo rodomas filmų festivalyje ar teatre, spustelėkite „Taip“, kad tęstumėte.
         screened_label: Ar šis epizodas buvo vaidintas teatre?
+        canon_statuses:
+          filler: Užpildas
+          recap: Pakartojimas
+        parts:
+          add: Pridėti dalį
+          in_episode_group: '%{part_number} dalis priklauso epizodų grupei „%{name}“, todėl jos negalima pašalinti, kol ji nėra išimta iš šios grupės.'
+          intro: Išskaidykite epizodą, kuris buvo transliuojamas kaip vienas vienetas, bet susideda iš atskirų istorijų ar dalių – pavyzdžiui, pusvalandžio trukmės epizodą, kurį sudaro dvi 11 minučių trukmės dalys. Kiekviena dalis turi savo trukmę, taip pat gali turėti savo pavadinimą ir aprašymą.
+          locked: 'Dalys yra užrakintos: jų pavadinimus ir apžvalgas galima keisti, tačiau negalima pridėti, pašalinti ar perkelti jokios dalies, taip pat negalima keisti jų vykdymo laiko.'
+          locked_error: Dalys yra užrakintos, todėl jų negalima pridėti, pašalinti ar pakeisti jų tvarkos, taip pat negalima keisti jų trukmės.
+          name_label: Pavadinimas (%{language})
+          nav: Dalys
+          none: Šis epizodas nėra suskirstytas į dalis.
+          overview_label: Apžvalga (%{language})
+          overview_placeholder: Epizodo apžvalga
+          remove: Pašalinti dalį
+          reorder: 'Perkelk dalį %{part_number}: nutempk ją arba paspausk ↑ arba ↓'
+          runtime_label: Trukmė (minutėmis)
+          split: Suskirstyti į dalis
+          unsplit: Pašalinti visas dalis
+          unsplit_confirm: Dalys, taip pat jų pavadinimai ir apžvalgos visomis kalbomis bus pašalinti, kai išsaugosi. Tęsti?
+          use_suggested_name: Naudoti pasiūlytą pavadinimą
+        special_type_label: Specialus tipas
+        special_types:
+          behind_the_scenes: Užkulisių scenos
+          bloopers: Nevykę kadrai
+          deleted_scenes: Iškirptos scenos
+          episode: Siužeto epizodas (specialusis, OVA)
+          interview: Interviu
+          live_event: Tiesioginis renginys ar susitikimas
+          movie: Filmas
+          none: Nenustatyta
+          other: Kita papildoma
+          recap: Pakartojimas
+          unaired: Nerodyta serija (bandomoji serija, išimta iš eterio)
       episode_label:
-        finale: ''
-        mid_season: ''
+        finale: 'Sezono finalas'
+        mid_season: 'Vidurio sezono finalas'
       episode_selector:
         current_episode: Epizodas %{season_number}x%{episode_number}
         episode: "%{episode_name} (%{season_number}x%{episode_number})"
         next_episode: Kitas epizodas
         previous_episode: Ankstesnis epizodas
+      canon_status:
+        filler: Užpildas
+        recap: Pakartojimas
+      special_type:
+        live_event: Tiesioginis renginys
+        movie: Filmas
+        other: Papildoma
+        promo: Akcija
+        recap: Pakartojimas
+        short: Trumpametražis
+        unaired: Neretransliuota
+        behind_the_scenes: Užkulisių scenos
+        bloopers: Nevykę kadrai
+        deleted_scenes: Iškirptos scenos
+        episode: Pasakojimas
+        interview: Interviu
+      parts:
+        count:
+          one: '%{count} dalis'
+          few: '%{count} dalys'
+          other: '%{count} dalių'
+        heading: Dalys
+        part_label: Dalis %{part_number}
     tv_season:
       edit:
         create_episode: Sukurkite epizodą
@@ -4213,6 +4567,18 @@ lt-LT:
         last_season: Paskutinis sezonas
         next_season: Kitas sezonas
         previous_season: Ankstesnis sezonas
+      special_filter:
+        all: Visi
+        extras: Priedai
+      special_sections:
+        episode: Specialieji pasakojimai
+        interview: Interviu
+        live_event: Tiesioginiai renginiai & Susitikimai
+        movie: Filmai
+        other: Kiti priedai
+        recap: Pakartojimai
+        unaired: Neparodyti epizodai
+        uncategorized: Nekategorizuota
     tv_show:
       create_season: Sukurk sezoną
       edit:
@@ -4233,6 +4599,18 @@ lt-LT:
           episodes:
             move_episodes: Perkelti pasirinktus epizodus
             no_records: Prie šios grupės nebuvo pridėta jokių epizodų.
+            add_to_group: Pridėti į grupę
+            all_episodes: Visi epizodai
+            combine_with_previous: Sujungti su ankstesniu
+            filter: Filtruoti pagal pavadinimą
+            hint: Tempk epizodus į grupę arba pažymėk juos ir pasirink „Pridėti prie grupės“. Susiejimas tarp dviejų epizodų sujungia juos į vieną.
+            in_group: Šioje grupėje
+            in_other_group: '%{group} grupėje'
+            no_matches: Nėra epizodų, atitinkančių šį pavadinimą.
+            none_available: Visi epizodai jau yra šioje epizodų grupėje.
+            separate_from_previous: Atskirk nuo ankstesnio
+            show_elsewhere: Rodyti esančius kitose grupėse (%{count})
+            split_into_parts: Suskirstytas į dalis
           grid:
             episodes: Epizodai
             groups: Grupės
@@ -4253,6 +4631,20 @@ lt-LT:
             '5': Siužeto arka
             '6': Gamyba
             '7': TV
+          continuous_numbering: Numeruoti epizodus ištisai
+          default_order: Numatytoji tvarka
+          default_order_add_only: Tai yra numatytoji serialo tvarka, todėl į ją gali įtraukti grupių ir epizodų, tačiau negali keisti ar pašalinti to, kas jau yra įtraukta.
+          default_order_countries: Numatytoji tvarka šalims
+          default_order_countries_help: Žiūrovai, kurių transliavimo regionas yra viena iš šių šalių, pagal numatytuosius nustatymus mato šią tvarką.
+          default_order_everywhere: Visur
+          default_order_help: Tai pagal numatytuosius nustatymus rodoma serialo ir sezonų puslapiuose, o originalūs sezonai pasiekiami vos vienu paspaudimu. Tik moderatoriai gali keisti arba šalinti šias grupes ir serijas.
+          order: Seka
+          season_details: Rodyti sezono informaciją
+          season_details_help: Kai visi grupės epizodai yra iš vieno sezono, jo kortelėje rodomas to sezono plakatas ir aprašymas.
+          translations:
+            discard: Atmesti neišsaugotus šio vertimo pakeitimus?
+            groups: Grupės
+            language: Kalba
         networks:
           no_records: Nebuvo pridėta jokių transliuotojų.
           none_found: Nerasta tinkamų transliuotojų. Norite sukurti?
@@ -5015,3 +5407,10 @@ lt-LT:
     page_gap: "..."
     previous_label: "← Ankstesnis"
   Close: Uždaryti
+  list_invite:
+    accept: Priimti
+    decline: Atmesti
+    description: Gavai kvietimą bendradarbiauti kuriant sąrašą „%{list_name}“. Norėdamas priimti kvietimą, prisijunk arba susikurk nemokamą TMDB paskyrą.
+    notice_description: Bendradarbiai gali pridėti ir šalinti elementus, juos išdėstyti bei rašyti pastabas.
+    title: '%{name} nori pasidalinti su tavimi sąrašu'
+    notice_title: '%{name} pakvietė tave bendradarbiauti šiame sąraše'
