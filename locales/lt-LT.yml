@@ -5144,6 +5144,14 @@ lt-LT:
           one: '%{count} neparodyta serija'
           few: '%{count} neparodytos serijos'
           other: '%{count} neparodytų serijų'
+        interview:
+          one: '%{count} interviu'
+          few: '%{count} interviu'
+          other: '%{count} interviu'
+        untagged:
+          one: '%{count} kitas specialus'
+          few: '%{count} kiti specialūs'
+          other: '%{count} kitų specialių'
   settings:
     account:
       account_settings: Paskyros nustatymai
@@ -5152,9 +5160,9 @@ lt-LT:
       resend_verification_email_text: Trūksta paskyros patvirtinimo el. laiško? Toliau įveskite savo el. pašto adresą, kad jis būtų išsiųstas iš naujo.
       reset_password_text: Įveskite el. pašto adresą, kurį naudojote prisiregistruodami prie TMDB paskyros, ir mes atsiųsime jums veiksmus, reikalingus norint iš naujo nustatyti slaptažodį.
       adult_content:
-        show_adult_content: ''
+        show_adult_content: 'Rodyti suaugusiesiems skirtą turinį?'
         confirm_popup:
-          title: ''
+          title: 'SVARBU – tai skirta suaugusiesiems'
           message: ''
           confirm_button: ''
           cancel_button: ''
