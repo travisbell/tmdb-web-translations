@@ -4646,6 +4646,12 @@ lt-LT:
             discard: Atmesti neišsaugotus šio vertimo pakeitimus?
             groups: Grupės
             language: Kalba
+            subtitle: Pavadinimai ir aprašymai kitomis kalbomis
+            title: Vertimai
+            translation: Vertimas
+            original: Originalas
+          saving: Įrašoma…
+          unsaved_changes: Neišsaugoti pakeitimai
         networks:
           no_records: Nebuvo pridėta jokių transliuotojų.
           none_found: Nerasta tinkamų transliuotojų. Norite sukurti?
@@ -4658,18 +4664,36 @@ lt-LT:
         seasons:
           no_records: Nebuvo pridėta sezonų.
         softcore:
-          softcore_show: ''
+          softcore_show: 'Erotinė TV laida?'
       episode_groups:
         groups:
           count:
             one: '%{count} Grupė'
             few: '%{count} Grupės'
-            other:
+            other: '%{count} Grupių'
         original_air_date: Originali eterio data
+        add_episodes: Pridėti epizodus
+        add_group: Pridėti grupę
+        aired_order: Originalūs sezonai
+        all_types: Visos
+        combined_episode:
+          one: Bendras epizodas, %{count} dalis
+          few: Bendras epizodas, %{count} dalys
+          other: Bendras epizodas, %{count} dalių
+        more_groups: +dar %{count}
+        next_group: Kita grupė
+        previous_group: Ankstesnė grupė
+        season_order: Sezonų tvarka
+        type_filter: Epizodų grupės tipas
+        view_groups: Peržiūrėti grupes
+        episode_range:
+          one: Epizodas %{first}–%{last}
+          few: Epizodas %{first}–%{last}
+          other: Epizodas %{first}–%{last}
       networks:
         one: Transliuotojas
         few: Transliuotojai
-        other: Transliuotojai
+        other: Transliuotojų
       primary_characters: Pagrindiniai personažai
       series_cast: Serialo aktoriai
       series_crew: Serialo filmavimo grupė
@@ -4689,6 +4713,9 @@ lt-LT:
         Talk Show: Pokalbių šou
         Video: Vaizdo įrašas
       user_characters: Naudotojo personažai
+      episode_tile:
+        latest_episode: Naujausias epizodas
+        next_episode: Kitas epizodas
     video:
       audio_language: Garso takelio kalba
       channel: Kanalas
@@ -4705,43 +4732,44 @@ lt-LT:
       published_at: Paskelbta
       restricted_regions: Riboti regionai
       tags: Žymos
+      view_all: Peržiūrėti visus
     wizard:
-      award_details: ''
-      getting_started: ''
+      award_details: 'Apdovanojimo informacija'
+      getting_started: 'Pradžia'
       intro_1: ''
-      intro_2: ''
-      verify: ''
+      intro_2: 'Ši forma padės tau atlikti kūrimo procesą. Norint pradėti, spausk „Toliau“.'
+      verify: 'Patikrinti ir išsaugoti'
     more_like_this:
-      if_you_liked_this: ''
-      or_something_more: ''
+      if_you_liked_this: 'Jei patiko <em>%{name}</em>, gal patiks ir...'
+      or_something_more: 'O gal kažko šiek tiek daugiau...'
       genres:
-        '12': ''
-        '14': ''
-        '16': ''
-        '18': ''
-        '27': ''
-        '28': ''
-        '35': ''
-        '36': ''
-        '37': ''
-        '53': ''
-        '80': ''
-        '99': ''
-        '878': ''
-        '9648': ''
-        '10402': ''
-        '10749': ''
-        '10751': ''
-        '10752': ''
-        '10762': ''
-        '10763': ''
-        '10764': ''
-        '10759': ''
-        '10765': ''
-        '10766': ''
-        '10767': ''
-        '10768': ''
-        '10770': ''
+        '12': 'nuotykių'
+        '14': 'fantastiniai'
+        '16': 'animaciniai'
+        '18': 'draminiai'
+        '27': 'šiurpūs'
+        '28': 'veiksmo'
+        '35': 'juokingi'
+        '36': 'istoriniai'
+        '37': 'atšiaurūs'
+        '53': 'įtempto siužeto'
+        '80': 'tikroviški'
+        '99': 'filosofiški'
+        '878': 'antgamtiški'
+        '9648': 'paslaptingi'
+        '10402': 'muzikiniai'
+        '10749': 'romantiški'
+        '10751': 'visai šeimai'
+        '10752': 'didvyriški'
+        '10762': 'vaikams'
+        '10763': 'aktualūs'
+        '10764': 'realybės'
+        '10759': 'įtraukiantys'
+        '10765': 'išradingi'
+        '10766': 'skandalingi'
+        '10767': 'nepagrąžinti'
+        '10768': 'politiškai įtemptas'
+        '10770': 'skirti televizijai'
   message_templates:
     help_translate:
       message: |-
@@ -4767,7 +4795,7 @@ lt-LT:
     number_of_messages:
       one: '%{count} pranešimas'
       few: '%{count} pranešimai'
-      other: '%{count} pranešimai'
+      other: '%{count} pranešimų'
     options:
       admin: Administratorius
       archive: Archyvas
@@ -4775,11 +4803,11 @@ lt-LT:
       viewed_at: Peržiūrėta prieš %{time_ago}
     placeholders:
       no_conversation_selected:
-        create: Galite sukurti naują pokalbį <a href="%{link}">spustelėję čia</a>.
-        no_conversations: Neturite neužbaigtų pokalbių, jums sekasi!
-        view: Norėdami peržiūrėti pokalbį, pasirinkite vieną kairėje.
+        create: Gali sukurti naują pokalbį <a href="%{link}">spausk čia</a>.
+        no_conversations: Atvirų pokalbių nėra – pasisekė!
+        view: Norint peržiūrėti pokalbį, pasirink vieną kairėje.
       no_user_found: Nerasta nė vieno naudotojo.
-      reply: Spausdina pranešimą...
+      reply: Rašo pranešimą...
       subject: Apie ką tai?
       to: Ieškokite vartotojo...
     right_column_titles:
@@ -4792,7 +4820,7 @@ lt-LT:
       support_inbox: Pagalbos gautieji
     translate: Išversti
   monetize:
-    create_api: ''
+    create_api: 'Sukurti API'
   mongoid:
     errors:
       models:
@@ -4800,11 +4828,11 @@ lt-LT:
           attributes:
             external_id:
               format: "%{message}"
-              blocked_words: ''
+              blocked_words: 'išoriniame ID yra užblokuotų žodžių'
   month:
-    one: mėnesį
-    few: '%{count} mėnesius'
-    other: '%{count} mėnesius'
+    one: '%{count} mėnesis'
+    few: '%{count} mėnesiai'
+    other: '%{count} mėnesių'
   navigation:
     discover:
       discover: Atrask
@@ -4816,7 +4844,7 @@ lt-LT:
       upcoming: Greitai
     people:
       people: Žmonės
-      popular_people: 'Įžymybės '
+      popular_people: 'Įžymybės'
     tv_shows:
       airing_today: Rodoma šiandien
       on_the_air: Eteryje
@@ -5016,9 +5044,26 @@ lt-LT:
       as_character: kaip %{character}
       as_job: "— %{job}"
   placeholder:
-    primary_character_name: ''
+    primary_character_name: 'Pagrindinio veikėjo vardas'
   report:
-    details_placeholder: ''
+    details_placeholder: 'Pateik kuo daugiau detalių. Kuo daugiau duomenų bus pateikta pradiniame pranešime, tuo greičiau bus išnagrinėtas tavo prašymas.'
+    rights_holder:
+      confirm: Patvirtinkite, kad teikiate šį pranešimą būdami teisių turėtoju arba veikdami jo vardu. Moderatorius gali paprašyti tai pagrįsti, o melagingas teigimas gali lemti jūsų paskyros apribojimą.
+      confirm_button: Esu teisių turėtojas
+      confirm_title: Ar esate teisių turėtojas?
+      network: Aš atstovauju šiam transliuotojui
+      person: Aš esu šis asmuo arba jam atstovauju
+      private: 'Jūsų pranešimas bus privatus: jį matysite tik jūs ir moderatoriai, nebent patys padarytumėte jį viešą.'
+      company: Atstovauju šiai įmonei
+    duplicate_of: Nuoroda į įrašą, kurį šis dubliuoja
+    errors:
+      duplicate_missing: Nuoroda į įrašą, kurį šis dubliuoja.
+      duplicate_same: Įrašas, apie kurį pranešta. Pateikite nuorodą į tą įrašą, kurį šis dubliuoja.
+      duplicate_unknown: Tai nėra nuoroda į filmą, televizijos laidą, asmenį ar kitą įrašą TMDB svetainėje.
+      item: Apie tai negalima pranešti.
+      language: Pasirinkite kalbą, apie kurią kalbama.
+      type: Pasirinkite problemos tipą.
+    private_note: Šią ataskaitą matysite tik jūs ir moderatoriai.
   reset_password_text: Žemiau įveskite savo vartotojo vardą ir paleiskite slaptažodžio atkurimo iš naujo procesą.
   sample:
   search:
@@ -5046,14 +5091,58 @@ lt-LT:
     trending_searches: Dažniausiai ieškoma
     watchlist_movie: Ieškoti filmo stebėjimo sąraše...
     watchlist_tv: Ieškoti TV laidos stebėjimo sąraše...
-    for_media: ''
-    softcore: ''
+    for_media: 'Ieškoti %{media_type}...'
+    softcore: 'Erotinis'
   search_text_validation_error: Įveskite tinkamą tekstą.
   search_tip_1: 'Patarimas: galite filtruoti ''y:'', kad susiaurinti paiešką pagal metus. Pavyzdys: ''žvaigždžių karai y:1977''.'
   season_number_name: Sezonas %{season_number}
   season_overview:
     already_aired: "%{show_name}. Sezonas %{season_number} premjera %{date}."
     to_air: "%{show_name}. Sezonas %{season_number} premjera numatyta %{date}."
+    specials:
+      includes: Apima %{list}.
+      more: Dar %{count}
+      types:
+        behind_the_scenes:
+          one: '%{count} užkulisių funkcija'
+          few: '%{count} užkulisių funkcijos'
+          other: '%{count} užkulisių funkcijų'
+        bloopers:
+          one: '%{count} nevykusio kadro reels'
+          few: '%{count} nevykusio kadro reels'
+          other: '%{count} nevykusių kadrų reels'
+        deleted_scenes:
+          one: '%{count} iškirptų scenų rinkinys'
+          few: '%{count} iškirptų scenų rinkiniai'
+          other: '%{count} iškirptų scenų rinkinių'
+        episode:
+          one: '%{count} specialus siužetas'
+          few: '%{count} specialieji siužetai'
+          other: '%{count} specialiųjų siužetų'
+        live_event:
+          one: '%{count} tiesioginis renginys'
+          few: '%{count} tiesioginiai renginiai'
+          other: '%{count} tiesioginių renginių'
+        movie:
+          one: '%{count} filmas'
+          few: '%{count} filmai'
+          other: '%{count} filmų'
+        other:
+          one: '%{count} kitas priedas'
+          few: '%{count} kiti priedai'
+          other: '%{count} kitų priedų'
+        recap:
+          one: '%{count} pakartojimas'
+          few: '%{count} pakartojimai'
+          other: '%{count} pakartojimų'
+        short:
+          one: '%{count} trumpametražis'
+          few: '%{count} trumpametražiai'
+          other: '%{count} trumpametražių'
+        unaired:
+          one: '%{count} neparodyta serija'
+          few: '%{count} neparodytos serijos'
+          other: '%{count} neparodytų serijų'
   settings:
     account:
       account_settings: Paskyros nustatymai
@@ -5415,3 +5504,22 @@ lt-LT:
     notice_description: Bendradarbiai gali pridėti ir šalinti elementus, juos išdėstyti bei rašyti pastabas.
     title: '%{name} nori pasidalinti su tavimi sąrašu'
     notice_title: '%{name} pakvietė tave bendradarbiauti šiame sąraše'
+  popularity:
+    events:
+      season_premiere: Sezono %{number} premjera
+      title: Svarbios datos
+      video_legend: Išleistas treileris ar tyzeris
+    history_start: Populiarumo istorija siekia %{date}.
+    no_history: Mes kasdien stebime populiarumą nuo %{date}, o %{name} dar nebuvo reitinguojamas.
+    of_board: iš %{count}
+    page_description: Kaip keitėsi %{name} populiarumas TMDB platformoje – diena po dienos.
+    peak_rank: Aukščiausias reitingas
+    ranges:
+      '30': 30 dienų
+      '90': 90 dienų
+      '365': 1 metai
+      all: Viskas
+    rank_value: '#%{rank}'
+    title: Populiarumo istorija
+    top_percent: Geriausi %{percent}
+    unranked: Be reitingo
