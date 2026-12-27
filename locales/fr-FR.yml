@@ -2210,6 +2210,103 @@ fr-FR:
       made_private: Publication marquée comme privée
       made_public: Publication marquée comme publique
       opened: Publication rouverte
+      stopped_watching: Arrêtez de regarder
+      subscribed: Abonné(e)
+      unsubscribed: Non abonné(e)
+      watching: En cours de visionnage
+    content_issues:
+      errors:
+        closed: Le problème de contenu est clôturé.
+        duplicate_of: Indiquez le lien vers le problème de contenu dont il est le doublon.
+        no_rights_claim: La personne à l'origine du signalement ne prétend pas détenir les droits.
+        not_marked_fixed: Personne ne l'a marqué comme corrigé.
+        question: Précisez ce que vous avez besoin de savoir de plus.
+        resolution: Choisissez le motif de la clôture.
+        action: Action inconnue.
+        change_url: Indiquez le lien vers la modification sur TMDB, ou laissez ce champ vide.
+      card:
+        other_open_reports:
+          one: '%{formatted} autre signalement ouvert'
+          many: '%{formatted} autres signalements ouverts'
+          other: '%{formatted} autres signalements ouverts'
+        reports:
+          one: '%{formatted} signalement'
+          many: '%{formatted} signalements'
+          other: '%{formatted} signalements'
+        automatically: Clôturé automatiquement
+        after_fix: Une fois corrigé
+        by: par %{name}
+        changes: Modifications
+        closes_on: Sera clôturé comme corrigé le %{date}
+        duplicate_of: Doublon de
+        edit: Modifier
+        episode: Saison %{season}, épisode %{episode}
+        kinds:
+          award: Récompense
+          keyword: Mot-clé
+          movie: Film
+          person: Personne
+          production_company: Société
+          tv: Émission télévisée
+          tv_network: Diffuseur télévisé
+          collection: Collection
+        no_details: La personne à l'origine du signalement n'a ajouté aucun détail.
+        not_yet: Pas encore
+        step_confirmed: Confirmé
+        step_fixed: Corrigé
+        step_reported: Signalé
+        whats_wrong: Ce qui ne va pas
+      fields:
+        change_link: la modification
+        change_url: Lien vers la modification (facultatif)
+        duplicate_link: le signalement dont il est le doublon
+        duplicate_of: Lien vers le signalement dont il est le doublon
+        message: Ajouter une réponse (facultatif)
+        message_required: Que souhaitez-vous savoir ?
+      actions:
+        confirm_fix: Confirmer la correction
+        dispute_fix: Pas encore corrigé
+        propose_fix: Marquer comme corrigé
+        remove_rights_claim: N'est pas l'ayant droit
+        request_info: Demander plus d'infos
+        resolve: Clôturer le signalement
+      filters:
+        all_items: Tous les éléments
+        all_languages: Toutes les langues
+        all_statuses: Tous les statuts
+        all_types: Tous les types
+        forum_posts: Messages du forum
+        other_items: Autre
+        reported:
+          1y: 12 derniers mois
+          30d: 30 derniers jours
+          90d: 90 derniers jours
+          all: Toutes les dates
+          label: Signalé
+        reporter: Signalé par
+        rights_holder: Provenant d'ayants droit
+        unanswered: Aucune réponse pour l'instant
+      items:
+        oldest: Signalement le plus ancien
+        reports:
+          one: '%{count} signalement'
+          many:
+          other: '%{count} signalements'
+      notices:
+        already_fixed: Clôturé car déjà corrigé %{by}.
+        duplicate_of: 'Clôturé comme doublon de :'
+        fix_proposed: Marqué comme corrigé. Sauf avis contraire de la personne à l'origine du signalement, il sera clôturé comme corrigé le %{date}.
+        needs_info: En attente d'informations complémentaires de la part de la personne à l'origine du signalement.
+        not_an_issue: Clôturé comme n'étant pas un problème %{by}.
+        stale: 'Clôturé pour inactivité : aucune réponse depuis %{years} ans. Répondez pour le rouvrir si le problème persiste.'
+      dialogs:
+        confirm_fix: Clôturer votre signalement comme corrigé ?
+        dispute_fix: Renvoyez-le à l'équipe d'édition. Précisez ce qui ne va toujours pas, si possible.
+        propose_fix: La personne à l'origine du signalement, ou la modération, confirme la correction. Sans réponse sous %{days} jours, il est clôturé comme corrigé.
+        remove_rights_claim: Retire son badge d'ayant droit. La personne à l'origine du signalement en est informée ; précisez la raison, si possible.
+        request_info: La personne à l'origine du signalement en est informée, et il revient à l'équipe d'édition dès qu'elle répond.
+        resolve: La personne à l'origine du signalement est informée du motif de la clôture.
+    admin_actions: Actions d'administration
   dmca_takedown:
     form:
       about_self:
