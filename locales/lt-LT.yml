@@ -185,7 +185,7 @@ lt-LT:
   Extras: Priedai
   FAQ: DUK
   Facts: Faktai
-  Fallback Language: 'Kita galima '
+  Fallback Language: 'Atsarginė kalba'
   Favorite: Mėgstamiausia
   Favorite Movies: Mėgstamiausi filmai
   Favorite TV Shows: Mėgstamiausia TV laida
@@ -1484,9 +1484,7 @@ lt-LT:
     backdrop_oops_message: Oi! Negalite pasirinkti daugiau nei 3 antraštės atvaizdžius.
     backdrop_window_title: Pasirinkite personažo scenovaizdžio nuotrauką
     below_is_example_text: 'Žemiau pateikiamas pavyzdys, kaip atrodys puslapis Betmenas. Peržiūrėkite toliau pateiktą <br> informaciją ir patikrinkite ją prieš įrašydami puslapį ir paleisdami jį į TMDB.'
-    cancel_edits: 'Atšaukti pakeitimus
-
-      '
+    cancel_edits: 'Atšaukti pakeitimus'
     character_backdrop_photo: Personažo scenovaizdžio nuotrauka
     character_bio: Personažo biografija
     character_header_images: Personažo antraštės atvaizdis
@@ -1848,6 +1846,7 @@ lt-LT:
         parts_1: Kokie filmai priklauso šiai kolekcijai?
         seasons_1: Kaip pridėti trūkstamą epizodą?
         seasons_2: Kodėl negaliu pakeisti šio sezono serijų numerių?
+        backdrops_2: Ar ant scenovaizdžio gali būti teksto?
       choose: Turiu omenyje %{name}
       deletion_message: 'Ištrynimo pranešimas: %{name} (%{date})'
       tool_entry_discussions: Skaitant jo diskusijas…
@@ -1921,8 +1920,8 @@ lt-LT:
     - gruodžio
   day: diena
   days:
-    one: dieną
-    few: '%{count} dienas'
+    one: '%{count} diena'
+    few: '%{count} dienos'
     other: '%{count} dienų'
   deleted_content:
     entry_deleted: Įrašas ištrintas
@@ -2097,7 +2096,7 @@ lt-LT:
     back_options:
       back_to_item_with_arrow: "← Atgal į %{item_title}"
       back_to_tmdb_with_arrow: "← Atgal į TMDB"
-      back_with_arrow: "← Atgal "
+      back_with_arrow: "← Atgal"
     categories:
       categories: Kategorijos
       discuss:
@@ -3096,7 +3095,7 @@ lt-LT:
     Casting Associate: Asocijuota aktorių atranka
     Casting Consultant: Aktorių atrankos konsultantas
     Casting Coordinator: Aktorių atrankos koordinatorius
-    Casting Director: 'Aktorių atrankos vadovas '
+    Casting Director: 'Aktorių atrankos vadovas'
     Casting Producer: Aktorių atrankos prodiuseris
     Casting Researcher: Aktorių atrankos tyrėjas
     Catering: Maisto tiekėjas
@@ -3891,7 +3890,7 @@ lt-LT:
       blunt: ''
       bold: ''
       brisk: ''
-      burlesque:
+      burlesque: burleska
       callous: ''
       calm: ''
       candid: ''
@@ -4580,6 +4579,7 @@ lt-LT:
         recap: Pakartojimai
         unaired: Neparodyti epizodai
         uncategorized: Nekategorizuota
+        bloopers: Nevykę kadrai
     tv_show:
       create_season: Sukurk sezoną
       edit:
@@ -5163,9 +5163,9 @@ lt-LT:
         show_adult_content: 'Rodyti suaugusiesiems skirtą turinį?'
         confirm_popup:
           title: 'SVARBU – tai skirta suaugusiesiems'
-          message: ''
-          confirm_button: ''
-          cancel_button: ''
+          message: 'Įjungus šį nustatymą, naršant TMDB gali būti rodoma pagal amžių ribojama medžiaga, įskaitant nuogybes ir atviras seksualines scenas. Sutikdami įgalinti šį nustatymą, patvirtinate, kad esate bent 18 metų amžiaus arba pilnametystės jurisdikcijoje, iš kurios patenkate į svetainę, ir sutinkate žiūrėti nepadorų seksualinį turinį.'
+          confirm_button: 'Taip, man 18 metų arba daugiau'
+          cancel_button: 'Atšaukti, man mažiau nei 18 metų'
     api:
       api: API
       create_page_title: Sukurti naują API raktą
@@ -5177,9 +5177,9 @@ lt-LT:
         directory: Katalogas
         overview: Apžvalga
         regenerate:
-          confirm_text: ''
-          regenerate_key: ''
-          summary_text: ''
+          confirm_text: 'Tai <strong>išjungs</strong> jūsų senąjį API raktą ir sugeneruos naują. Šio veiksmo atšaukti nebus galima. Prieš iš naujo įvesdami slaptažodį, turite <strong>30 sekundžių</strong> patvirtinti šį veiksmą.'
+          regenerate_key: 'Generuoti raktą iš naujo'
+          summary_text: 'Ką tik patekote į <strong>pavojingą zoną</strong>! Jei norite tęsti ir atnaujinti savo API raktą, tai galite padaryti žemiau įvesdami slaptažodį ir patvirtindami atitinkamus veiksmus.'
         sessions: Sesijos
         stats: Statistika
       page_title: Mano API nustatymai
@@ -5243,7 +5243,7 @@ lt-LT:
         favorite: Mėgstamiausi
         rated: Įvertinti
         watchlist: Stebėjimo sąrašas
-      which_list: Į kokį sąrašą importuoti ?
+      which_list: Į kokį sąrašą importuoti?
     navigation:
       account_settings: Paskyros nustatymai
       api: API
@@ -5436,8 +5436,8 @@ lt-LT:
       prompt: ''
     rating:
       clear: ''
-      label: ''
-      prompt: ''
+      label: 'Reitingas'
+      prompt: 'Ką manote apie %{title}?'
       tooltip:
         '0': ''
         '10': ''
@@ -5450,15 +5450,16 @@ lt-LT:
         '70': ''
         '80': ''
         '90': ''
+      pick: Pasirink reitingą
     tone:
       label: ''
       no_results: ''
       prompt:
-        movie: ''
-        tv: ''
+        movie: 'Šis filmas buvo...'
+        tv: 'Šis televizijos serialas buvo...'
       select: ''
     welcome: ''
-    whats_new: ''
+    whats_new: 'Kas naujo?'
     whats_your_vibe: ''
     your_vibe:
       one: ''
@@ -5518,6 +5519,7 @@ lt-LT:
       season_premiere: Sezono %{number} premjera
       title: Svarbios datos
       video_legend: Išleistas treileris ar tyzeris
+      died: Mirė
     history_start: Populiarumo istorija siekia %{date}.
     no_history: Mes kasdien stebime populiarumą nuo %{date}, o %{name} dar nebuvo reitinguojamas.
     of_board: iš %{count}
