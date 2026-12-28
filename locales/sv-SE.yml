@@ -36,7 +36,7 @@ sv-SE:
   Add New Movie: Lägg till en film
   Add New Release: Lägg till utgåva
   Add New Season: Lägg till säsong
-  Add New TV Show: Lägg till en tv-serie
+  Add New TV Show: Lägg till ny tv-serie
   Add Poster: Lägg till affisch
   Add Profile: Lägg till profilbild
   Add Season Regular: Lägg till återkommande säsongsskådespelare
@@ -441,10 +441,10 @@ sv-SE:
   TV Network: TV-Kanal
   TV Recommendations: TV rekommendationer
   TV Show: 'Tv-serie'
-  TV Show Data: TV-serier data
+  TV Show Data: TV-seriedata
   TV Show Results: TV-serieresultat
-  TV Show Status: TV-serie Status
-  TV Show Type: TV-serie Typ
+  TV Show Status: TV-seriestatus
+  TV Show Type: TV-serietyp
   TV Show Watchlist: Bevakningslista för tv-serier
   TV Shows: TV-serier
   TV Shows Airing Today: TV-serier som sänds i dag
@@ -2048,7 +2048,7 @@ sv-SE:
       exclude_adult: 'Exkludera vuxeninnehåll'
       include_adult: 'Inkludera vuxeninnehåll'
       adult_filters: 'Filter för vuxeninnehåll'
-      softcore_content: 'Mjukporr-innehåll'
+      softcore_content: 'Mjukporrinnehåll'
     no_items: Inga objekt hittades som matchade din förfrågan.
     search: Sök
     sort_options:
@@ -4282,7 +4282,7 @@ sv-SE:
         videos:
           no_records: Det finns inga videoklipp tillagda.
         softcore:
-          softcore_movie: 'Mjukporr-film?'
+          softcore_movie: 'Mjukporrfilm?'
       statuses:
         Canceled: Avbruten
         In Production: I produktion
@@ -4430,7 +4430,7 @@ sv-SE:
         episode_type_label: 'Avsnittstyp'
         episode_types:
           finale: 'Säsongsfinal'
-          mid_season: 'Halvsäsongsfinal'
+          mid_season: 'Midsäsongsfinal'
           standard: 'Standard'
         guest_stars:
           no_records: Det finns inga gästskådespelare tillagda.
@@ -4478,7 +4478,7 @@ sv-SE:
           use_suggested_name: Använd föreslaget namn
       episode_label:
         finale: 'Säsongsfinal'
-        mid_season: 'Halvsäsongsfinal'
+        mid_season: 'Midsäsongsfinal'
       episode_selector:
         current_episode: Avsnitt %{season_number}x%{episode_number}
         episode: "%{episode_name} (%{season_number}x%{episode_number})"
@@ -4625,7 +4625,7 @@ sv-SE:
         seasons:
           no_records: Det finns inga säsonger tillagda.
         softcore:
-          softcore_show: 'Softcore TV-serie?'
+          softcore_show: 'Mjukporrserie?'
       episode_groups:
         groups:
           count:
@@ -4808,7 +4808,7 @@ sv-SE:
     popular: Populära
     more: Mer
   no_biography: Vi har inte någon biografi för %{name}.
-  no_cast: Det finns inga skådespelare inlagda för denna %{media_type}. Du kan hjälpa till genom att lägga till några!
+  no_cast: Det finns inga skådespelare tillagda för denna %{media_type}. Du kan hjälpa till genom att lägga till några!
   no_collection_search_results: Det finns ingen samling som stämmer med din sökning.
   no_company_search_results: Det finns inget företag som stämmer med din sökning.
   no_contributors: Inga bidragsgivare hittades.
@@ -4926,15 +4926,15 @@ sv-SE:
     other: "%{count} röster"
   ott:
     available_sentences:
-      ads: 'titta med reklam'
+      ads: 'titta på med reklam'
       buy: 'köpa'
       flatrate: 'streama'
-      free: 'Titta på gratis'
+      free: 'titta på gratis'
       rent: 'hyra'
       sentence: '%{title} är för närvarande tillgänglig att %{available_types} i %{country}.'
     available_snippet:
       flatrate: Finns att streama
-      rent_or_buy: Tillgänglig att hyra och köpa
+      rent_or_buy: Tillgänglig att hyra eller köpa
       summary_sentence: '%{available_snippet} på %{service_name}'
     description: JustWatch gör det lätt att hitta var du lagligt kan titta på dina favoritfilmer och favorit-tv-serier. Besök {justwatch_link} för mer information.
     filters:
