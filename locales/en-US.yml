@@ -1675,7 +1675,11 @@ en-US:
     actor_set:
       one: Set the actor of 1 image.
       other: Set the actor of %{count} images.
+    actors:
+      one: "%{count} actor"
+      other: "%{count} actors"
     add_image: Add Character Image
+    add_versions: Add selected
     adult_title: Credits from adult titles can't be linked to characters.
     already_linked: 'Linked already:'
     also_known_as: Also known as %{names}
@@ -1686,6 +1690,7 @@ en-US:
     character_images: Character Images
     character_page: Character page
     choose_credits: Tick the credits first.
+    choose_versions: Tick the characters first.
     collection: Collection
     collection_hint: The movies this version of them is from, such as The Dark Knight Collection. Its name tells them apart from others with the same name.
     confirm_delete: Delete this character? This can't be undone.
@@ -1705,6 +1710,7 @@ en-US:
     describe: 2. If not, describe them
     filter_titles: Show
     find_title: Find a Title
+    find_version: Find a Character
     from_credit: Their first credit
     has_character: Already linked to a character
     keep_name: A linked credit needs one of its names. Unlink it if none of them are this character.
@@ -1724,11 +1730,14 @@ en-US:
     no_matches: No characters found with that name.
     no_name: No character name to link
     no_titles: No titles yet
+    no_versions: This character isn't grouped with any others yet.
     not_linked: Not linked to a character page
     on_screen: On Screen
     one_character: One character with several names
     one_character_hint: Like Bruce Wayne and Batman. Their names all link to one page.
     only_actor: Only show %{name}
+    other_versions: Other Versions
+    remove_version: Remove
     search_first: 1. Does this version of them have a page already?
     select_all: Select all
     set_actor: Played by…
@@ -1740,6 +1749,7 @@ en-US:
     suggestions: Suggestions
     suggestions_intro: Credits with the same name, from the same actor, movie collection or TV show. Tick the ones that are this version of the character.
     suggestions_step: 3. Are these them too?
+    this_page: This page
     titles: Movies & TV Shows
     undated: No date yet
     unlink: Unlink
@@ -1747,6 +1757,9 @@ en-US:
     upload_images_of: Upload Images of %{name}
     version: Version
     version_hint: 'Only when the collection isn''t enough to tell them apart, or there isn''t one, such as Batman: The Animated Series.'
+    version_suggestions_intro: Characters with the same name. Tick the ones that are other versions of this one. If one is grouped already, the rest of its group comes along.
+    versions: Versions
+    versions_intro: The same character in different movies and TV shows, like Christian Bale's Batman and Robert Pattinson's. Each keeps a page of its own, and links to the others.
     which_are_them: Which of the others are them too?
     which_names: Which names are the character?
     who_is: Who is “%{name}”?
