@@ -1696,7 +1696,7 @@ en-US:
     collection: Collection
     collection_hint: The movies this version of them is from, such as The Dark Knight Collection. Its name tells them apart from others with the same name.
     confirm_delete: Delete this character? This can't be undone.
-    confirm_merge: Merge this character? This can't be undone.
+    confirm_merge: Merge this character into %{name}? This can't be undone.
     confirm_split: Split this page? The credits and images move to the new pages right away.
     confirm_unlink: Unlink this credit from the character?
     contents: Contents
@@ -1722,9 +1722,10 @@ en-US:
     linked_credits: Linked Credits
     loading: Loading…
     merge: Merge Into Another Character
-    merge_id: The other character's ID
-    merge_intro: Moves this character's credits and images to the other one, then deletes this one with its names and biographies.
+    merge_into: Merge into this one
+    merge_intro: For two pages of the same version of a character. This one's credits, images and names move to the other one, with its biography in the languages the other has none in. Then this one is deleted.
     name_hint: The name they're best known by, such as Batman rather than Bruce Wayne / Batman.
+    name_or_id: Name or ID
     new_page: "New page %{number}"
     no_actor: Not tagged
     no_appearances: We don't have any movies or TV shows for this character yet.
