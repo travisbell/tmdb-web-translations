@@ -1679,6 +1679,7 @@ en-US:
       one: "%{count} actor"
       other: "%{count} actors"
     add_image: Add Character Image
+    add_page: Add a page
     add_versions: Add selected
     adult_title: Credits from adult titles can't be linked to characters.
     already_linked: 'Linked already:'
@@ -1690,11 +1691,13 @@ en-US:
     character_images: Character Images
     character_page: Character page
     choose_credits: Tick the credits first.
+    choose_split: Choose what moves to a new page first.
     choose_versions: Tick the characters first.
     collection: Collection
     collection_hint: The movies this version of them is from, such as The Dark Knight Collection. Its name tells them apart from others with the same name.
     confirm_delete: Delete this character? This can't be undone.
     confirm_merge: Merge this character? This can't be undone.
+    confirm_split: Split this page? The credits and images move to the new pages right away.
     confirm_unlink: Unlink this credit from the character?
     contents: Contents
     create: Create Character Page
@@ -1722,6 +1725,7 @@ en-US:
     merge_id: The other character's ID
     merge_intro: Moves this character's credits and images to the other one, then deletes this one with its names and biographies.
     name_hint: The name they're best known by, such as Batman rather than Bruce Wayne / Batman.
+    new_page: "New page %{number}"
     no_actor: Not tagged
     no_appearances: We don't have any movies or TV shows for this character yet.
     no_cast: There are no other cast credits on this title.
@@ -1732,11 +1736,14 @@ en-US:
     no_titles: No titles yet
     no_versions: This character isn't grouped with any others yet.
     not_linked: Not linked to a character page
+    nothing_chosen: Nothing chosen yet
+    nothing_to_split: A page needs at least two credits before it can be split.
     on_screen: On Screen
     one_character: One character with several names
     one_character_hint: Like Bruce Wayne and Batman. Their names all link to one page.
     only_actor: Only show %{name}
     other_versions: Other Versions
+    page_per_actor: A page for each actor
     remove_version: Remove
     search_first: 1. Does this version of them have a page already?
     select_all: Select all
@@ -1746,6 +1753,12 @@ en-US:
       other: Who's playing them in these %{count} images?
     several_characters: Different characters
     several_characters_hint: They each have a page of their own. Once you've created this one, you can go on to the next.
+    several_pages: Several pages
+    split: Split
+    split_credits: Who goes where?
+    split_intro: Give each version of this character a page of its own. The new pages get the same names, and the images of the actors who move there. The biography stays on this one. Nothing changes until you press Split, and the pages are then grouped as versions of each other.
+    split_titles: Title by title
+    stays_here: Stays here
     suggestions: Suggestions
     suggestions_intro: Credits with the same name, from the same actor, movie collection or TV show. Tick the ones that are this version of the character.
     suggestions_step: 3. Are these them too?
