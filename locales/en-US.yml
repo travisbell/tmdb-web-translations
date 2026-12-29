@@ -1678,6 +1678,10 @@ en-US:
     add_image: Add Character Image
     adult_title: Credits from adult titles can't be linked to characters.
     already_linked: 'Linked already:'
+    also_known_as: Also known as %{names}
+    alternative_names_hint: The other names they go by, one on each line, such as Bruce Wayne for Batman.
+    another_name: '%{name} is them too'
+    best_known_as: Which name are they best known by?
     cast_view: Show the cast by
     character_images: Character Images
     character_page: Character page
@@ -1689,9 +1693,11 @@ en-US:
     confirm_unlink: Unlink this credit from the character?
     contents: Contents
     create: Create Character Page
+    create_for: Who is this page for?
     create_intro: 'Each version of a character has its own page: Christian Bale''s Batman and Robert Pattinson''s are two. When another actor takes over the role in the same story, like Dumbledore in the Harry Potter movies, it''s still one page.'
     create_page: Create Page
     create_tooltip: A character's page shows everyone who's played them and everything they're in. If they have one already, you can choose it next.
+    created_next: '%{name} has a page now. Next: %{next}'
     credited_as: as %{name}
     credits: Credits
     decade: '%{decade}s'
@@ -1701,6 +1707,7 @@ en-US:
     find_title: Find a Title
     from_credit: Their first credit
     has_character: Already linked to a character
+    keep_name: A linked credit needs one of its names. Unlink it if none of them are this character.
     link_instead: This is them
     link_selected: Link selected
     linked_credits: Linked Credits
@@ -1719,6 +1726,8 @@ en-US:
     no_titles: No titles yet
     not_linked: Not linked to a character page
     on_screen: On Screen
+    one_character: One character with several names
+    one_character_hint: Like Bruce Wayne and Batman. Their names all link to one page.
     only_actor: Only show %{name}
     search_first: 1. Does this version of them have a page already?
     select_all: Select all
@@ -1726,6 +1735,8 @@ en-US:
     set_actor_prompt:
       one: Who's playing them in this image?
       other: Who's playing them in these %{count} images?
+    several_characters: Different characters
+    several_characters_hint: They each have a page of their own. Once you've created this one, you can go on to the next.
     suggestions: Suggestions
     suggestions_intro: Credits with the same name, from the same actor, movie collection or TV show. Tick the ones that are this version of the character.
     suggestions_step: 3. Are these them too?
@@ -1736,7 +1747,9 @@ en-US:
     upload_images_of: Upload Images of %{name}
     version: Version
     version_hint: 'Only when the collection isn''t enough to tell them apart, or there isn''t one, such as Batman: The Animated Series.'
-    which_name: Which name is the character?
+    which_are_them: Which of the others are them too?
+    which_names: Which names are the character?
+    who_is: Who is “%{name}”?
   character name: Character Name
   collection_includes: Includes %{movie_titles}
   confirm_delete: Are you sure you want to delete this record?
