@@ -50,7 +50,7 @@ ca-ES:
   Add to Watchlist: Afegeix a la llista de seguiment
   Add to list: Afegeix a la llista
   Add to your favorite list: Afegiu a la llista de preferits
-  Add to your watchlist: Afegiu a la llista de seguiment
+  Add to your watchlist: Afegeix a la llista de seguiment
   Added By: Afegit per
   Added to Watchlist: S'ha afegit a la llista de seguiment
   Adding & Editing Content: Afegint i editant el contingut
@@ -471,7 +471,7 @@ ca-ES:
   Translate Person: Tradueix artista
   Translate TV Series: Tradueix sèrie de TV
   Translated Name: Nom traduït
-  Translated Overview: Resum traduït
+  Translated Overview: Sinopsi traduïda
   Translated Tagline: Eslògan traduït
   Translated Title: Títol traduït
   Translation: Traducció
@@ -1844,6 +1844,9 @@ ca-ES:
       tool_find_entry: S'està cercant “%{query}”…
       tool_get_entry: S'està revisant l'entrada…
       tool_reference_list: S'estan revisant els valors permesos…
+    character:
+      character: Personatges
+      character_bible: Guia de personatges
   contribution_type:
     character_appearance: Aparició del personatge
     movie: Pel·lícula
@@ -5552,3 +5555,127 @@ ca-ES:
     decline: Declina
     notice_description: Els col·laboradors poden afegir i eliminar elements, organitzar-los i escriure notes.
     notice_title: '%{name} us ha convidat per a col·laborar a la llista'
+  characters:
+    decade: anys %{decade}
+    no_actor: No etiquetat
+    one_character: Un personatge amb diversos noms
+    suggestions_intro: Crèdits amb el mateix nom, del mateix actor, col·lecció de pel·lícules o sèrie de televisió. Marqueu els que corresponguin a aquesta versió del personatge.
+    choose_split: Trieu primer què es trasllada a una pàgina nova.
+    delete_intro: Elimina permanentment aquest personatge i les seves imatges. Els crèdits vinculats (%{count}) es mantenen tal com estan, sense un personatge.
+    no_appearances: Encara no hi ha cap pel·lícula ni sèrie de televisió per a aquest personatge.
+    one_character_hint: Com Bruce Wayne i Batman. Tots els seus noms enllacen a una mateixa pàgina.
+    suggestions_step: 3. També són aquests?
+    actor_images:
+      one: '%{count} imatge'
+      many: '%{count} imatges'
+      other: '%{count} imatges'
+    choose_versions: Marqueu primer els personatges.
+    describe: 2. Si no, descriviu-los
+    no_cast: No hi ha altres crèdits de repartiment en aquest títol.
+    only_actor: Mostra només %{name}
+    this_page: Aquesta pàgina
+    choose_credits: Marqueu primer els crèdits.
+    filter_titles: Sèrie
+    other_versions: D'altres versions
+    title_set:
+      one: Estableix el títol d'una imatge.
+      many: Estableix el títol de %{count} imatges.
+      other: Estableix el títol de %{count} imatges.
+    collection: Col·lecció
+    find_title: Cerca un títol
+    page_per_actor: Una pàgina per a cada intèrpret
+    remove_version: Elimina
+    titles: Pel·lícules i sèries
+    add_image: Afegeix una imatge del personatge
+    collection_hint: Les pel·lícules de les quals prové aquesta versió, com ara El cavaller fosc. El seu nom permet distingir-les d'altres que tinguin el mateix nom.
+    find_version: Cerca un personatge
+    search_first: 1. Aquesta versió ja té una pàgina?
+    undated: Encara no hi ha cap data
+    add_page: Afegeix una pàgina
+    from_credit: El seu primer crèdit
+    select_all: Selecciona-ho tot
+    unlink: Desvincula
+    add_versions: Afegeix el seleccionat
+    confirm_merge: Desitgeu fusionar aquest personatge a %{name}? Aquesta acció no es pot desfer.
+    set_actor: Interpretat per…
+    upload_images: Puja imatges de personatges
+    adult_title: Els crèdits de títols per a adults no es poden vincular a personatges.
+    confirm_delete: Desitgeu eliminar aquest persona? Aquesta acció no es pot desfer.
+    has_character: Ja està vinculat a un personatge
+    set_actor_prompt:
+      one: Qui els interpreta en aquesta imatge?
+      many: Qui els interpreta en aquestes %{count} imatges?
+      other: Qui els interpreta en aquestes %{count} imatges?
+    upload_images_of: Puja imatges de %{name}
+    version: Versió
+    already_linked: 'Ja enllaçat:'
+    confirm_split: Desitgeu dividir aquesta pàgina? Els crèdits i les imatges es traslladaran immediatament a les pàgines noves.
+    keep_name: Un crèdit vinculat requereix un dels seus noms. Desvinculeu-lo si cap d'aquests no correspon a aquest personatge.
+    set_title: De…
+    version_hint: "Només quan la col·lecció no és suficient per a distingir-los, o bé quan no n'hi ha cap, com és el cas de Batman: The Animated Series."
+    all_versions: Totes les versions
+    confirm_unlink: Desitgeu desvincular aquest crèdit del personatge?
+    link_instead: És ell
+    no_credits: Encara no hi ha crèdits vinculats a aquest personatge. Trieu un títol a continuació per seleccionar-los.
+    set_title_prompt:
+      one: De quin títol prové aquesta imatge?
+      many: De quin títol provenen aquestes %{count} imatges?
+      other: De quin títol provenen aquestes %{count} imatges?
+    version_suggestions_intro: Personatges amb el mateix nom. Marqueu els que siguin altres versions d'aquest. Si algun ja està agrupat, la resta del seu grup també s'hi inclou.
+    also_known_as: També conegut com a %{names}
+    contents: Continguts
+    link_selected: Enllaç seleccionat
+    no_images: No hi ha imatges de personatges afegides a aquesta entrada.
+    several_characters: Personatges diferents
+    versions: Versions
+    alternative_names_hint: Els altres noms amb què es coneixen, un a cada línia, com ara Bruce Wayne per a Batman.
+    create: Crea la pàgina del personatge
+    linked_credits: Crèdits enllaçats
+    no_matches: No s'ha trobat cap personatge amb aquest nom.
+    several_characters_hint: Cadascun té la seva pròpia pàgina. Un cop hàgiu creat aquesta, podreu passar a la següent.
+    versions_intro: El mateix personatge en diferents pel·lícules i sèries de televisió, com ara el Batman de Christian Bale i el de Robert Pattinson. Cadascun té la seva pròpia pàgina, amb enllaços als altres.
+    actors:
+      one: '%{count} intèrpret'
+      many: '%{count} intèrprets'
+      other: '%{count} intèrprets'
+    create_for: Per a qui és aquesta pàgina?
+    loading: S'està carregant…
+    no_name: Cap nom de personatge per a enllaçar
+    several_pages: Diverses pàgines
+    which_are_them: Quins dels altres també són ells?
+    actor_set:
+      one: Defineix l'intèrpret d'1 imatge.
+      many: Defineix l'intèrpret de %{count} imatges.
+      other: Defineix l'intèrpret de %{count} imatges.
+    create_intro: "Cada versió d'un personatge té la seva pròpia pàgina: el Batman de Christian Bale i el de Robert Pattinson en són dos exemples. Quan un altre actor assumeix el paper dins la mateixa història —com passa amb Dumbledore a les pel·lícules de Harry Potter—, es manté una única pàgina."
+    merge: Fusiona amb un altre personatge
+    no_titles: Encara no hi ha títols
+    split: Divideix
+    which_names: Quins noms corresponen al personatge?
+    another_name: '%{name} també és ell'
+    create_page: Crea la pàgina
+    merge_into: Fusiona en aquest d'aquí
+    no_versions: Aquest personatge encara no està agrupat amb cap altre.
+    split_credits: Qui va on?
+    who_is: Qui és «%{name}»?
+    best_known_as: Per quin nom són més coneguts?
+    create_tooltip: La pàgina d'un personatge mostra totes les persones que l'han interpretat i totes les obres en què apareix. Si ja en té una, podeu triar-la a continuació.
+    merge_intro: "Per a dues pàgines de la mateixa versió d'un personatge: els crèdits, les imatges i els noms d'una es traslladen a l'altra, juntament amb la biografia en els idiomes que falten en aquesta segona pàgina. Després, la primera pàgina s'elimina."
+    not_linked: No està vinculat a una pàgina de personatge
+    split_intro: Crea una pàgina pròpia per a cada versió d'aquest personatge. Les noves pàgines reben els mateixos noms, i s'hi traslladen les imatges dels actors i els títols. La biografia es manté en aquesta pàgina. No es produeix cap canvi fins que pitgeu «Divideix» i aleshores les pàgines queden agrupades com a versions les unes de les altres.
+    cast_view: Mostra el repartiment per
+    created_next: '%{name} ja té una pàgina. Següent: %{next}'
+    name_hint: El nom pel qual és més conegut, com ara Batman en lloc de Bruce Wayne / Batman.
+    nothing_chosen: Encara no s'ha triat res
+    split_titles: Títol per títol
+    character_images: Imatges del personatge
+    credited_as: com a %{name}
+    name_or_id: Nom o ID
+    nothing_to_split: Una pàgina necessita almenys dos crèdits abans de poder ser dividida.
+    stays_here: Roman aquí
+    character_page: Pàgina del personatge
+    credits: Crèdits
+    new_page: Pàgina nova %{number}
+    on_screen: En pantalla
+    suggestions: Suggeriments
+  Translate Character: Tradueix el personatge
