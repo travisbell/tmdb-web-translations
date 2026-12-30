@@ -33,7 +33,7 @@ sv-SE:
   Add Network: Lägg till Kanal
   Add New Award: 'Lägg till ny utmärkelse'
   Add New Episode: Lägg till nytt avsnitt
-  Add New Movie: Lägg till en film
+  Add New Movie: Lägg till ny film
   Add New Release: Lägg till utgåva
   Add New Season: Lägg till säsong
   Add New TV Show: Lägg till ny tv-serie
@@ -1830,6 +1830,9 @@ sv-SE:
       tool_find_entry: Letar efter ”%{query}”…
       tool_get_entry: Kontrollerar posten…
       tool_reference_list: Kontrollerar tillåtna värden…
+    character:
+      character: Karaktärer
+      character_bible: Karaktärsbibel
   contribution_type:
     character_appearance: 'Karaktärens utseende'
     movie: Film
@@ -4819,7 +4822,7 @@ sv-SE:
   no_episode_images: Inga avsnittsbilder har lagts till.
   no_favorite_movies:
     current_user: Du har inte några favorit filmer.
-    public: "%{username} har inte några favorit filmer."
+    public: "%{username} har inte några favoritfilmer."
   no_favorite_tv_shows:
     current_user: Du har inte lagt till några favorit-tv-serier.
     public: "%{username} har inga favorit-tv-serier."
@@ -4965,10 +4968,10 @@ sv-SE:
     view_offers: Visa erbjudanden
     watch_now: Titta Nu
     watch_on:
-      ads: Titta på %{name} hos %{provider_name}
+      ads: Titta på %{name} på %{provider_name}
       buy: Köp %{name} från %{provider_name}
-      flatrate: Titta på %{name} hos %{provider_name}
-      free: Titta på %{name} hos %{provider_name}
+      flatrate: Titta på %{name} på %{provider_name}
+      free: Titta på %{name} på %{provider_name}
       rent: Hyr %{name} från %{provider_name}
     where_to_watch: Var man kan streama
   pagination:
@@ -5505,7 +5508,7 @@ sv-SE:
     choose_split: Välj vad som ska flyttas till en ny sida först.
     choose_versions: Markera karaktärerna först.
     collection: Samling
-    collection_hint: Filmerna som den här versionen av dem kommer från, till exempel The Dark Knight-samlingen. Namnet skiljer dem från andra med samma namn.
+    collection_hint: Filmerna som den här versionen av karaktären kommer från, till exempel The Dark Knight-samlingen. Dess namn skiljer den från andra med samma namn.
     confirm_delete: Ta bort den här karaktären? Detta går inte att ångra.
     confirm_merge: Sammanfoga den här karaktären med %{name}? Detta går inte att ångra.
     confirm_split: Dela upp den här sidan? Medverkande och bilder flyttas till de nya sidorna direkt.
@@ -5518,14 +5521,14 @@ sv-SE:
     create_tooltip: En karaktärssida visar alla som har spelat karaktären samt allt den förekommer i. Om det redan finns en sådan kan du välja den härnäst.
     created_next: '%{name} har en sida nu. Nästa: %{next}'
     credited_as: som %{name}
-    credits: Medverkande
+    credits: Medverkanden
     decade: '%{decade}-talet'
     delete_intro: Tar permanent bort denna karaktär och dess bilder. Dess länkade medverkanden (%{count}) förblir oförändrade, utan någon karaktär.
-    describe: 2. Om inte, beskriv dem
+    describe: 2. Om inte, beskriv karaktären
     filter_titles: Visa
     find_title: Hitta en titel
     find_version: Hitta en karaktär
-    from_credit: Deras första medverkan
+    from_credit: Karaktärens första medverkan
     has_character: Redan länkad till en karaktär
     keep_name: En länkad medverkan behöver ett av sina namn. Ta bort länken om inget av dem tillhör den här karaktären.
     link_instead: Det här är dem
@@ -5557,9 +5560,45 @@ sv-SE:
     other_versions: Andra versioner
     page_per_actor: En sida för varje skådespelare
     remove_version: Ta bort
-    search_first: 1. Har den här versionen av dem redan en sida?
+    search_first: 1. Har den här versionen av karaktären en sida redan?
     select_all: Välj alla
     set_actor: Spelad av…
     set_actor_prompt:
       one: Vem spelar dem på den här bilden?
       other: Vem spelar dem på dessa %{count} bilder?
+    several_characters: Olika karaktärer
+    several_characters_hint: De har var sin egen sida. När du har skapat den här kan du gå vidare till nästa.
+    several_pages: Flera sidor
+    split: Dela upp
+    split_credits: Vem går vart?
+    split_intro: Ge varje version av denna karaktär en egen sida. De nya sidorna får samma namn, och bilderna på skådespelarna samt titlarna flyttas dit. Biografin stannar kvar på den här sidan. Ingenting ändras förrän du trycker på ”Dela upp”, varefter sidorna grupperas som versioner av varandra.
+    set_title: Från…
+    split_titles: Titel för titel
+    stays_here: Stannar här
+    suggestions: Förslag
+    suggestions_intro: Medverkanden med samma namn, från samma skådespelare, filmsamling eller tv-serie. Markera de som avser denna version av karaktären.
+    set_title_prompt:
+      one: Från vilken titel kommer den här bilden?
+      other: Från vilken titel kommer dessa %{count} bilder?
+    suggestions_step: Är det här också dem?
+    this_page: Denna sida
+    title_set:
+      one: Ange titeln för 1 bild.
+      other: Ange titeln för %{count} bilder.
+    titles: Filmer och TV-serier
+    undated: Inget datum än
+    unlink: Ta bort länk
+    upload_images: Ladda upp karaktärsbilder
+    upload_images_of: Ladda upp bilder på %{name}
+    version: Version
+    version_hint: 'Endast när samlingen inte räcker till för att skilja dem åt, eller när det inte finns någon samling alls, som i fallet med Batman: The Animated Series.'
+    version_suggestions_intro: Karaktärer med samma namn. Markera de som är andra versioner av den här. Om en karaktär redan ingår i en grupp, följer resten av gruppen med.
+    versions: Versioner
+    versions_intro: Samma karaktär i olika filmer och tv-serier, som Christian Bales Batman och Robert Pattinsons. Var och en har en egen sida, med länkar till de andra.
+    which_are_them: Vilka av de andra är dem också?
+    which_names: Vilka namn är karaktären?
+    who_is: Vem är ”%{name}”?
+    any_title: Valfri titel
+    from: Från
+    linked_credit_name: Den här krediteringen är kopplad till %{character}s sida, så bara en moderator kan ta bort %{names} från dess namn.
+    linked_credit_removal: Denna kreditering är kopplad till %{character}s sida, så endast en moderator kan ta bort den.
