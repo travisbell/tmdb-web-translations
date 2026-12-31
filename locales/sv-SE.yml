@@ -4730,6 +4730,13 @@ sv-SE:
         '10767': 'uppriktigt'
         '10768': 'politiskt laddat'
         '10770': 'gjort-för-TV'
+    collection_position:
+      current: Du är här
+      next: Nästa
+      next_title: 'Nästa: %{title}'
+      number: '%{number} av %{total}'
+      previous: Föregående
+      previous_title: 'Föregående: %{title}'
   message_templates:
     help_translate:
       message: |-
@@ -4936,7 +4943,7 @@ sv-SE:
       rent: 'hyra'
       sentence: '%{title} är för närvarande tillgänglig att %{available_types} i %{country}.'
     available_snippet:
-      flatrate: Finns att streama
+      flatrate: Finns att Streama
       rent_or_buy: Tillgänglig att hyra eller köpa
       summary_sentence: '%{available_snippet} på %{service_name}'
     description: JustWatch gör det lätt att hitta var du lagligt kan titta på dina favoritfilmer och favorit-tv-serier. Besök {justwatch_link} för mer information.
@@ -4968,10 +4975,10 @@ sv-SE:
     view_offers: Visa erbjudanden
     watch_now: Titta Nu
     watch_on:
-      ads: Titta på %{name} på %{provider_name}
+      ads: Streama %{name} på %{provider_name}
       buy: Köp %{name} från %{provider_name}
-      flatrate: Titta på %{name} på %{provider_name}
-      free: Titta på %{name} på %{provider_name}
+      flatrate: Streama %{name} på %{provider_name}
+      free: Streama %{name} på %{provider_name}
       rent: Hyr %{name} från %{provider_name}
     where_to_watch: Var man kan streama
   pagination:
@@ -5602,3 +5609,4 @@ sv-SE:
     from: Från
     linked_credit_name: Den här krediteringen är kopplad till %{character}s sida, så bara en moderator kan ta bort %{names} från dess namn.
     linked_credit_removal: Denna kreditering är kopplad till %{character}s sida, så endast en moderator kan ta bort den.
+    tilt_to_move: Tilta för att flytta
