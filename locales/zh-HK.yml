@@ -3,7 +3,7 @@ zh-HK:
   API: API
   API Access Token: API 訪問金鑰
   API Details: API 詳細資訊
-  API Documentation: ''
+  API Documentation: 'API 文件'
   API Key: API Key
   API Libraries: API 函式庫
   API Overview: API 概覽
@@ -78,7 +78,7 @@ zh-HK:
   Are you sure?: 您確定嗎？
   Attributes: 屬性
   Auto: 自動
-  Awards: ''
+  Awards: '獎項'
   Back to top: 回到頂端
   Backdrop Card View: 背景卡片檢視
   Bad Image: 不良圖片
@@ -88,7 +88,7 @@ zh-HK:
   Blocked Users: 已封鎖使用者
   Blog: 網誌
   Branding: 品牌
-  Budget: 電影成本
+  Budget: 預算
   Cancel: 取消
   Cast: 演員陣容
   Categories: 類別
@@ -114,8 +114,8 @@ zh-HK:
   Content Score: 完成度
   Continue: 繼續
   Contribution leaders for the week of: '本週最佳貢獻者'
-  Convert to Collection?: 轉化為系列綱領？
-  Convert to Movie?: ''
+  Convert to Collection?: 轉換為系列？
+  Convert to Movie?: '轉換為電影？'
   Country: 國家
   Create: 建立
   Create App: 建立程式
@@ -156,7 +156,7 @@ zh-HK:
   Discover New TV Shows: 探索新電視節目
   Discussions: 討論
   Documentation: 文件
-  Duplicate: 資料重復
+  Duplicate: 資料重複
   Edit: 編輯
   Edit App: 程式編輯
   Edit Data: 編輯資料
@@ -303,7 +303,7 @@ zh-HK:
   Offline Databases: 離線資料庫
   Ok: ''
   Optional: ''
-  Origin Country: 發源地
+  Origin Country: 出品地區
   Original Air Date: 原播出日期
   Original Language: 原始語言
   Original Movie Language: 原始電影語言
@@ -379,7 +379,7 @@ zh-HK:
   Resend Activation Email: 重送啟用信件
   Reset: 重置
   Reset Password: 重設密碼
-  Revenue: 收入
+  Revenue: 票房
   Runtime: 片長
   Save: 儲存
   Search: 搜尋
@@ -417,8 +417,8 @@ zh-HK:
   Sort Regular Cast: 排序常態演員
   Source Key: 主要來源
   Specials: 特別篇
-  Spoken Languages: 口語
-  Stage Name: ''
+  Spoken Languages: 對白語言
+  Stage Name: '藝名'
   State: 省
   Stats: 統計
   Status: 狀態
@@ -440,7 +440,7 @@ zh-HK:
   TV: 電視
   TV Network: 電視網絡
   TV Recommendations: 建議的電視節目
-  TV Show: ''
+  TV Show: '電視節目'
   TV Show Data: 電視節目資料
   TV Show Results: 電視節目搜尋結果
   TV Show Status: 節目狀態
@@ -471,7 +471,7 @@ zh-HK:
   Translated Name: 所選區域的官方名稱
   Translated Overview: 概覽
   Translated Tagline: 該區海報口號
-  Translated Title: 所選區域的官方標題
+  Translated Title: 所選地區的官方譯名
   Translation: ''
   Translations: 翻譯
   Type: 類型
@@ -744,7 +744,7 @@ zh-HK:
   api_session:
     3rd_party_request: 第三方認證請求
     account_required:
-      need_account: 您需要登錄才能繼續！
+      need_account: 您需要登入才能繼續！
       title: 需要一個帳號
     approved_session: 您已許可%{application_name}，請關閉本視窗。
     continue: 如果您想要繼續，請點選同意按鈕；若不繼續，請直接關閉本視窗。
@@ -782,9 +782,9 @@ zh-HK:
     tv_series_status: 電視節目狀態
   average edits per day: 每日平均編輯量
   awards:
-    add_nomination: ''
+    add_nomination: '新增提名'
     admin:
-      delete: ''
+      delete: '刪除獎項'
     air_date:
       future: ''
       past: ''
@@ -1635,7 +1635,7 @@ zh-HK:
     title_drag_info: ''
     total_Results: ''
     total_appearance: ''
-    total_budget: ''
+    total_budget: '總預算'
     translations_language: ''
     try_again: ''
     tv: ''
@@ -2397,15 +2397,15 @@ zh-HK:
   images:
     confirm_delete: 確定要刪除圖片嗎？
     upload_criteria:
-      '1': 上傳圖片最大解析度為 2000x3000
-      '2': 上傳圖片最小解析度為 500x750
-      '3': 上傳圖片長寬比為 1:1.5 (2:3)
-      '4': 上傳圖片最大解析度為 3840x2160
-      '5': 上傳圖片最小解析度為 400x225
-      '6': 上傳圖片長寬比為 16x9 (1.78:1) 或 4:3
-      '7': 上傳圖片最小解析度為 1280x720
-      '8': 上傳圖片長寬比為 16x9 (1.78:1)
-      '9': 上傳圖片最小解析度為 300x450
+      '1': 最高解析度為 2000x3000
+      '2': 最低解析度為 500x750
+      '3': 長寬比為 1:1.5 (2:3)
+      '4': 最高解析度為 3840x2160
+      '5': 最低解析度為 400x225
+      '6': 長寬比為 16:9 (1.78:1) 或 4:3
+      '7': 最低解析度為 1280x720
+      '8': 長寬比為 16:9 (1.78:1)
+      '9': 最低解析度為 300x450
       backdrops_must_meet: 背景圖片必須符合以下標準：
       episode_stills_must_meet: 影集劇照必須符合以下標準：
       headshots_must_meet: ''
@@ -2414,11 +2414,11 @@ zh-HK:
       read_guidelines: 請隨時留意我們的更新資訊。<a href="%{link}" target="_blank" rel="noopener">圖片貢獻指南</a>.
       tip: 若您的瀏覽器支援，您可直接拖拉檔案至下面區域以供上傳圖片。若瀏覽器無支援，請點擊「選擇檔案...」按鈕並選擇圖片以供上傳。
     uploader:
-      aspect_ratio: ''
-      aspect_ratio_both: ''
-      file_type: ''
-      max_res: ''
-      min_res: ''
+      aspect_ratio: '長寬比為 %{ratio}'
+      aspect_ratio_both: '長寬比為 %{ratio_first} 或 %{ratio_second}'
+      file_type: '檔案格式為 %{file_type}'
+      max_res: '最高解析度為 %{res}'
+      min_res: '最低解析度為 %{res}'
       read_guidelines: 請隨時留意我們的更新資訊。<a href="%{link}" target="_blank" rel="noopener">圖片貢獻指南</a>.<br>請注意，禁止提交使用人工智慧生成或編輯的同人作品及藝術作品。我們對「同人作品」的定義請參閱 <a href="/bible/image/59f7582c9251416e7100005f#6b0f2d8bc3be643abc0b1a53" target="_blank" rel="noopener">此處</a>。
       tip: 若您的瀏覽器支援，您可直接拖拉檔案至下面區域以供上傳圖片。若瀏覽器無支援，請點擊「選擇檔案...」按鈕並選擇圖片以供上傳。
       type_backdrops: ''
@@ -3614,7 +3614,7 @@ zh-HK:
     public: 公開
     select_this_image: 選擇此圖片
     show_comments: ''
-    total_revenue: 票房總收入
+    total_revenue: 總票房
     total_runtime: 總播映時間
     use_grid_view: ''
     use_list_view: ''
@@ -3756,7 +3756,7 @@ zh-HK:
         production_companies: 根據製作公司做搜尋...
       release_date:
         locked: ''
-      runtime_in_minutes: ''
+      runtime_in_minutes: '片長（分鐘）'
       success_fields_locked: 此區域已鎖定
       tagline:
         add_tagline: ''
@@ -3766,16 +3766,16 @@ zh-HK:
         no_taglines: ''
         not_found: ''
         primary: ''
-        taglines: 副標題
+        taglines: 標語
         unable_to_delete: ''
       tooltips:
         adult: 一般來說，此標記僅用於色情內容。請參閱<a href="/bible/movie#59f73b759251416e71000004">貢獻指南</a>以取得更多資訊。
         bible: 有關編輯 TMDB 資訊，若需要幫助請點擊 '?' 按鈕
         character: ''
-        homepage: 僅開放官方網站登錄，不包含粉絲專頁
+        homepage: 僅限官方網站，不接受粉絲專頁。
         logo_format: 支援 SVG 與 PNG 格式。建議使用 SVG 格式，此格式為像素獨立特性。
         original_title: 原始標題的項目，通常與「原始語言」欄位的語言類型相吻合。
-        overview: 請努力精簡、避免劇透。拜托!!!!!!!!
+        overview: 撰寫簡介時，請盡量簡短精練，避免劇透。
         social_links: 社群連結只能是認證過的官方網站，目前還不允許粉絲專業。
         softcore: ''
         video: ''
@@ -3791,7 +3791,7 @@ zh-HK:
       visit_instagram: 造訪 Instagram
       visit_justwatch: 造訪 JustWatch
       visit_tiktok: ''
-      visit_twitter: 造訪 Twitter
+      visit_twitter: 造訪 X
       visit_youtube: ''
     genre:
       movie_page_title: "%{name} 的電影"
@@ -3980,18 +3980,18 @@ zh-HK:
           logged_in: 目前沒有關於%{title}的推薦評論，您有興趣<a href="%{url}">寫一個評論</a>嗎?
           public: 目前沒有關於%{title}的推薦評論
     translations:
-      add_biography: ''
-      add_homepage: ''
-      add_name: ''
-      add_overview: ''
-      add_runtime: ''
-      add_tagline: ''
-      add_title: ''
-      biography: ''
-      name: ''
-      overview: ''
-      taglines: ''
-      title: ''
+      add_biography: '新增生平簡介'
+      add_homepage: '新增官方網站'
+      add_name: '新增名稱'
+      add_overview: '新增簡介'
+      add_runtime: '新增片長'
+      add_tagline: '新增標語'
+      add_title: '新增標題'
+      biography: '生平簡介'
+      name: '名稱'
+      overview: '簡介'
+      taglines: '標語'
+      title: '標題'
     tv_episode:
       edit:
         episode_type_confirm: ''
@@ -4098,11 +4098,11 @@ zh-HK:
         Returning Series: 最新一季上映中
       types:
         Documentary: 紀錄片
-        Miniseries: 迷你影集
-        News: 新聞
-        Reality: 現實
+        Miniseries: 迷你劇集
+        News: 新聞節目
+        Reality: 真人騷
         Scripted: 劇情
-        Talk Show: 脫口秀
+        Talk Show: 清談節目
         Video: 影片
       user_characters: ''
     video:
@@ -4637,7 +4637,7 @@ zh-HK:
     sharing:
       favorite_list:
         favorite_settings: 我的最愛設定
-        share_on_twitter: 分享我的最愛至 Twitter ？
+        share_on_twitter: 分享我的最愛至 X？
         share_publicly: 將此清單設為公開嗎？
       page_title: 我的分享設定
       rated_list:
@@ -4657,10 +4657,10 @@ zh-HK:
         info: 資訊
         reload_text: 當您授權您的帳戶時將會自動重新整理頁面
         service: 服務
-      favorite_message_hint: 當儲存我的最愛時並分享至 Twitter 或 Facebook 時...
+      favorite_message_hint: 當儲存我的最愛時並分享至 X 或 Facebook 時...
       message_settings: 訊息設定
       page_title: 我的社群設定
-      sharing_message_hint: 當分享訊息至 Twitter 或 Facebook 時...
+      sharing_message_hint: 當分享訊息至 X 或 Facebook 時...
       social_settings: 社群設定
       supported_template_values: 支援的模版：
     streaming_services:
@@ -4786,8 +4786,8 @@ zh-HK:
       Opening Credits: 片頭介紹
       Recap: 回顧
       Recaps: 回顧
-      Teaser: 預告片
-      Teasers: 預告片
+      Teaser: 前導預告片
+      Teasers: 前導預告片
       Trailer: 預告片
       Trailers: 預告片
     vimeo_channel: Vimeo 頻道
